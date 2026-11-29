@@ -63,16 +63,12 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 2170,
+      "coins": 2300,
       "owned": [
-        "char_default",
-        "acc_redbelt"
+        "char_default"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        "acc_redbelt",
-        "acc_mod_crown"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -91,6 +87,10 @@
         "52": {
           "score": 1830,
           "coins": 610
+        },
+        "55": {
+          "score": 390,
+          "coins": 130
         }
       }
     },
@@ -2804,6 +2804,13 @@
       "puzzle": 55,
       "score": 370,
       "timestamp": 1795974032773
+    },
+    {
+      "code": "NFFND",
+      "username": "guacamole rainbows",
+      "puzzle": 55,
+      "score": 390,
+      "timestamp": 1795987679956
     }
   ],
   "submissions": [

@@ -618,7 +618,8 @@
         "first_bite"
       ],
       "completedPuzzles": [
-        1
+        1,
+        2
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3552,6 +3553,13 @@
       "puzzle": 55,
       "score": 1840,
       "timestamp": 1796071488210
+    },
+    {
+      "code": "AJGBK",
+      "username": "master potato",
+      "puzzle": 2,
+      "score": 1960,
+      "timestamp": 1796071510329
     }
   ],
   "submissions": [

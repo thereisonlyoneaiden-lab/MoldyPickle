@@ -129,7 +129,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 1200,
+      "coins": 11200,
       "owned": [
         "char_default"
       ],
@@ -138,7 +138,8 @@
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         43,
@@ -195,7 +196,8 @@
         51,
         53,
         54,
-        55
+        55,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,

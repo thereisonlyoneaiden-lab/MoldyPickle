@@ -334,7 +334,8 @@
         14,
         15,
         16,
-        17
+        17,
+        18
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3065,6 +3066,13 @@
       "puzzle": 17,
       "score": 2750,
       "timestamp": 1796067217639
+    },
+    {
+      "code": "JHCRN",
+      "username": "cheese brother",
+      "puzzle": 18,
+      "score": 2780,
+      "timestamp": 1796067350951
     }
   ],
   "submissions": [

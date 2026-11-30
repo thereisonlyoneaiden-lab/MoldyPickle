@@ -327,7 +327,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3009,6 +3010,13 @@
       "puzzle": 10,
       "score": 1950,
       "timestamp": 1796066863351
+    },
+    {
+      "code": "JHCRN",
+      "username": "cheese brother",
+      "puzzle": 11,
+      "score": 1980,
+      "timestamp": 1796066900062
     }
   ],
   "submissions": [

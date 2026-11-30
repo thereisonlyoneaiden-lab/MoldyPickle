@@ -63,13 +63,15 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 2703,
+      "coins": 2500,
       "owned": [
         "char_default",
-        "acc_redbelt"
+        "acc_mod_crown"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_mod_crown"
+      ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -89,17 +91,15 @@
           "score": 1830,
           "coins": 610
         },
-        "56": {
-          "score": 1000,
-          "coins": 333
+        "55": {
+          "score": 390,
+          "coins": 130
         }
       },
       "unlockedAchievements": [
         "first_bite"
       ],
-      "completedPuzzles": [
-        56
-      ],
+      "completedPuzzles": [],
       "permGoldName": false,
       "permGreenBg": false
     },

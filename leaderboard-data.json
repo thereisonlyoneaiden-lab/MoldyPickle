@@ -380,7 +380,7 @@
     {
       "username": "moldy potato",
       "code": "TDAWQ",
-      "coins": 1200,
+      "coins": 17200,
       "owned": [
         "char_default"
       ],
@@ -390,7 +390,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "puzzle_lord"
+        "puzzle_lord",
+        "helping_hand"
       ],
       "completedPuzzles": [
         51,

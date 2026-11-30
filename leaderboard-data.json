@@ -96,7 +96,9 @@
       "unlockedAchievements": [
         "first_bite"
       ],
-      "completedPuzzles": [],
+      "completedPuzzles": [
+        56
+      ],
       "permGoldName": false,
       "permGreenBg": false
     },

@@ -187,7 +187,8 @@
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         45,
@@ -244,7 +245,8 @@
         52,
         53,
         54,
-        55
+        55,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,

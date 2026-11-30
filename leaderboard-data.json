@@ -69,9 +69,7 @@
         "acc_redbelt"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        "acc_redbelt"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
       "puzzleRewards": {

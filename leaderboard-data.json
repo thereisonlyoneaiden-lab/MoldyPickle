@@ -306,15 +306,19 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 0,
+      "coins": 200,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "claimedAdvent": [],
-      "unlockedAchievements": [],
-      "completedPuzzles": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        1
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": false,

@@ -315,7 +315,8 @@
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         1,
@@ -355,9 +356,10 @@
         33,
         34,
         36,
-        35
+        35,
+        37
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": false,
       "legacyPointsConverted": false,
       "puzzleRewards": {}
@@ -3233,6 +3235,13 @@
       "puzzle": 35,
       "score": 2780,
       "timestamp": 1796069788810
+    },
+    {
+      "code": "JHCRN",
+      "username": "cheese brother",
+      "puzzle": 37,
+      "score": 1960,
+      "timestamp": 1796069821684
     }
   ],
   "submissions": [

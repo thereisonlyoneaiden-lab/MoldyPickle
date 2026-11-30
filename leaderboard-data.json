@@ -52,7 +52,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 200,
+      "coins": 1200,
       "owned": [
         "char_default"
       ],
@@ -60,10 +60,43 @@
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
-        56
+        56,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        42,
+        40,
+        39,
+        38,
+        37,
+        36,
+        35,
+        43,
+        52,
+        51,
+        50,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44,
+        41,
+        53,
+        34,
+        33,
+        54,
+        55,
+        32,
+        31,
+        30
       ],
       "permGoldName": false,
       "permGreenBg": false,

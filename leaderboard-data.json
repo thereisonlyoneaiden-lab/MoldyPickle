@@ -314,7 +314,8 @@
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         1,
@@ -325,7 +326,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3000,6 +3002,13 @@
       "puzzle": 9,
       "score": 1950,
       "timestamp": 1796066846543
+    },
+    {
+      "code": "JHCRN",
+      "username": "cheese brother",
+      "puzzle": 10,
+      "score": 1950,
+      "timestamp": 1796066863351
     }
   ],
   "submissions": [

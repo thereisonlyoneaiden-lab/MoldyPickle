@@ -10,7 +10,24 @@
     },
     {
       "username": "lord north",
-      "code": "LZBWW"
+      "code": "LZBWW",
+      "coins": 200,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        56
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": false,
+      "puzzleRewards": {}
     },
     {
       "username": "beedy scrabbler",

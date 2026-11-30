@@ -213,7 +213,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 200,
+      "coins": 1200,
       "owned": [
         "char_default"
       ],
@@ -221,7 +221,8 @@
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         43,
@@ -232,7 +233,8 @@
         50,
         51,
         49,
-        52
+        52,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,

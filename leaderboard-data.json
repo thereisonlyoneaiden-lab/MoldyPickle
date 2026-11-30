@@ -63,15 +63,14 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 2370,
+      "coins": 2703,
       "owned": [
         "char_default",
         "acc_redbelt"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_redbelt",
-        "acc_mod_crown"
+        "acc_redbelt"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
@@ -91,6 +90,10 @@
         "52": {
           "score": 1830,
           "coins": 610
+        },
+        "56": {
+          "score": 1000,
+          "coins": 333
         }
       },
       "unlockedAchievements": [

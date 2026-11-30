@@ -686,7 +686,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 200,
+      "coins": 1200,
       "owned": [
         "char_default"
       ],
@@ -695,7 +695,8 @@
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "gherking"
+        "gherking",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         56,
@@ -706,7 +707,8 @@
         51,
         50,
         49,
-        48
+        48,
+        47
       ],
       "permGoldName": false,
       "permGreenBg": false,

@@ -194,7 +194,8 @@
         50,
         51,
         53,
-        54
+        54,
+        55
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3886,6 +3887,13 @@
       "puzzle": 41,
       "score": 2760,
       "timestamp": 1796073402080
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 55,
+      "score": 2650,
+      "timestamp": 1796074362881
     }
   ],
   "submissions": [

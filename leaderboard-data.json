@@ -614,7 +614,8 @@
         56,
         55,
         54,
-        53
+        53,
+        52
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3699,6 +3700,13 @@
       "puzzle": 10,
       "score": 1940,
       "timestamp": 1796072227979
+    },
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 52,
+      "score": 2250,
+      "timestamp": 1796072230018
     }
   ],
   "submissions": [

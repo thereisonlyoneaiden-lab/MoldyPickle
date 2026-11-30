@@ -619,7 +619,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 200,
+      "coins": 2700,
       "owned": [
         "char_default"
       ],
@@ -627,7 +627,8 @@
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "gherking"
       ],
       "completedPuzzles": [
         1,
@@ -637,7 +638,8 @@
         5,
         6,
         7,
-        8
+        8,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,

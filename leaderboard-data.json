@@ -112,7 +112,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3749,6 +3750,13 @@
       "puzzle": 14,
       "score": 1970,
       "timestamp": 1796072458133
+    },
+    {
+      "code": "WPSTG",
+      "username": "chive the hedgehog",
+      "puzzle": 15,
+      "score": 1520,
+      "timestamp": 1796072489238
     }
   ],
   "submissions": [

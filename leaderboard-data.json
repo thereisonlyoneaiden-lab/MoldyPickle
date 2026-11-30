@@ -212,7 +212,32 @@
     },
     {
       "username": "mrs powerman",
-      "code": "KWPMB"
+      "code": "KWPMB",
+      "coins": 200,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        43,
+        44,
+        45,
+        46,
+        48,
+        50,
+        51,
+        49,
+        52
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": false,
+      "puzzleRewards": {}
     },
     {
       "username": "walala flying",

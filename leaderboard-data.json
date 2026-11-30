@@ -51,7 +51,24 @@
     },
     {
       "username": "chive the hedgehog",
-      "code": "WPSTG"
+      "code": "WPSTG",
+      "coins": 200,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        56
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": false,
+      "puzzleRewards": {}
     },
     {
       "username": "juicy knight",

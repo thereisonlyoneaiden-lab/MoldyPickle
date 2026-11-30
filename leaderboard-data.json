@@ -689,7 +689,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 1200,
+      "coins": 7200,
       "owned": [
         "char_default"
       ],
@@ -699,7 +699,8 @@
       "unlockedAchievements": [
         "first_bite",
         "gherking",
-        "pickle_muncher"
+        "pickle_muncher",
+        "helping_hand"
       ],
       "completedPuzzles": [
         56,

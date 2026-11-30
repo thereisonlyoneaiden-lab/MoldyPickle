@@ -4457,6 +4457,19 @@
       "explanation": ".",
       "credit": "Dan",
       "timestamp": 1796074617575
+    },
+    {
+      "id": "sub_1796078443078_0lg4p",
+      "category": "Fake Christmas movie",
+      "choices": [
+        "Shrek the hauls",
+        "Violent night",
+        "Home alone",
+        "Elf"
+      ],
+      "explanation": "Not a full feature length movie",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1796078443078
     }
   ],
   "banned": [

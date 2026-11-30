@@ -387,7 +387,8 @@
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         51,
@@ -444,7 +445,8 @@
         19,
         18,
         54,
-        55
+        55,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3567,6 +3569,13 @@
       "puzzle": 29,
       "score": 2740,
       "timestamp": 1796071533536
+    },
+    {
+      "code": "TDAWQ",
+      "username": "moldy potato",
+      "puzzle": 56,
+      "score": 1750,
+      "timestamp": 1796071563384
     }
   ],
   "submissions": [

@@ -129,7 +129,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 17200,
+      "coins": 19700,
       "owned": [
         "char_default"
       ],
@@ -140,7 +140,8 @@
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
-        "helping_hand"
+        "helping_hand",
+        "gherking"
       ],
       "completedPuzzles": [
         43,

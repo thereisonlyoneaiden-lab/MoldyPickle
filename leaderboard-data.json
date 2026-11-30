@@ -396,7 +396,8 @@
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "gherking"
       ],
       "completedPuzzles": [
         56
@@ -3312,6 +3313,13 @@
       "puzzle": 54,
       "score": 2350,
       "timestamp": 1796069996865
+    },
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 56,
+      "score": 2660,
+      "timestamp": 1796071097465
     }
   ],
   "submissions": [

@@ -306,7 +306,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 200,
+      "coins": 1200,
       "owned": [
         "char_default"
       ],
@@ -333,7 +333,8 @@
         13,
         14,
         15,
-        16
+        16,
+        17
       ],
       "permGoldName": false,
       "permGreenBg": false,

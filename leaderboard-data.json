@@ -621,7 +621,8 @@
       ],
       "completedPuzzles": [
         1,
-        2
+        2,
+        3
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3576,6 +3577,13 @@
       "puzzle": 56,
       "score": 1750,
       "timestamp": 1796071563384
+    },
+    {
+      "code": "AJGBK",
+      "username": "master potato",
+      "puzzle": 3,
+      "score": 1920,
+      "timestamp": 1796071593243
     }
   ],
   "submissions": [

@@ -613,8 +613,12 @@
       "equippedChar": "char_default",
       "equippedAccs": [],
       "claimedAdvent": [],
-      "unlockedAchievements": [],
-      "completedPuzzles": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        1
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": false,
@@ -3533,6 +3537,13 @@
       "puzzle": 56,
       "score": 2660,
       "timestamp": 1796071097465
+    },
+    {
+      "code": "AJGBK",
+      "username": "master potato",
+      "puzzle": 1,
+      "score": 1920,
+      "timestamp": 1796071455653
     }
   ],
   "submissions": [

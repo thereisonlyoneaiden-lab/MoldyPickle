@@ -610,7 +610,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 0,
+      "coins": 200,
       "owned": [
         "char_default"
       ],
@@ -623,7 +623,8 @@
       "completedPuzzles": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "permGoldName": false,
       "permGreenBg": false,

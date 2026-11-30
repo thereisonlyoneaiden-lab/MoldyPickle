@@ -443,7 +443,8 @@
         20,
         19,
         18,
-        54
+        54,
+        55
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3544,6 +3545,13 @@
       "puzzle": 1,
       "score": 1920,
       "timestamp": 1796071455653
+    },
+    {
+      "code": "TDAWQ",
+      "username": "moldy potato",
+      "puzzle": 55,
+      "score": 1840,
+      "timestamp": 1796071488210
     }
   ],
   "submissions": [

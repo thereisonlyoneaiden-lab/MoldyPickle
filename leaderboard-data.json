@@ -7920,6 +7920,19 @@
       "explanation": "Advent calendars end on the 24th but not moldy pickle",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796160694371
+    },
+    {
+      "id": "sub_1796162166116_ettdd",
+      "category": "Fake cable",
+      "choices": [
+        "USB H",
+        "Micro USB",
+        "Ethernet",
+        "Lightning cable"
+      ],
+      "explanation": "Not a cable",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1796162166116
     }
   ],
   "banned": [

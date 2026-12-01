@@ -44,13 +44,15 @@
     {
       "username": "banana mold",
       "code": "QCHWX",
-      "coins": 943,
+      "coins": 1943,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite"
       ],

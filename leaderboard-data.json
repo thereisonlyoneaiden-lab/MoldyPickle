@@ -1952,7 +1952,8 @@
       "coins": 36866,
       "owned": [
         "char_default",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_none"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

@@ -2176,7 +2176,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 24716,
+      "coins": 25102,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -2263,7 +2263,8 @@
         41,
         57,
         42,
-        43
+        43,
+        44
       ],
       "permGoldName": true,
       "permGreenBg": false,
@@ -2440,6 +2441,10 @@
         "43": {
           "score": 390,
           "coins": 130
+        },
+        "44": {
+          "score": 1160,
+          "coins": 386
         },
         "49": {
           "score": 2700,

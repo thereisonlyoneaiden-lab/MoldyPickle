@@ -116,8 +116,7 @@
         "acc_claws",
         "acc_wings",
         "acc_picklet",
-        "acc_none",
-        "acc_glasses"
+        "acc_none"
       ],
       "claimedAdvent": [
         1

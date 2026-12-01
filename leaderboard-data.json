@@ -1291,7 +1291,8 @@
       "owned": [
         "char_default",
         "char_snowman",
-        "char_santa"
+        "char_santa",
+        "acc_none"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [],

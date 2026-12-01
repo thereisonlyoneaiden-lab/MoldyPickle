@@ -457,18 +457,21 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 13373,
+      "coins": 11373,
       "owned": [
         "char_default",
         "acc_bee",
         "char_kies",
         "acc_cat",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_music"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
         "acc_bee",
-        "acc_cat"
+        "acc_cat",
+        "acc_picklet",
+        "acc_music"
       ],
       "claimedAdvent": [
         1
@@ -478,7 +481,8 @@
         "pickle_muncher",
         "puzzle_lord",
         "helping_hand",
-        "gherking"
+        "gherking",
+        "zoologist"
       ],
       "completedPuzzles": [
         43,
@@ -539,7 +543,7 @@
         56
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

@@ -3050,8 +3050,7 @@
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
-        "acc_lasereyes",
-        "acc_redbelt"
+        "acc_lasereyes"
       ],
       "claimedAdvent": [
         1

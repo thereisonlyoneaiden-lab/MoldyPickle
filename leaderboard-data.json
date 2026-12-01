@@ -36,7 +36,7 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 3140,
+      "coins": 140,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -48,7 +48,8 @@
         "acc_sword",
         "acc_music",
         "acc_redact",
-        "acc_snow"
+        "acc_snow",
+        "acc_picklet"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -59,7 +60,8 @@
         "acc_sword",
         "acc_music",
         "acc_redact",
-        "acc_hats"
+        "acc_hats",
+        "acc_snow"
       ],
       "avatarBg": "#00ffff",
       "claimedAdvent": [

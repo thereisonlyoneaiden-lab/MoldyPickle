@@ -372,7 +372,64 @@
     },
     {
       "username": "juicy knight",
-      "code": "NYOIQ"
+      "code": "NYOIQ",
+      "coins": 4506,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        43,
+        50,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "43": {
+          "score": 1430,
+          "coins": 476
+        },
+        "49": {
+          "score": 720,
+          "coins": 240
+        },
+        "50": {
+          "score": 1880,
+          "coins": 626
+        },
+        "51": {
+          "score": 1420,
+          "coins": 473
+        },
+        "52": {
+          "score": 2590,
+          "coins": 863
+        },
+        "53": {
+          "score": 2250,
+          "coins": 750
+        },
+        "54": {
+          "score": 2630,
+          "coins": 876
+        },
+        "55": {
+          "score": 0,
+          "coins": 0
+        }
+      }
     },
     {
       "username": "moldy eggman",

@@ -36,7 +36,7 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 3020,
+      "coins": 2320,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -46,7 +46,8 @@
         "acc_hats",
         "acc_claws",
         "acc_sword",
-        "acc_music"
+        "acc_music",
+        "acc_redact"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [

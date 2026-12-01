@@ -1576,8 +1576,7 @@
         "acc_carrot",
         "acc_redact",
         "acc_claws",
-        "acc_picklet",
-        "acc_jar"
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1

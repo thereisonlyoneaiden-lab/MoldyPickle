@@ -1577,8 +1577,7 @@
         "acc_redact",
         "acc_claws",
         "acc_picklet",
-        "acc_cat",
-        "acc_music"
+        "acc_cat"
       ],
       "claimedAdvent": [
         1
@@ -1588,7 +1587,8 @@
         "pickle_muncher",
         "gherking",
         "helping_hand",
-        "puzzle_lord"
+        "puzzle_lord",
+        "zoologist"
       ],
       "completedPuzzles": [
         45,
@@ -1650,7 +1650,7 @@
         11
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

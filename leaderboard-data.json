@@ -1262,7 +1262,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 2703,
+      "coins": 3086,
       "owned": [
         "char_default",
         "acc_redbelt"
@@ -1293,17 +1293,22 @@
         "56": {
           "score": 1000,
           "coins": 333
+        },
+        "57": {
+          "score": 1150,
+          "coins": 383
         }
       },
       "unlockedAchievements": [
         "first_bite"
       ],
       "completedPuzzles": [
-        56
+        56,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,
-      "avatarBg": "#f0ff80"
+      "avatarBg": "#f0ff7a"
     },
     {
       "username": "mrs mold",
@@ -7271,6 +7276,13 @@
       "puzzle": 6,
       "score": 370,
       "timestamp": 1796151516884
+    },
+    {
+      "code": "NFFND",
+      "username": "guacamole rainbows",
+      "puzzle": 57,
+      "score": 1150,
+      "timestamp": 1796158299478
     }
   ],
   "submissions": [

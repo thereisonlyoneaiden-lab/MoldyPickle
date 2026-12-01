@@ -890,6 +890,10 @@
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "1": {
+          "score": 0,
+          "coins": 0
+        },
         "47": {
           "score": 0,
           "coins": 0

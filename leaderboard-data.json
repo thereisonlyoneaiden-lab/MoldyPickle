@@ -887,13 +887,14 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 32383,
+      "coins": 32183,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "char_banana",
         "acc_tophat",
-        "acc_jar"
+        "acc_jar",
+        "char_moldypickle"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

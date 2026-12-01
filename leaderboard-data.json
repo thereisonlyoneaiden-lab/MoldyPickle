@@ -1296,7 +1296,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 3261,
+      "coins": 9261,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1335,7 +1335,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "gherking"
+        "gherking",
+        "helping_hand"
       ],
       "completedPuzzles": [
         45,

@@ -1219,7 +1219,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 11200,
+      "coins": 31416,
       "owned": [
         "char_default"
       ],
@@ -1291,8 +1291,229 @@
       ],
       "permGoldName": false,
       "permGreenBg": false,
-      "legacyPointsConverted": false,
-      "puzzleRewards": {}
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 750,
+          "coins": 250
+        },
+        "2": {
+          "score": 750,
+          "coins": 250
+        },
+        "3": {
+          "score": 1060,
+          "coins": 353
+        },
+        "4": {
+          "score": 1120,
+          "coins": 373
+        },
+        "5": {
+          "score": 1130,
+          "coins": 376
+        },
+        "6": {
+          "score": 380,
+          "coins": 126
+        },
+        "7": {
+          "score": 1150,
+          "coins": 383
+        },
+        "8": {
+          "score": 1110,
+          "coins": 370
+        },
+        "9": {
+          "score": 700,
+          "coins": 233
+        },
+        "10": {
+          "score": 690,
+          "coins": 230
+        },
+        "11": {
+          "score": 1530,
+          "coins": 510
+        },
+        "12": {
+          "score": 380,
+          "coins": 126
+        },
+        "13": {
+          "score": 1150,
+          "coins": 383
+        },
+        "14": {
+          "score": 740,
+          "coins": 246
+        },
+        "15": {
+          "score": 730,
+          "coins": 243
+        },
+        "16": {
+          "score": 1150,
+          "coins": 383
+        },
+        "17": {
+          "score": 1390,
+          "coins": 463
+        },
+        "18": {
+          "score": 1140,
+          "coins": 380
+        },
+        "19": {
+          "score": 2240,
+          "coins": 746
+        },
+        "20": {
+          "score": 1490,
+          "coins": 496
+        },
+        "21": {
+          "score": 390,
+          "coins": 130
+        },
+        "22": {
+          "score": 1120,
+          "coins": 373
+        },
+        "23": {
+          "score": 1790,
+          "coins": 596
+        },
+        "24": {
+          "score": 1500,
+          "coins": 500
+        },
+        "25": {
+          "score": 370,
+          "coins": 123
+        },
+        "26": {
+          "score": 1470,
+          "coins": 490
+        },
+        "27": {
+          "score": 1500,
+          "coins": 500
+        },
+        "28": {
+          "score": 1860,
+          "coins": 620
+        },
+        "29": {
+          "score": 390,
+          "coins": 130
+        },
+        "30": {
+          "score": 1530,
+          "coins": 510
+        },
+        "31": {
+          "score": 340,
+          "coins": 113
+        },
+        "32": {
+          "score": 360,
+          "coins": 120
+        },
+        "33": {
+          "score": 1510,
+          "coins": 503
+        },
+        "34": {
+          "score": 1140,
+          "coins": 380
+        },
+        "35": {
+          "score": 1850,
+          "coins": 616
+        },
+        "36": {
+          "score": 1500,
+          "coins": 500
+        },
+        "37": {
+          "score": 1430,
+          "coins": 476
+        },
+        "38": {
+          "score": 1090,
+          "coins": 363
+        },
+        "39": {
+          "score": 1120,
+          "coins": 373
+        },
+        "40": {
+          "score": 1110,
+          "coins": 370
+        },
+        "41": {
+          "score": 1490,
+          "coins": 496
+        },
+        "42": {
+          "score": 1500,
+          "coins": 500
+        },
+        "43": {
+          "score": 740,
+          "coins": 246
+        },
+        "44": {
+          "score": 1850,
+          "coins": 616
+        },
+        "45": {
+          "score": 390,
+          "coins": 130
+        },
+        "46": {
+          "score": 1110,
+          "coins": 370
+        },
+        "47": {
+          "score": 390,
+          "coins": 130
+        },
+        "48": {
+          "score": 390,
+          "coins": 130
+        },
+        "49": {
+          "score": 730,
+          "coins": 243
+        },
+        "50": {
+          "score": 1130,
+          "coins": 376
+        },
+        "51": {
+          "score": 2300,
+          "coins": 766
+        },
+        "52": {
+          "score": 1470,
+          "coins": 490
+        },
+        "53": {
+          "score": 1520,
+          "coins": 506
+        },
+        "54": {
+          "score": 1100,
+          "coins": 366
+        },
+        "55": {
+          "score": 390,
+          "coins": 130
+        }
+      }
     },
     {
       "username": "demonic vampire",

@@ -919,10 +919,11 @@
         "acc_carrot",
         "acc_lollipop"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_snowman",
       "equippedAccs": [
         "acc_jar",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

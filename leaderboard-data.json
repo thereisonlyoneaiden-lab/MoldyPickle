@@ -1968,7 +1968,8 @@
       "equippedAccs": [
         "acc_jar",
         "acc_sword",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_none"
       ],
       "claimedAdvent": [
         1

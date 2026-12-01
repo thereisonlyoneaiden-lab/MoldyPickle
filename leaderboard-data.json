@@ -457,7 +457,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 6911,
+      "coins": 6711,
       "owned": [
         "char_default",
         "acc_bee",
@@ -472,7 +472,8 @@
         "char_traffic",
         "char_goblin",
         "char_chess",
-        "char_rainbow"
+        "char_rainbow",
+        "char_moldypickle"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [

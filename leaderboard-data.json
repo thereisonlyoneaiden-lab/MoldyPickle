@@ -3399,7 +3399,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 1357,
+      "coins": 7357,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -3416,13 +3416,15 @@
         "acc_wings",
         "acc_cat",
         "acc_picklet",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_lollipop"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
         "gherking",
-        "pickle_muncher"
+        "pickle_muncher",
+        "helping_hand"
       ],
       "completedPuzzles": [
         57,

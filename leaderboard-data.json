@@ -865,7 +865,7 @@
         "char_void",
         "char_chess"
       ],
-      "equippedChar": "char_moldypickle",
+      "equippedChar": "char_chess",
       "equippedAccs": [
         "acc_jar",
         "acc_cat",

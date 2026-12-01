@@ -801,13 +801,16 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 1200,
+      "coins": 2200,
       "owned": [
-        "char_default"
+        "char_default",
+        "char_snowman"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher"
@@ -826,7 +829,7 @@
       ],
       "permGoldName": false,
       "permGreenBg": false,
-      "legacyPointsConverted": false,
+      "legacyPointsConverted": true,
       "puzzleRewards": {}
     },
     {

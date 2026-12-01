@@ -36,10 +36,11 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 1350,
+      "coins": 900,
       "owned": [
         "char_default",
-        "char_rainbow"
+        "char_rainbow",
+        "acc_wings"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [],

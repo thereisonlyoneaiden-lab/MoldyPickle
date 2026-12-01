@@ -99,7 +99,7 @@
         "char_chess",
         "char_void"
       ],
-      "equippedChar": "char_rainbow",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_picklet",
         "acc_wings",

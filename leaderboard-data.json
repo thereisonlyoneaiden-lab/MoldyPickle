@@ -901,7 +901,9 @@
         "acc_redbelt",
         "acc_none",
         "acc_glasses",
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_carrot",
+        "acc_lollipop"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

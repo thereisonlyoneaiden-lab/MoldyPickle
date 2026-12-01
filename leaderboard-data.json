@@ -3452,10 +3452,11 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 7255,
+      "coins": 6805,
       "owned": [
         "char_default",
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_wings"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

@@ -7895,6 +7895,19 @@
       "explanation": "Not an achievement",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796160136914
+    },
+    {
+      "id": "sub_1796160694371_da4jy",
+      "category": "What do people not do on Christmas day",
+      "choices": [
+        "Open advent calendar",
+        "Play moldy pickle",
+        "Have Christmas dinner",
+        "Open presents"
+      ],
+      "explanation": "Advent calendars end on the 24th but not moldy pickle",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1796160694371
     }
   ],
   "banned": [

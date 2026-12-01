@@ -121,7 +121,9 @@
         "acc_none",
         "acc_sunglasses",
         "acc_glasses",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_carrot",
+        "acc_lasereyes"
       ],
       "claimedAdvent": [
         1

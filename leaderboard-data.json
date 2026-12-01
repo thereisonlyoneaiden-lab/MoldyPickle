@@ -1949,7 +1949,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 1200,
+      "coins": 36866,
       "owned": [
         "char_default"
       ],
@@ -2014,8 +2014,205 @@
       ],
       "permGoldName": true,
       "permGreenBg": false,
-      "legacyPointsConverted": false,
-      "puzzleRewards": {}
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1960,
+          "coins": 653
+        },
+        "2": {
+          "score": 1960,
+          "coins": 653
+        },
+        "3": {
+          "score": 1960,
+          "coins": 653
+        },
+        "4": {
+          "score": 1950,
+          "coins": 650
+        },
+        "5": {
+          "score": 1970,
+          "coins": 656
+        },
+        "6": {
+          "score": 1960,
+          "coins": 653
+        },
+        "7": {
+          "score": 1970,
+          "coins": 656
+        },
+        "8": {
+          "score": 1950,
+          "coins": 650
+        },
+        "9": {
+          "score": 1950,
+          "coins": 650
+        },
+        "10": {
+          "score": 1950,
+          "coins": 650
+        },
+        "11": {
+          "score": 1980,
+          "coins": 660
+        },
+        "12": {
+          "score": 1960,
+          "coins": 653
+        },
+        "13": {
+          "score": 1960,
+          "coins": 653
+        },
+        "14": {
+          "score": 1950,
+          "coins": 650
+        },
+        "15": {
+          "score": 2000,
+          "coins": 666
+        },
+        "16": {
+          "score": 1970,
+          "coins": 656
+        },
+        "17": {
+          "score": 2750,
+          "coins": 916
+        },
+        "18": {
+          "score": 2780,
+          "coins": 926
+        },
+        "19": {
+          "score": 2770,
+          "coins": 923
+        },
+        "20": {
+          "score": 2780,
+          "coins": 926
+        },
+        "21": {
+          "score": 2780,
+          "coins": 926
+        },
+        "22": {
+          "score": 2760,
+          "coins": 920
+        },
+        "23": {
+          "score": 400,
+          "coins": 133
+        },
+        "24": {
+          "score": 2790,
+          "coins": 930
+        },
+        "25": {
+          "score": 2780,
+          "coins": 926
+        },
+        "26": {
+          "score": 2760,
+          "coins": 920
+        },
+        "27": {
+          "score": 2720,
+          "coins": 906
+        },
+        "28": {
+          "score": 2350,
+          "coins": 783
+        },
+        "29": {
+          "score": 2780,
+          "coins": 926
+        },
+        "30": {
+          "score": 2730,
+          "coins": 910
+        },
+        "31": {
+          "score": 2370,
+          "coins": 790
+        },
+        "32": {
+          "score": 2360,
+          "coins": 786
+        },
+        "33": {
+          "score": 1560,
+          "coins": 520
+        },
+        "34": {
+          "score": 1560,
+          "coins": 520
+        },
+        "35": {
+          "score": 2780,
+          "coins": 926
+        },
+        "36": {
+          "score": 2370,
+          "coins": 790
+        },
+        "37": {
+          "score": 1960,
+          "coins": 653
+        },
+        "38": {
+          "score": 1180,
+          "coins": 393
+        },
+        "39": {
+          "score": 400,
+          "coins": 133
+        },
+        "40": {
+          "score": 1180,
+          "coins": 393
+        },
+        "41": {
+          "score": 2760,
+          "coins": 920
+        },
+        "49": {
+          "score": 2700,
+          "coins": 900
+        },
+        "50": {
+          "score": 2750,
+          "coins": 916
+        },
+        "51": {
+          "score": 2360,
+          "coins": 786
+        },
+        "52": {
+          "score": 1570,
+          "coins": 523
+        },
+        "53": {
+          "score": 2730,
+          "coins": 910
+        },
+        "54": {
+          "score": 2350,
+          "coins": 783
+        },
+        "55": {
+          "score": 2770,
+          "coins": 923
+        },
+        "56": {
+          "score": 1960,
+          "coins": 653
+        }
+      }
     },
     {
       "code": "UDKNX",

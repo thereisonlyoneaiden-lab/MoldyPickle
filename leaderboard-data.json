@@ -1576,7 +1576,8 @@
         "acc_carrot",
         "acc_redact",
         "acc_claws",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_glasses"
       ],
       "claimedAdvent": [
         1

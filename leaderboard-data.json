@@ -999,7 +999,6 @@
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
-        "acc_sunglasses",
         "acc_tophat",
         "acc_lasereyes",
         "acc_redbelt"

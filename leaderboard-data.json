@@ -3033,7 +3033,7 @@
     {
       "code": "GSQWL",
       "username": "the incredible pickle",
-      "coins": 1000,
+      "coins": 1796,
       "owned": [
         "char_default"
       ],
@@ -3042,12 +3042,21 @@
       "claimedAdvent": [
         1
       ],
-      "unlockedAchievements": [],
-      "completedPuzzles": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        57
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
-      "puzzleRewards": {}
+      "puzzleRewards": {
+        "57": {
+          "score": 1790,
+          "coins": 596
+        }
+      }
     }
   ],
   "scores": [
@@ -6557,6 +6566,13 @@
       "puzzle": 13,
       "score": 1100,
       "timestamp": 1796146810206
+    },
+    {
+      "code": "GSQWL",
+      "username": "the incredible pickle",
+      "puzzle": 57,
+      "score": 1790,
+      "timestamp": 1796148524050
     }
   ],
   "submissions": [

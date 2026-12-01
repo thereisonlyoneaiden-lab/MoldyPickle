@@ -1302,7 +1302,9 @@
         "acc_lollipop"
       ],
       "equippedChar": "char_snowman",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_carrot"
+      ],
       "claimedAdvent": [
         1
       ],

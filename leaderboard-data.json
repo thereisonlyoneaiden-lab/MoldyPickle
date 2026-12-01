@@ -982,7 +982,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 2405,
+      "coins": 3078,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1056,12 +1056,17 @@
         25,
         24,
         23,
-        22
+        22,
+        20
       ],
       "permGoldName": false,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "22": {
+          "score": 2020,
+          "coins": 673
+        },
         "23": {
           "score": 1700,
           "coins": 566

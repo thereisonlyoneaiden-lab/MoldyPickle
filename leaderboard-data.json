@@ -3458,7 +3458,9 @@
         "acc_lasereyes"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_lasereyes"
+      ],
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

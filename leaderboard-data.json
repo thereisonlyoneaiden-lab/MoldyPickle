@@ -327,7 +327,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 38543,
+      "coins": 39543,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -339,7 +339,9 @@
         "acc_sunglasses",
         "acc_tophat"
       ],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",

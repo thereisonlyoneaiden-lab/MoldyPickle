@@ -1327,10 +1327,11 @@
     {
       "username": "moldy potato",
       "code": "TDAWQ",
-      "coins": 29526,
+      "coins": 22026,
       "owned": [
         "char_default",
-        "char_golden"
+        "char_golden",
+        "char_void"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

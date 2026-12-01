@@ -112,7 +112,8 @@
         "acc_music",
         "acc_redact",
         "acc_claws",
-        "acc_none"
+        "acc_none",
+        "acc_glasses"
       ],
       "claimedAdvent": [
         1

@@ -859,7 +859,9 @@
         "acc_jar"
       ],
       "equippedChar": "char_santa",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_jar"
+      ],
       "claimedAdvent": [
         1
       ],

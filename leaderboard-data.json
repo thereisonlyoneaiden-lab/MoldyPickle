@@ -36,7 +36,7 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 2320,
+      "coins": 3140,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -47,7 +47,8 @@
         "acc_claws",
         "acc_sword",
         "acc_music",
-        "acc_redact"
+        "acc_redact",
+        "acc_snow"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -68,7 +69,8 @@
         "first_bite",
         "mom_look",
         "helping_hand",
-        "stylish"
+        "stylish",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         42,

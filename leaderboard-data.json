@@ -373,7 +373,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 2326,
+      "coins": 2809,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -383,7 +383,7 @@
         "acc_picklet",
         "char_golden"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_golden",
       "equippedAccs": [
         "acc_sunglasses",
         "acc_lasereyes",
@@ -403,7 +403,8 @@
         52,
         53,
         54,
-        55
+        55,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -440,6 +441,10 @@
         "55": {
           "score": 0,
           "coins": 0
+        },
+        "57": {
+          "score": 1450,
+          "coins": 483
         }
       }
     },
@@ -4836,6 +4841,13 @@
       "puzzle": 21,
       "score": 1850,
       "timestamp": 1796112341279
+    },
+    {
+      "code": "NYOIQ",
+      "username": "juicy knight",
+      "puzzle": 57,
+      "score": 1450,
+      "timestamp": 1796112345141
     }
   ],
   "submissions": [

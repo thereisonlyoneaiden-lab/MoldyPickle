@@ -1327,13 +1327,14 @@
     {
       "username": "moldy potato",
       "code": "TDAWQ",
-      "coins": 22026,
+      "coins": 21726,
       "owned": [
         "char_default",
         "char_golden",
-        "char_void"
+        "char_void",
+        "char_banana"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_void",
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [

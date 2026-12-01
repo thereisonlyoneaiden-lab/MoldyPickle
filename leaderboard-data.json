@@ -801,20 +801,23 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 2200,
+      "coins": 10500,
       "owned": [
         "char_default",
         "char_snowman",
-        "char_santa"
+        "char_santa",
+        "char_moldypickle"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_santa",
       "equippedAccs": [],
       "claimedAdvent": [
         1
       ],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "gherking",
+        "helping_hand"
       ],
       "completedPuzzles": [
         43,
@@ -826,7 +829,8 @@
         51,
         49,
         52,
-        56
+        56,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,

@@ -1951,7 +1951,8 @@
       "username": "cheese brother",
       "coins": 36866,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_carrot"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

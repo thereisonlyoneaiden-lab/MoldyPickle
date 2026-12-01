@@ -3454,7 +3454,8 @@
       "username": "chive knight",
       "coins": 7255,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

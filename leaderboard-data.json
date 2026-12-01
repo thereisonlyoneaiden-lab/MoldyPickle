@@ -1485,7 +1485,8 @@
       "username": "walala rainbows",
       "coins": 0,
       "owned": [
-        "char_default"
+        "char_default",
+        "char_santa"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

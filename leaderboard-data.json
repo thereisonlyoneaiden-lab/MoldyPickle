@@ -3202,9 +3202,9 @@
       "equippedChar": "char_snowman",
       "equippedAccs": [
         "acc_lasereyes",
-        "acc_tophat",
         "acc_sunglasses",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

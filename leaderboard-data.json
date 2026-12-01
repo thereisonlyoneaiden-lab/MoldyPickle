@@ -381,8 +381,7 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_sunglasses",
-        "acc_glasses"
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1

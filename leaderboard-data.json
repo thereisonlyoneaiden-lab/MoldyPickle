@@ -36,14 +36,16 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 900,
+      "coins": 1900,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "avatarBg": "#ffffff",
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite"
       ],

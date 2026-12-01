@@ -1490,7 +1490,7 @@
     {
       "code": "VNFGU",
       "username": "walala rainbows",
-      "coins": 200,
+      "coins": 3203,
       "owned": [
         "char_default",
         "char_santa",
@@ -1503,7 +1503,8 @@
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "gherking"
       ],
       "completedPuzzles": [
         57
@@ -1511,7 +1512,12 @@
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
-      "puzzleRewards": {}
+      "puzzleRewards": {
+        "57": {
+          "score": 1510,
+          "coins": 503
+        }
+      }
     }
   ],
   "scores": [
@@ -4804,6 +4810,13 @@
       "puzzle": 57,
       "score": 360,
       "timestamp": 1796111920133
+    },
+    {
+      "code": "VNFGU",
+      "username": "walala rainbows",
+      "puzzle": 57,
+      "score": 2710,
+      "timestamp": 1796112192346
     }
   ],
   "submissions": [

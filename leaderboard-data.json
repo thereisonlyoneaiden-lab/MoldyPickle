@@ -36,7 +36,7 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 6820,
+      "coins": 5020,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -44,13 +44,15 @@
         "acc_cap",
         "acc_headphones",
         "acc_hats",
-        "acc_claws"
+        "acc_claws",
+        "acc_sword"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
         "acc_wings",
         "acc_cap",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_claws"
       ],
       "avatarBg": "#00ffff",
       "claimedAdvent": [

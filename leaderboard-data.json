@@ -457,7 +457,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 9573,
+      "coins": 10309,
       "owned": [
         "char_default",
         "acc_bee",
@@ -542,7 +542,8 @@
         53,
         54,
         55,
-        56
+        56,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -771,6 +772,10 @@
         "56": {
           "score": 1930,
           "coins": 643
+        },
+        "57": {
+          "score": 2210,
+          "coins": 736
         }
       }
     },

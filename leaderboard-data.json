@@ -1327,7 +1327,7 @@
     {
       "username": "moldy potato",
       "code": "TDAWQ",
-      "coins": 18438,
+      "coins": 28438,
       "owned": [
         "char_default",
         "char_golden",
@@ -1349,7 +1349,8 @@
       ],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         51,
@@ -1407,7 +1408,8 @@
         18,
         54,
         55,
-        56
+        56,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,

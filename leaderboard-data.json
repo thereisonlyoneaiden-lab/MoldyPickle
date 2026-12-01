@@ -859,7 +859,8 @@
         "acc_jar",
         "acc_cat",
         "acc_sword",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_none"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [

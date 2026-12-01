@@ -850,7 +850,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 18915,
+      "coins": 11415,
       "owned": [
         "char_default",
         "char_snowman",
@@ -861,7 +861,8 @@
         "acc_sword",
         "acc_headphones",
         "acc_none",
-        "char_banana"
+        "char_banana",
+        "char_void"
       ],
       "equippedChar": "char_moldypickle",
       "equippedAccs": [

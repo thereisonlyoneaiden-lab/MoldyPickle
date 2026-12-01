@@ -638,7 +638,8 @@
       "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_jar",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

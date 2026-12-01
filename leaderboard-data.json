@@ -911,7 +911,8 @@
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
-        "acc_jar"
+        "acc_jar",
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1

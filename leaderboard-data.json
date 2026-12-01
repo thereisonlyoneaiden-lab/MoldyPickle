@@ -113,7 +113,6 @@
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
-        "acc_wings",
         "acc_none",
         "acc_sunglasses",
         "acc_glasses",
@@ -121,8 +120,7 @@
         "acc_carrot",
         "acc_lasereyes",
         "acc_redbelt",
-        "acc_lollipop",
-        "acc_headphones"
+        "acc_lollipop"
       ],
       "claimedAdvent": [
         1

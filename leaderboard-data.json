@@ -1956,7 +1956,8 @@
         "acc_none",
         "acc_jar",
         "char_void",
-        "char_banana"
+        "char_banana",
+        "char_snowman"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

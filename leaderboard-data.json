@@ -1958,12 +1958,14 @@
         "char_void",
         "char_banana",
         "char_snowman",
-        "acc_sword"
+        "acc_sword",
+        "acc_redbelt"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_none",
-        "acc_jar"
+        "acc_jar",
+        "acc_sword"
       ],
       "claimedAdvent": [
         1

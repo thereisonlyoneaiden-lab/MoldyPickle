@@ -1537,7 +1537,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 4413,
+      "coins": 15139,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1584,7 +1584,8 @@
         "first_bite",
         "pickle_muncher",
         "gherking",
-        "helping_hand"
+        "helping_hand",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         45,
@@ -1642,7 +1643,8 @@
         15,
         14,
         13,
-        12
+        12,
+        11
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -1687,6 +1689,14 @@
         "10": {
           "score": 1280,
           "coins": 426
+        },
+        "11": {
+          "score": 1540,
+          "coins": 513
+        },
+        "12": {
+          "score": 640,
+          "coins": 213
         },
         "13": {
           "score": 1100,

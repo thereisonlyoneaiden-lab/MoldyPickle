@@ -114,8 +114,8 @@
       "equippedChar": "char_rainbow",
       "equippedAccs": [
         "acc_claws",
-        "acc_picklet",
-        "acc_wings"
+        "acc_wings",
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1

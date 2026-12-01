@@ -1327,7 +1327,7 @@
     {
       "username": "moldy potato",
       "code": "TDAWQ",
-      "coins": 20226,
+      "coins": 20026,
       "owned": [
         "char_default",
         "char_golden",
@@ -1335,7 +1335,8 @@
         "char_banana",
         "char_santa",
         "char_snowman",
-        "char_thunder"
+        "char_thunder",
+        "char_moldypickle"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [],

@@ -1510,7 +1510,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 8507,
+      "coins": 8750,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1595,12 +1595,17 @@
         14,
         13,
         12,
-        11
+        11,
+        10
       ],
       "permGoldName": false,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "10": {
+          "score": 730,
+          "coins": 243
+        },
         "11": {
           "score": 1910,
           "coins": 636

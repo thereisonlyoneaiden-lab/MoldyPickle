@@ -1956,7 +1956,9 @@
         "acc_none"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_none"
+      ],
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

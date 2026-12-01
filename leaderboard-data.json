@@ -373,14 +373,15 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 3136,
+      "coins": 2326,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "acc_glasses",
         "acc_lasereyes",
         "acc_wings",
-        "acc_picklet"
+        "acc_picklet",
+        "char_golden"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

@@ -895,7 +895,9 @@
         "acc_tophat",
         "acc_jar",
         "char_moldypickle",
-        "char_void"
+        "char_void",
+        "char_snowman",
+        "char_santa"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

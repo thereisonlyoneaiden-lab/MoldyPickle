@@ -6844,6 +6844,19 @@
       "explanation": "Sled is legs",
       "credit": "Marc",
       "timestamp": 1796140123192
+    },
+    {
+      "id": "sub_1796143291779_y0lte",
+      "category": "Christmas traditions",
+      "choices": [
+        "Hanging wooden spoons on the front door in Denmark to bring luck to the kitchen",
+        "Eating KFC for Christmas dinner in Japan",
+        "Hiding brooms on Christmas Eve in Norway so witches can't steal them",
+        "Roller-skating to morning church service in Caracas, Venezuela"
+      ],
+      "explanation": "No spoons in the house bruh",
+      "credit": "Christmas pickle",
+      "timestamp": 1796143291779
     }
   ],
   "banned": [

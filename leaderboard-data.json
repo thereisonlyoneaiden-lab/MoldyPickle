@@ -992,7 +992,8 @@
         "acc_glasses",
         "acc_tophat",
         "acc_carrot",
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_redbelt"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [

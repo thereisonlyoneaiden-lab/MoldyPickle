@@ -373,13 +373,15 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 4506,
+      "coins": 5506,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite"
       ],

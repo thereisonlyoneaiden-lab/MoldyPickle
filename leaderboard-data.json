@@ -1194,7 +1194,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 33023,
+      "coins": 31145,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1213,7 +1213,9 @@
         "acc_lollipop",
         "char_golden",
         "char_thunder",
-        "char_rainbow"
+        "char_rainbow",
+        "char_chess",
+        "char_goblin"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [

@@ -3035,7 +3035,8 @@
       "username": "the incredible pickle",
       "coins": 1796,
       "owned": [
-        "char_default"
+        "char_default",
+        "char_snowman"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

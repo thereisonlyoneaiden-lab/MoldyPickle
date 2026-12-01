@@ -2214,7 +2214,9 @@
         "acc_bee",
         "acc_picklet",
         "acc_cat",
-        "acc_redact"
+        "acc_redact",
+        "acc_redbelt",
+        "acc_carrot"
       ],
       "claimedAdvent": [
         1

@@ -93,7 +93,8 @@
       "equippedChar": "char_rainbow",
       "equippedAccs": [
         "acc_picklet",
-        "acc_wings"
+        "acc_wings",
+        "acc_music"
       ],
       "claimedAdvent": [
         1
@@ -156,7 +157,8 @@
         15,
         16,
         17,
-        57
+        57,
+        18
       ],
       "permGoldName": true,
       "permGreenBg": false,

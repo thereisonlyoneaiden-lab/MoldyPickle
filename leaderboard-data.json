@@ -982,7 +982,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 8816,
+      "coins": 1116,
       "owned": [
         "char_default",
         "char_snowman",
@@ -998,7 +998,8 @@
         "char_goblin",
         "acc_picklet",
         "acc_jar",
-        "acc_cat"
+        "acc_cat",
+        "acc_bee"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [

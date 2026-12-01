@@ -1961,7 +1961,8 @@
         "acc_sword",
         "acc_redbelt",
         "acc_lollipop",
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_glasses"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

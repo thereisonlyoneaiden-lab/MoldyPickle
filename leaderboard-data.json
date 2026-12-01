@@ -86,7 +86,9 @@
         "acc_picklet"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_picklet"
+      ],
       "claimedAdvent": [
         1
       ],

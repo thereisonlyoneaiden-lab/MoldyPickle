@@ -1215,7 +1215,8 @@
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_jar",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1

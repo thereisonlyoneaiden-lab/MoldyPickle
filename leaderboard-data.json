@@ -457,7 +457,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 10309,
+      "coins": 9499,
       "owned": [
         "char_default",
         "acc_bee",
@@ -467,7 +467,8 @@
         "acc_music",
         "acc_sword",
         "char_santa",
-        "char_snowman"
+        "char_snowman",
+        "char_golden"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [

@@ -80,7 +80,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 1817,
+      "coins": 12427,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -109,7 +109,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "pickle_above_all"
+        "pickle_above_all",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         56,
@@ -167,7 +168,8 @@
         57,
         18,
         19,
-        20
+        20,
+        21
       ],
       "permGoldName": true,
       "permGreenBg": false,
@@ -248,6 +250,10 @@
         "19": {
           "score": 2260,
           "coins": 753
+        },
+        "20": {
+          "score": 1830,
+          "coins": 610
         },
         "22": {
           "score": 2720,

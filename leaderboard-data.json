@@ -2176,7 +2176,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 8232,
+      "coins": 7432,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -2198,7 +2198,9 @@
         "acc_cat",
         "acc_claws",
         "acc_redact",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_cap",
+        "acc_wings"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

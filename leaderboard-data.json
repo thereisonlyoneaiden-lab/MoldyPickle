@@ -1963,7 +1963,8 @@
         "acc_lollipop",
         "acc_lasereyes",
         "acc_glasses",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -1971,7 +1972,8 @@
         "acc_sword",
         "acc_lollipop",
         "acc_none",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

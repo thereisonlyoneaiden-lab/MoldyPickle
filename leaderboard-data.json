@@ -464,7 +464,9 @@
         "char_kies"
       ],
       "equippedChar": "char_kies",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_bee"
+      ],
       "claimedAdvent": [
         1
       ],

@@ -982,7 +982,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 7200,
+      "coins": 11020,
       "owned": [
         "char_default"
       ],
@@ -1017,8 +1017,33 @@
       ],
       "permGoldName": false,
       "permGreenBg": false,
-      "legacyPointsConverted": false,
-      "puzzleRewards": {}
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "42": {
+          "score": 1890,
+          "coins": 630
+        },
+        "43": {
+          "score": 1350,
+          "coins": 450
+        },
+        "45": {
+          "score": 1940,
+          "coins": 646
+        },
+        "52": {
+          "score": 2250,
+          "coins": 750
+        },
+        "54": {
+          "score": 1370,
+          "coins": 456
+        },
+        "56": {
+          "score": 2660,
+          "coins": 886
+        }
+      }
     },
     {
       "code": "AJGBK",

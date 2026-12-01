@@ -900,7 +900,8 @@
         "char_santa",
         "acc_redbelt",
         "acc_none",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

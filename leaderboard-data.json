@@ -850,7 +850,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 11936,
+      "coins": 12199,
       "owned": [
         "char_default",
         "char_snowman",
@@ -880,12 +880,17 @@
         52,
         56,
         57,
-        55
+        55,
+        54
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "54": {
+          "score": 790,
+          "coins": 263
+        },
         "55": {
           "score": 1570,
           "coins": 523

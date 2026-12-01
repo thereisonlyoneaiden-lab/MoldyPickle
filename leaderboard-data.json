@@ -35,7 +35,35 @@
     },
     {
       "username": "mrs north",
-      "code": "VXUBW"
+      "code": "VXUBW",
+      "coins": 900,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        42,
+        49
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "42": {
+          "score": 1750,
+          "coins": 583
+        },
+        "49": {
+          "score": 350,
+          "coins": 116
+        }
+      }
     },
     {
       "username": "bobbert toilet paper",

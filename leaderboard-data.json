@@ -119,7 +119,9 @@
         "acc_redact",
         "acc_claws",
         "acc_none",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_glasses",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

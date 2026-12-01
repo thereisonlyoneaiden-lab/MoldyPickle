@@ -1794,7 +1794,7 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 2896,
+      "coins": 3159,
       "owned": [
         "char_default",
         "acc_redact"
@@ -1813,7 +1813,8 @@
         46,
         45,
         44,
-        43
+        43,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -1834,6 +1835,10 @@
         "46": {
           "score": 1110,
           "coins": 370
+        },
+        "57": {
+          "score": 790,
+          "coins": 263
         }
       }
     },
@@ -6363,6 +6368,13 @@
       "puzzle": 29,
       "score": 1530,
       "timestamp": 1796143684852
+    },
+    {
+      "code": "WJYNQ",
+      "username": "lord pickle",
+      "puzzle": 57,
+      "score": 790,
+      "timestamp": 1796143692340
     }
   ],
   "submissions": [

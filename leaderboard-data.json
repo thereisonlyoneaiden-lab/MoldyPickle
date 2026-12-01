@@ -377,7 +377,8 @@
       "owned": [
         "char_default",
         "acc_sunglasses",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

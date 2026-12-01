@@ -918,7 +918,8 @@
         2,
         12,
         3,
-        6
+        6,
+        11
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -935,6 +936,10 @@
         "3": {
           "score": 800,
           "coins": 266
+        },
+        "6": {
+          "score": 0,
+          "coins": 0
         },
         "12": {
           "score": 1200,

@@ -46,7 +46,8 @@
       "code": "QCHWX",
       "coins": 1943,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

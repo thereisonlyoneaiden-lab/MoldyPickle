@@ -373,7 +373,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 2809,
+      "coins": 4282,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -393,7 +393,8 @@
         1
       ],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         43,
@@ -404,7 +405,8 @@
         53,
         54,
         55,
-        57
+        57,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -441,6 +443,10 @@
         "55": {
           "score": 0,
           "coins": 0
+        },
+        "56": {
+          "score": 1420,
+          "coins": 473
         },
         "57": {
           "score": 1450,
@@ -4847,6 +4853,13 @@
       "puzzle": 57,
       "score": 1450,
       "timestamp": 1796112345141
+    },
+    {
+      "code": "NYOIQ",
+      "username": "juicy knight",
+      "puzzle": 56,
+      "score": 1420,
+      "timestamp": 1796112445315
     }
   ],
   "submissions": [

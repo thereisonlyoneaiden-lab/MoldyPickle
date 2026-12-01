@@ -36,7 +36,7 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 2570,
+      "coins": 8570,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -52,7 +52,8 @@
       ],
       "unlockedAchievements": [
         "first_bite",
-        "mom_look"
+        "mom_look",
+        "helping_hand"
       ],
       "completedPuzzles": [
         42,

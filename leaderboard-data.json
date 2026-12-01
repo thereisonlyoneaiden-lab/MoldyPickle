@@ -1294,7 +1294,10 @@
         "char_santa",
         "acc_none",
         "acc_sunglasses",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_tophat",
+        "acc_carrot",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [],

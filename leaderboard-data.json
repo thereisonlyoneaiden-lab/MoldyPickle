@@ -1262,15 +1262,13 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 2500,
+      "coins": 2703,
       "owned": [
         "char_default",
-        "acc_mod_crown"
+        "acc_redbelt"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        "acc_mod_crown"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -1290,17 +1288,20 @@
           "score": 1830,
           "coins": 610
         },
-        "55": {
-          "score": 390,
-          "coins": 130
+        "56": {
+          "score": 1000,
+          "coins": 333
         }
       },
       "unlockedAchievements": [
         "first_bite"
       ],
-      "completedPuzzles": [],
+      "completedPuzzles": [
+        56
+      ],
       "permGoldName": false,
-      "permGreenBg": false
+      "permGreenBg": false,
+      "avatarBg": "#2685c0"
     },
     {
       "username": "mrs mold",

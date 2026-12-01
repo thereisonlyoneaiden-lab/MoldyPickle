@@ -1949,7 +1949,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 22566,
+      "coins": 20766,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -1957,7 +1957,8 @@
         "acc_jar",
         "char_void",
         "char_banana",
-        "char_snowman"
+        "char_snowman",
+        "acc_sword"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

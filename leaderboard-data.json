@@ -99,7 +99,8 @@
         "char_chess",
         "char_void",
         "acc_redact",
-        "acc_claws"
+        "acc_claws",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [

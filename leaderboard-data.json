@@ -36,18 +36,21 @@
     {
       "username": "mrs north",
       "code": "VXUBW",
-      "coins": 8020,
+      "coins": 6820,
       "owned": [
         "char_default",
         "char_rainbow",
         "acc_wings",
         "acc_cap",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_hats",
+        "acc_claws"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
         "acc_wings",
-        "acc_cap"
+        "acc_cap",
+        "acc_headphones"
       ],
       "avatarBg": "#00ffff",
       "claimedAdvent": [
@@ -56,7 +59,8 @@
       "unlockedAchievements": [
         "first_bite",
         "mom_look",
-        "helping_hand"
+        "helping_hand",
+        "stylish"
       ],
       "completedPuzzles": [
         42,

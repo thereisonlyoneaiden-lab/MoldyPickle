@@ -3452,7 +3452,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 3623,
+      "coins": 3863,
       "owned": [
         "char_default"
       ],
@@ -3466,7 +3466,8 @@
       "completedPuzzles": [
         57,
         1,
-        2
+        2,
+        3
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3475,6 +3476,10 @@
         "1": {
           "score": 1120,
           "coins": 373
+        },
+        "2": {
+          "score": 720,
+          "coins": 240
         },
         "57": {
           "score": 1650,

@@ -80,13 +80,14 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 4490,
+      "coins": 3940,
       "owned": [
         "char_default",
         "acc_picklet",
         "acc_wings",
         "char_golden",
-        "char_kies"
+        "char_kies",
+        "char_rainbow"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [

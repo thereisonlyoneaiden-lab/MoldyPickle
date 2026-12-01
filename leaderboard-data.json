@@ -627,16 +627,17 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 39883,
+      "coins": 32383,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "char_banana",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_jar"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
-        "acc_tophat"
+        "acc_jar"
       ],
       "claimedAdvent": [
         1

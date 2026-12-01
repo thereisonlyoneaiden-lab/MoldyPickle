@@ -327,10 +327,11 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 38843,
+      "coins": 38543,
       "owned": [
         "char_default",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "char_banana"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

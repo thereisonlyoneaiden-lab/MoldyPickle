@@ -3444,6 +3444,32 @@
           "coins": 596
         }
       }
+    },
+    {
+      "code": "WCAJM",
+      "username": "chive knight",
+      "coins": 750,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        57
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "57": {
+          "score": 1650,
+          "coins": 550
+        }
+      }
     }
   ],
   "scores": [

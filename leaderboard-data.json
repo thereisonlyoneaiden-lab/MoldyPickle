@@ -3044,7 +3044,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 20219,
+      "coins": 20829,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3292,6 +3292,10 @@
         "52": {
           "score": 2250,
           "coins": 750
+        },
+        "53": {
+          "score": 1830,
+          "coins": 610
         },
         "54": {
           "score": 1370,
@@ -7285,6 +7289,13 @@
       "puzzle": 57,
       "score": 1150,
       "timestamp": 1796158299478
+    },
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 53,
+      "score": 1830,
+      "timestamp": 1796161791147
     }
   ],
   "submissions": [

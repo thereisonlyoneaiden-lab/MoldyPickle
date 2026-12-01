@@ -994,7 +994,8 @@
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_tophat"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

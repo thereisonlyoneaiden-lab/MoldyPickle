@@ -466,7 +466,8 @@
         "acc_picklet",
         "acc_music",
         "acc_sword",
-        "char_santa"
+        "char_santa",
+        "char_snowman"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [

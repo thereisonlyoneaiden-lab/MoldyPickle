@@ -1959,7 +1959,8 @@
         "char_banana",
         "char_snowman",
         "acc_sword",
-        "acc_redbelt"
+        "acc_redbelt",
+        "acc_lollipop"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

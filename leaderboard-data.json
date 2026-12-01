@@ -982,7 +982,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 12493,
+      "coins": 13329,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1032,12 +1032,17 @@
         41,
         1,
         40,
-        57
+        57,
+        39
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "39": {
+          "score": 2510,
+          "coins": 836
+        },
         "42": {
           "score": 1890,
           "coins": 630
@@ -4293,6 +4298,13 @@
       "puzzle": 57,
       "score": 1940,
       "timestamp": 1796110041138
+    },
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 39,
+      "score": 2510,
+      "timestamp": 1796110118835
     }
   ],
   "submissions": [

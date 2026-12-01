@@ -5011,6 +5011,19 @@
       "explanation": "Not a full feature length movie",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796078443078
+    },
+    {
+      "id": "sub_1796111464297_igjif",
+      "category": "Fake moldy pickle skin",
+      "choices": [
+        "Reindeer skin",
+        "Santa skin",
+        "Snowman skin",
+        "Goblin skin"
+      ],
+      "explanation": "No reindeer (yet???)",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1796111464297
     }
   ],
   "banned": [

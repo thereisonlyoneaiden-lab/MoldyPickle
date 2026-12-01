@@ -1293,7 +1293,7 @@
         "char_snowman",
         "char_santa"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_santa",
       "equippedAccs": [],
       "claimedAdvent": [
         1

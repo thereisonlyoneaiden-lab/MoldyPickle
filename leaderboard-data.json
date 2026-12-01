@@ -1001,11 +1001,11 @@
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
-        "acc_tophat",
         "acc_picklet",
         "acc_jar",
         "acc_lasereyes",
-        "acc_redbelt"
+        "acc_redbelt",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

@@ -1327,7 +1327,7 @@
     {
       "username": "moldy potato",
       "code": "TDAWQ",
-      "coins": 17438,
+      "coins": 18438,
       "owned": [
         "char_default",
         "char_golden",
@@ -1344,7 +1344,9 @@
       ],
       "equippedChar": "char_void",
       "equippedAccs": [],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher"

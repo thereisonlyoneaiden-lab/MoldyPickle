@@ -103,7 +103,8 @@
         "acc_lasereyes",
         "acc_glasses",
         "acc_none",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_tophat"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -112,8 +113,7 @@
         "acc_music",
         "acc_redact",
         "acc_claws",
-        "acc_none",
-        "acc_glasses"
+        "acc_none"
       ],
       "claimedAdvent": [
         1

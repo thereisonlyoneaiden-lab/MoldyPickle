@@ -3451,7 +3451,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 750,
+      "coins": 3250,
       "owned": [
         "char_default"
       ],
@@ -3459,7 +3459,8 @@
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "gherking"
       ],
       "completedPuzzles": [
         57
@@ -7115,6 +7116,13 @@
       "puzzle": 8,
       "score": 400,
       "timestamp": 1796150785203
+    },
+    {
+      "code": "WCAJM",
+      "username": "chive knight",
+      "puzzle": 57,
+      "score": 2690,
+      "timestamp": 1796151013192
     }
   ],
   "submissions": [

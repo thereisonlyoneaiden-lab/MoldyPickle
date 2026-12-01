@@ -2176,7 +2176,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 20766,
+      "coins": 24196,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -2208,7 +2208,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "pickle_above_all"
+        "pickle_above_all",
+        "gherking"
       ],
       "completedPuzzles": [
         1,
@@ -2259,7 +2260,8 @@
         50,
         51,
         49,
-        41
+        41,
+        57
       ],
       "permGoldName": true,
       "permGreenBg": false,
@@ -2460,6 +2462,10 @@
         "56": {
           "score": 1960,
           "coins": 653
+        },
+        "57": {
+          "score": 2790,
+          "coins": 930
         }
       }
     },

@@ -3460,7 +3460,8 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_wings"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

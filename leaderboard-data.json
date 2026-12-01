@@ -1538,7 +1538,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 3104,
+      "coins": 3697,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1640,7 +1640,8 @@
         18,
         17,
         16,
-        15
+        15,
+        14
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -1685,6 +1686,10 @@
         "10": {
           "score": 1280,
           "coins": 426
+        },
+        "15": {
+          "score": 1780,
+          "coins": 593
         },
         "16": {
           "score": 1480,

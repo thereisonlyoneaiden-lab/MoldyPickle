@@ -899,13 +899,18 @@
         30,
         29,
         31,
-        28
+        28,
+        27
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {
+          "score": 0,
+          "coins": 0
+        },
+        "27": {
           "score": 0,
           "coins": 0
         },
@@ -6868,6 +6873,13 @@
       "puzzle": 34,
       "score": 380,
       "timestamp": 1796150243720
+    },
+    {
+      "code": "KWPMB",
+      "username": "mrs powerman",
+      "puzzle": 27,
+      "score": 0,
+      "timestamp": 1796150393583
     }
   ],
   "submissions": [

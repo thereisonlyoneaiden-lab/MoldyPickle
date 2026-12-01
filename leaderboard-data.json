@@ -1495,7 +1495,9 @@
         "acc_redbelt"
       ],
       "equippedChar": "char_santa",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_redbelt"
+      ],
       "claimedAdvent": [],
       "unlockedAchievements": [],
       "completedPuzzles": [],

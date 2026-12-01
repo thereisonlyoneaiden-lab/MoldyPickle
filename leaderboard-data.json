@@ -862,7 +862,7 @@
         "acc_headphones",
         "acc_none"
       ],
-      "equippedChar": "char_snowman",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_jar",
         "acc_cat",

@@ -112,7 +112,9 @@
         "acc_cap"
       ],
       "equippedChar": "char_rainbow",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_redbelt"
+      ],
       "claimedAdvent": [
         1
       ],

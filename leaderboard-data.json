@@ -3452,7 +3452,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 3250,
+      "coins": 3623,
       "owned": [
         "char_default"
       ],
@@ -3464,12 +3464,17 @@
         "gherking"
       ],
       "completedPuzzles": [
-        57
+        57,
+        1
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "1": {
+          "score": 1120,
+          "coins": 373
+        },
         "57": {
           "score": 1650,
           "coins": 550
@@ -7124,6 +7129,13 @@
       "puzzle": 57,
       "score": 2690,
       "timestamp": 1796151013192
+    },
+    {
+      "code": "WCAJM",
+      "username": "chive knight",
+      "puzzle": 1,
+      "score": 1120,
+      "timestamp": 1796151121721
     }
   ],
   "submissions": [

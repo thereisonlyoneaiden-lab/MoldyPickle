@@ -327,7 +327,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 39543,
+      "coins": 39883,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -404,7 +404,8 @@
         53,
         54,
         55,
-        56
+        56,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -633,6 +634,10 @@
         "56": {
           "score": 2220,
           "coins": 740
+        },
+        "57": {
+          "score": 1020,
+          "coins": 340
         }
       }
     },

@@ -1479,6 +1479,23 @@
       "permGreenBg": false,
       "legacyPointsConverted": false,
       "puzzleRewards": {}
+    },
+    {
+      "code": "VNFGU",
+      "username": "walala rainbows",
+      "coins": 0,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [],
+      "completedPuzzles": [],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {}
     }
   ],
   "scores": [

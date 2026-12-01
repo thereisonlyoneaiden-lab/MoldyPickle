@@ -1537,7 +1537,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 15139,
+      "coins": 7639,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1568,7 +1568,8 @@
         "acc_cat",
         "acc_sword",
         "acc_bee",
-        "acc_music"
+        "acc_music",
+        "acc_jar"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

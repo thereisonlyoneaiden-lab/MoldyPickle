@@ -1960,13 +1960,15 @@
         "char_snowman",
         "acc_sword",
         "acc_redbelt",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_none",
         "acc_jar",
-        "acc_sword"
+        "acc_sword",
+        "acc_lollipop"
       ],
       "claimedAdvent": [
         1

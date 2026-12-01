@@ -50,7 +50,9 @@
         "acc_sunglasses"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_sunglasses"
+      ],
       "claimedAdvent": [
         1
       ],

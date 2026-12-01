@@ -850,7 +850,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 16098,
+      "coins": 16484,
       "owned": [
         "char_default",
         "char_snowman",
@@ -898,7 +898,8 @@
         32,
         30,
         29,
-        31
+        31,
+        28
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -908,6 +909,10 @@
           "score": 0,
           "coins": 0
         },
+        "28": {
+          "score": 380,
+          "coins": 126
+        },
         "29": {
           "score": 400,
           "coins": 133
@@ -915,6 +920,10 @@
         "30": {
           "score": 2000,
           "coins": 666
+        },
+        "31": {
+          "score": 780,
+          "coins": 260
         },
         "32": {
           "score": 400,

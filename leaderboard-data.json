@@ -988,7 +988,7 @@
         "char_snowman",
         "char_santa"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_snowman",
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [

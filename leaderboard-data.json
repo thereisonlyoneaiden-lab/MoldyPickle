@@ -3033,7 +3033,7 @@
     {
       "code": "GSQWL",
       "username": "the incredible pickle",
-      "coins": 1796,
+      "coins": 1418,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3045,7 +3045,8 @@
         "acc_carrot",
         "acc_lasereyes",
         "acc_redbelt",
-        "acc_lollipop"
+        "acc_lollipop",
+        "char_goblin"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [],

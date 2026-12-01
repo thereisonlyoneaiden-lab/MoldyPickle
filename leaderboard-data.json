@@ -1486,7 +1486,8 @@
       "coins": 0,
       "owned": [
         "char_default",
-        "char_santa"
+        "char_santa",
+        "char_snowman"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [],

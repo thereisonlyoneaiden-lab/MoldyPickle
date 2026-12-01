@@ -984,7 +984,8 @@
       "username": "Jilbert the hedgehog",
       "coins": 11020,
       "owned": [
-        "char_default"
+        "char_default",
+        "char_snowman"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

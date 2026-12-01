@@ -1286,7 +1286,110 @@
     },
     {
       "username": "mario pooping",
-      "code": "CJGZE"
+      "code": "CJGZE",
+      "coins": 7556,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite",
+        "pickle_muncher"
+      ],
+      "completedPuzzles": [
+        45,
+        46,
+        44,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        48,
+        50,
+        49,
+        51,
+        53,
+        52,
+        47,
+        55
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1480,
+          "coins": 493
+        },
+        "2": {
+          "score": 750,
+          "coins": 250
+        },
+        "3": {
+          "score": 760,
+          "coins": 253
+        },
+        "4": {
+          "score": 1120,
+          "coins": 373
+        },
+        "5": {
+          "score": 710,
+          "coins": 236
+        },
+        "6": {
+          "score": 650,
+          "coins": 216
+        },
+        "44": {
+          "score": 2530,
+          "coins": 843
+        },
+        "45": {
+          "score": 400,
+          "coins": 133
+        },
+        "46": {
+          "score": 1860,
+          "coins": 620
+        },
+        "47": {
+          "score": 2210,
+          "coins": 736
+        },
+        "48": {
+          "score": 380,
+          "coins": 126
+        },
+        "49": {
+          "score": 750,
+          "coins": 250
+        },
+        "50": {
+          "score": 2280,
+          "coins": 760
+        },
+        "51": {
+          "score": 150,
+          "coins": 50
+        },
+        "52": {
+          "score": 1910,
+          "coins": 636
+        },
+        "53": {
+          "score": 760,
+          "coins": 253
+        },
+        "55": {
+          "score": 370,
+          "coins": 123
+        }
+      }
     },
     {
       "username": "batman toilet paper",

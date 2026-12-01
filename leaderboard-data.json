@@ -1332,7 +1332,9 @@
         "char_default",
         "char_golden",
         "char_void",
-        "char_banana"
+        "char_banana",
+        "char_santa",
+        "char_snowman"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [],

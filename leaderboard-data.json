@@ -883,12 +883,17 @@
         55,
         54,
         53,
-        47
+        47,
+        1
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "47": {
+          "score": 0,
+          "coins": 0
+        },
         "53": {
           "score": 370,
           "coins": 123

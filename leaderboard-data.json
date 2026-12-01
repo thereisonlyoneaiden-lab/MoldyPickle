@@ -1324,7 +1324,7 @@
         "acc_claws",
         "char_void"
       ],
-      "equippedChar": "char_snowman",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_carrot",
         "acc_redact",

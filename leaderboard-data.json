@@ -1490,7 +1490,7 @@
     {
       "code": "VNFGU",
       "username": "walala rainbows",
-      "coins": 0,
+      "coins": 200,
       "owned": [
         "char_default",
         "char_santa",
@@ -1502,8 +1502,12 @@
         "acc_redbelt"
       ],
       "claimedAdvent": [],
-      "unlockedAchievements": [],
-      "completedPuzzles": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        57
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,

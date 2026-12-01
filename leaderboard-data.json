@@ -457,7 +457,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 19700,
+      "coins": 50143,
       "owned": [
         "char_default"
       ],
@@ -531,8 +531,233 @@
       ],
       "permGoldName": false,
       "permGreenBg": false,
-      "legacyPointsConverted": false,
-      "puzzleRewards": {}
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1110,
+          "coins": 370
+        },
+        "2": {
+          "score": 1470,
+          "coins": 490
+        },
+        "3": {
+          "score": 1120,
+          "coins": 373
+        },
+        "4": {
+          "score": 1480,
+          "coins": 493
+        },
+        "5": {
+          "score": 1150,
+          "coins": 383
+        },
+        "6": {
+          "score": 1440,
+          "coins": 480
+        },
+        "7": {
+          "score": 1150,
+          "coins": 383
+        },
+        "8": {
+          "score": 700,
+          "coins": 233
+        },
+        "9": {
+          "score": 1530,
+          "coins": 510
+        },
+        "10": {
+          "score": 1850,
+          "coins": 616
+        },
+        "11": {
+          "score": 1500,
+          "coins": 500
+        },
+        "12": {
+          "score": 1320,
+          "coins": 440
+        },
+        "13": {
+          "score": 1530,
+          "coins": 510
+        },
+        "14": {
+          "score": 1490,
+          "coins": 496
+        },
+        "15": {
+          "score": 730,
+          "coins": 243
+        },
+        "16": {
+          "score": 1110,
+          "coins": 370
+        },
+        "17": {
+          "score": 2260,
+          "coins": 753
+        },
+        "18": {
+          "score": 2580,
+          "coins": 860
+        },
+        "19": {
+          "score": 2570,
+          "coins": 856
+        },
+        "20": {
+          "score": 1780,
+          "coins": 593
+        },
+        "21": {
+          "score": 1450,
+          "coins": 483
+        },
+        "22": {
+          "score": 1830,
+          "coins": 610
+        },
+        "23": {
+          "score": 1800,
+          "coins": 600
+        },
+        "24": {
+          "score": 1410,
+          "coins": 470
+        },
+        "25": {
+          "score": 1870,
+          "coins": 623
+        },
+        "26": {
+          "score": 1110,
+          "coins": 370
+        },
+        "27": {
+          "score": 2270,
+          "coins": 756
+        },
+        "28": {
+          "score": 1880,
+          "coins": 626
+        },
+        "29": {
+          "score": 1840,
+          "coins": 613
+        },
+        "30": {
+          "score": 1530,
+          "coins": 510
+        },
+        "31": {
+          "score": 1830,
+          "coins": 610
+        },
+        "32": {
+          "score": 1060,
+          "coins": 353
+        },
+        "33": {
+          "score": 2220,
+          "coins": 740
+        },
+        "34": {
+          "score": 1450,
+          "coins": 483
+        },
+        "35": {
+          "score": 2600,
+          "coins": 866
+        },
+        "36": {
+          "score": 2280,
+          "coins": 760
+        },
+        "37": {
+          "score": 1460,
+          "coins": 486
+        },
+        "38": {
+          "score": 2720,
+          "coins": 906
+        },
+        "39": {
+          "score": 2200,
+          "coins": 733
+        },
+        "40": {
+          "score": 2100,
+          "coins": 700
+        },
+        "41": {
+          "score": 2210,
+          "coins": 736
+        },
+        "42": {
+          "score": 2630,
+          "coins": 876
+        },
+        "43": {
+          "score": 2730,
+          "coins": 910
+        },
+        "44": {
+          "score": 1840,
+          "coins": 613
+        },
+        "45": {
+          "score": 0,
+          "coins": 0
+        },
+        "46": {
+          "score": 740,
+          "coins": 246
+        },
+        "47": {
+          "score": 1870,
+          "coins": 623
+        },
+        "48": {
+          "score": 1460,
+          "coins": 486
+        },
+        "49": {
+          "score": 1500,
+          "coins": 500
+        },
+        "50": {
+          "score": 1950,
+          "coins": 650
+        },
+        "51": {
+          "score": 1540,
+          "coins": 513
+        },
+        "52": {
+          "score": 1120,
+          "coins": 373
+        },
+        "53": {
+          "score": 0,
+          "coins": 0
+        },
+        "54": {
+          "score": 380,
+          "coins": 126
+        },
+        "55": {
+          "score": 2650,
+          "coins": 883
+        },
+        "56": {
+          "score": 1930,
+          "coins": 643
+        }
+      }
     },
     {
       "username": "phil Running",

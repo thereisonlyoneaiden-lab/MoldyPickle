@@ -2176,7 +2176,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 10332,
+      "coins": 9132,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -2195,7 +2195,8 @@
         "acc_music",
         "acc_bee",
         "acc_picklet",
-        "acc_cat"
+        "acc_cat",
+        "acc_claws"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -2207,7 +2208,8 @@
         "acc_tophat",
         "acc_music",
         "acc_bee",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_cat"
       ],
       "claimedAdvent": [
         1
@@ -2216,7 +2218,8 @@
         "first_bite",
         "pickle_muncher",
         "pickle_above_all",
-        "gherking"
+        "gherking",
+        "zoologist"
       ],
       "completedPuzzles": [
         1,
@@ -2274,7 +2277,7 @@
         44
       ],
       "permGoldName": true,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

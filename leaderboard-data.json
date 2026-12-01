@@ -899,7 +899,8 @@
         "char_snowman",
         "char_santa",
         "acc_redbelt",
-        "acc_none"
+        "acc_none",
+        "acc_glasses"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

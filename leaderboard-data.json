@@ -336,7 +336,8 @@
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_tophat"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

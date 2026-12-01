@@ -457,13 +457,15 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 50143,
+      "coins": 51143,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",

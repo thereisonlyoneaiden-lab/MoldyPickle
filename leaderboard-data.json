@@ -105,7 +105,8 @@
         "acc_none",
         "acc_sunglasses",
         "acc_tophat",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_redbelt"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [

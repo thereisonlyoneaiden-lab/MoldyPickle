@@ -3199,9 +3199,10 @@
         "acc_lollipop",
         "char_goblin"
       ],
-      "equippedChar": "char_goblin",
+      "equippedChar": "char_snowman",
       "equippedAccs": [
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1

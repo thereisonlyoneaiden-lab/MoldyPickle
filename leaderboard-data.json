@@ -6189,6 +6189,19 @@
       "explanation": "Made by Fix",
       "credit": "Marc",
       "timestamp": 1796139856341
+    },
+    {
+      "id": "sub_1796140123192_8i6bm",
+      "category": "Fake glute exercise",
+      "choices": [
+        "Sled",
+        "Glutes",
+        "Abductor",
+        "Hip thrusts"
+      ],
+      "explanation": "Sled is legs",
+      "credit": "Marc",
+      "timestamp": 1796140123192
     }
   ],
   "banned": [

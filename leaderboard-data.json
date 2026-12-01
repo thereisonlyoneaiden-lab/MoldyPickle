@@ -911,13 +911,18 @@
         19,
         18,
         17,
-        16
+        16,
+        15
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {
+          "score": 0,
+          "coins": 0
+        },
+        "15": {
           "score": 0,
           "coins": 0
         },
@@ -6970,6 +6975,13 @@
       "puzzle": 16,
       "score": 780,
       "timestamp": 1796150641908
+    },
+    {
+      "code": "KWPMB",
+      "username": "mrs powerman",
+      "puzzle": 15,
+      "score": 0,
+      "timestamp": 1796150653904
     }
   ],
   "submissions": [

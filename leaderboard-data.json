@@ -101,12 +101,13 @@
         "acc_redact",
         "acc_claws"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_rainbow",
       "equippedAccs": [
         "acc_picklet",
         "acc_wings",
         "acc_music",
-        "acc_redact"
+        "acc_redact",
+        "acc_claws"
       ],
       "claimedAdvent": [
         1

@@ -1139,13 +1139,15 @@
     {
       "username": "walala flying",
       "code": "ZRLPV",
-      "coins": 12693,
+      "coins": 13693,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher"

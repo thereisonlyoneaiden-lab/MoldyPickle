@@ -3460,14 +3460,16 @@
         "char_goblin",
         "acc_cat",
         "acc_picklet",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_lollipop"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
         "acc_lasereyes",
         "acc_wings",
         "acc_cat",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_tophat"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

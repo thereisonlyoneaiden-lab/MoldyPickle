@@ -115,7 +115,8 @@
       "equippedAccs": [
         "acc_claws",
         "acc_wings",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_none"
       ],
       "claimedAdvent": [
         1

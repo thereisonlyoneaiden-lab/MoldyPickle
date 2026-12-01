@@ -3452,7 +3452,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 4483,
+      "coins": 4779,
       "owned": [
         "char_default"
       ],
@@ -3468,7 +3468,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3489,6 +3490,10 @@
         "4": {
           "score": 810,
           "coins": 270
+        },
+        "5": {
+          "score": 890,
+          "coins": 296
         },
         "57": {
           "score": 1650,

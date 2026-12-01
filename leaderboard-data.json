@@ -7933,6 +7933,19 @@
       "explanation": "Not a cable",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796162166116
+    },
+    {
+      "id": "sub_1796162529782_c4weu",
+      "category": "Facts about Santa",
+      "choices": [
+        "Has eight reindeer",
+        "Used to be green",
+        "Is a recognised saint",
+        "Has an ai Coca Cola ad"
+      ],
+      "explanation": "For some reason he has a freaky red nose reindeer",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1796162529782
     }
   ],
   "banned": [

@@ -43,7 +43,29 @@
     },
     {
       "username": "banana mold",
-      "code": "QCHWX"
+      "code": "QCHWX",
+      "coins": 943,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        43
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "43": {
+          "score": 2230,
+          "coins": 743
+        }
+      }
     },
     {
       "username": "chester strawberry",

@@ -101,7 +101,8 @@
         "acc_redact",
         "acc_claws",
         "acc_lasereyes",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_none"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [

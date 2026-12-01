@@ -635,9 +635,8 @@
         "acc_tophat",
         "acc_jar"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_banana",
       "equippedAccs": [
-        "acc_jar",
         "acc_sunglasses",
         "acc_tophat"
       ],

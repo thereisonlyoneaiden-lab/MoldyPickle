@@ -850,13 +850,14 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 24365,
+      "coins": 21215,
       "owned": [
         "char_default",
         "char_snowman",
         "char_santa",
         "char_moldypickle",
-        "acc_jar"
+        "acc_jar",
+        "acc_cat"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [

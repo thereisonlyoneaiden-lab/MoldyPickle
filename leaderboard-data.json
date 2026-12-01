@@ -1959,7 +1959,7 @@
         "char_banana",
         "char_snowman"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_snowman",
       "equippedAccs": [
         "acc_none",
         "acc_jar"

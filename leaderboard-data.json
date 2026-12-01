@@ -3452,18 +3452,20 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 3277,
+      "coins": 1357,
       "owned": [
         "char_default",
         "acc_lasereyes",
         "acc_wings",
         "char_goblin",
-        "acc_cat"
+        "acc_cat",
+        "acc_picklet"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
         "acc_lasereyes",
-        "acc_wings"
+        "acc_wings",
+        "acc_cat"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

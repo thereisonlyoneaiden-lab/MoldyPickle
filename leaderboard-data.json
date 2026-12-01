@@ -1962,14 +1962,16 @@
         "acc_redbelt",
         "acc_lollipop",
         "acc_lasereyes",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_tophat"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_jar",
         "acc_sword",
         "acc_lollipop",
-        "acc_none"
+        "acc_none",
+        "acc_glasses"
       ],
       "claimedAdvent": [
         1

@@ -1219,7 +1219,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 31416,
+      "coins": 31676,
       "owned": [
         "char_default"
       ],
@@ -1287,7 +1287,8 @@
         51,
         53,
         54,
-        55
+        55,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -1512,6 +1513,10 @@
         "55": {
           "score": 390,
           "coins": 130
+        },
+        "57": {
+          "score": 780,
+          "coins": 260
         }
       }
     },
@@ -6185,6 +6190,13 @@
       "puzzle": 42,
       "score": 1510,
       "timestamp": 1796141610596
+    },
+    {
+      "code": "OAAGY",
+      "username": "the incredible uncharacteristical",
+      "puzzle": 57,
+      "score": 780,
+      "timestamp": 1796142642228
     }
   ],
   "submissions": [

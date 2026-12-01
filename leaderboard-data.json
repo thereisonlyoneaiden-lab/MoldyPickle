@@ -3029,6 +3029,25 @@
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {}
+    },
+    {
+      "code": "GSQWL",
+      "username": "the incredible pickle",
+      "coins": 1000,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "claimedAdvent": [
+        1
+      ],
+      "unlockedAchievements": [],
+      "completedPuzzles": [],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {}
     }
   ],
   "scores": [

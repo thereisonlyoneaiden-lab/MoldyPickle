@@ -1487,9 +1487,10 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 2596,
+      "coins": 1896,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_redact"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

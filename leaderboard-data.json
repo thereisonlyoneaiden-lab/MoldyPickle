@@ -43,8 +43,10 @@
         "acc_wings"
       ],
       "equippedChar": "char_rainbow",
-      "equippedAccs": [],
-      "avatarBg": "#ffffff",
+      "equippedAccs": [
+        "acc_wings"
+      ],
+      "avatarBg": "#00ffff",
       "claimedAdvent": [
         1
       ],

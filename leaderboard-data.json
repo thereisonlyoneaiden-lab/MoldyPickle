@@ -613,7 +613,8 @@
         "helping_hand",
         "gherking",
         "zoologist",
-        "stylish"
+        "stylish",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         43,
@@ -674,7 +675,7 @@
         56,
         57
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {

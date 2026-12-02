@@ -606,7 +606,8 @@
         "acc_cat",
         "acc_picklet",
         "acc_music",
-        "acc_sword"
+        "acc_sword",
+        "acc_mod_crown"
       ],
       "claimedAdvent": [
         1,

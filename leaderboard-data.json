@@ -2330,7 +2330,7 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 3159,
+      "coins": 3259,
       "owned": [
         "char_default",
         "acc_redact"
@@ -2340,7 +2340,8 @@
         "acc_redact"
       ],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite"

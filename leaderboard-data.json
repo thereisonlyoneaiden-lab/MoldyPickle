@@ -948,7 +948,8 @@
         "char_banana",
         "char_void",
         "char_chess",
-        "char_golden"
+        "char_golden",
+        "acc_hats"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -965,7 +966,8 @@
         "pickle_muncher",
         "gherking",
         "helping_hand",
-        "puzzle_lord"
+        "puzzle_lord",
+        "stylish"
       ],
       "completedPuzzles": [
         43,
@@ -1218,7 +1220,8 @@
           "score": 2740,
           "coins": 913
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "walala flying",

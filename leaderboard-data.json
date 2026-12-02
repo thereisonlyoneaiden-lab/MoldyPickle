@@ -597,7 +597,8 @@
         "acc_wings",
         "acc_hats",
         "acc_cap",
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_psychic"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
@@ -621,7 +622,8 @@
         "stylish",
         "pickle_above_all",
         "what_a_bargain",
-        "jupiter_never_forget"
+        "jupiter_never_forget",
+        "psychic"
       ],
       "completedPuzzles": [
         43,

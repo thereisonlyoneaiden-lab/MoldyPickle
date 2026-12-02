@@ -2815,7 +2815,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 6293,
+      "coins": 7293,
       "owned": [
         "char_default"
       ],
@@ -2823,7 +2823,9 @@
       "equippedAccs": [
         "acc_mod_crown"
       ],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "gherking",

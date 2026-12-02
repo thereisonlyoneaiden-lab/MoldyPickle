@@ -7372,6 +7372,19 @@
       "explanation": "Real person, moon knight actor",
       "credit": "Marc",
       "timestamp": 1796199483886
+    },
+    {
+      "id": "sub_1796226885347_10dp6",
+      "category": "Find the fake way to get the secret achievments",
+      "choices": [
+        "get all question on daily puzzle right",
+        "submit a question",
+        "equip all pets at once",
+        "get a question right in one second"
+      ],
+      "explanation": "not secret",
+      "credit": "The Guy",
+      "timestamp": 1796226885347
     }
   ],
   "banned": [

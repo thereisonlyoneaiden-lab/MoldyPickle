@@ -3098,7 +3098,7 @@
         "char_goblin",
         "char_traffic"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_default",
       "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [

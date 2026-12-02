@@ -7415,6 +7415,19 @@
       "explanation": "Not a chicken",
       "credit": "Mr",
       "timestamp": 1796227148235
+    },
+    {
+      "id": "sub_1796233353305_07e0q",
+      "category": "Spider-man character",
+      "choices": [
+        "Freddy Freeman",
+        "Ben Riley",
+        "Hobart Brown",
+        "Pavitr Prabhakar"
+      ],
+      "explanation": "DC character",
+      "credit": "Marc",
+      "timestamp": 1796233353305
     }
   ],
   "banned": [

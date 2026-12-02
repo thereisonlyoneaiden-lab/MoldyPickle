@@ -1700,7 +1700,8 @@
       "code": "OAAGY",
       "coins": 32776,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -1711,7 +1712,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "puzzle_lord"
+        "puzzle_lord",
+        "psychic"
       ],
       "completedPuzzles": [
         56,

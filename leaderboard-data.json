@@ -1377,7 +1377,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 30985,
+      "coins": 31436,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1414,7 +1414,9 @@
         "pickle_muncher",
         "puzzle_lord"
       ],
-      "completedPuzzles": [],
+      "completedPuzzles": [
+        58
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
@@ -1646,8 +1648,13 @@
         "57": {
           "score": 1020,
           "coins": 340
+        },
+        "58": {
+          "score": 1355,
+          "coins": 451
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "the incredible uncharacteristical",
@@ -7390,6 +7397,13 @@
       "puzzle": 58,
       "score": 915,
       "timestamp": 1796196677419
+    },
+    {
+      "code": "INZML",
+      "username": "king potato",
+      "puzzle": 58,
+      "score": 1355,
+      "timestamp": 1796199301976
     }
   ],
   "submissions": [

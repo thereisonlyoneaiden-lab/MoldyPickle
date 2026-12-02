@@ -2815,7 +2815,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 6118,
+      "coins": 12118,
       "owned": [
         "char_default",
         "acc_jar"
@@ -2833,7 +2833,8 @@
         "first_bite",
         "gherking",
         "pickle_muncher",
-        "what_a_bargain"
+        "what_a_bargain",
+        "helping_hand"
       ],
       "completedPuzzles": [
         1,

@@ -491,7 +491,8 @@
         "acc_lasereyes",
         "acc_wings",
         "acc_picklet",
-        "char_golden"
+        "char_golden",
+        "acc_hats"
       ],
       "equippedChar": "char_golden",
       "equippedAccs": [
@@ -504,7 +505,8 @@
       ],
       "unlockedAchievements": [
         "first_bite",
-        "pickle_muncher"
+        "pickle_muncher",
+        "stylish"
       ],
       "completedPuzzles": [
         43,
@@ -562,7 +564,8 @@
           "score": 1450,
           "coins": 483
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "moldy eggman",

@@ -7386,6 +7386,19 @@
       "explanation": "not secret",
       "credit": "The Guy",
       "timestamp": 1796226885347
+    },
+    {
+      "id": "sub_1796227148234_2ctqe",
+      "category": "Names that are Chicken",
+      "choices": [
+        "Fraggle chisholm",
+        "Chicken",
+        "chicken",
+        "CHICKEN"
+      ],
+      "explanation": "Not a chicken",
+      "credit": "Mr",
+      "timestamp": 1796227148235
     }
   ],
   "banned": [

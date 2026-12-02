@@ -175,7 +175,7 @@
         "acc_cap",
         "acc_hats"
       ],
-      "equippedChar": "char_rainbow",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_claws",
         "acc_wings",
@@ -490,7 +490,7 @@
           "coins": 308
         }
       },
-      "avatarBg": "#d357fe"
+      "avatarBg": "#e292fe"
     },
     {
       "username": "juicy knight",

@@ -3079,6 +3079,329 @@
           "coins": 550
         }
       }
+    },
+    {
+      "code": "TDAWQ",
+      "username": "moldy potato",
+      "coins": 28898,
+      "owned": [
+        "char_default",
+        "char_golden",
+        "char_void",
+        "char_banana",
+        "char_santa",
+        "char_snowman",
+        "char_thunder",
+        "char_moldypickle",
+        "char_rainbow",
+        "char_chess",
+        "char_goblin",
+        "char_traffic"
+      ],
+      "equippedChar": "char_void",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [
+        1,
+        2
+      ],
+      "unlockedAchievements": [
+        "first_bite",
+        "pickle_muncher",
+        "puzzle_lord"
+      ],
+      "completedPuzzles": [
+        51,
+        52,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        50,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44,
+        43,
+        42,
+        41,
+        40,
+        39,
+        38,
+        37,
+        36,
+        35,
+        34,
+        53,
+        33,
+        32,
+        31,
+        30,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20,
+        19,
+        18,
+        54,
+        55,
+        56,
+        57
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1160,
+          "coins": 386
+        },
+        "2": {
+          "score": 1810,
+          "coins": 603
+        },
+        "3": {
+          "score": 1620,
+          "coins": 540
+        },
+        "4": {
+          "score": 1460,
+          "coins": 486
+        },
+        "5": {
+          "score": 710,
+          "coins": 236
+        },
+        "6": {
+          "score": 710,
+          "coins": 236
+        },
+        "7": {
+          "score": 1410,
+          "coins": 470
+        },
+        "8": {
+          "score": 1730,
+          "coins": 576
+        },
+        "9": {
+          "score": 1440,
+          "coins": 480
+        },
+        "10": {
+          "score": 1450,
+          "coins": 483
+        },
+        "11": {
+          "score": 1850,
+          "coins": 616
+        },
+        "12": {
+          "score": 1320,
+          "coins": 440
+        },
+        "13": {
+          "score": 1310,
+          "coins": 436
+        },
+        "14": {
+          "score": 1680,
+          "coins": 560
+        },
+        "15": {
+          "score": 1030,
+          "coins": 343
+        },
+        "16": {
+          "score": 660,
+          "coins": 220
+        },
+        "17": {
+          "score": 2010,
+          "coins": 670
+        },
+        "18": {
+          "score": 2620,
+          "coins": 873
+        },
+        "19": {
+          "score": 2170,
+          "coins": 723
+        },
+        "20": {
+          "score": 1720,
+          "coins": 573
+        },
+        "21": {
+          "score": 1440,
+          "coins": 480
+        },
+        "22": {
+          "score": 2090,
+          "coins": 696
+        },
+        "23": {
+          "score": 1630,
+          "coins": 543
+        },
+        "24": {
+          "score": 2530,
+          "coins": 843
+        },
+        "25": {
+          "score": 1410,
+          "coins": 470
+        },
+        "26": {
+          "score": 2060,
+          "coins": 686
+        },
+        "27": {
+          "score": 2070,
+          "coins": 690
+        },
+        "28": {
+          "score": 1760,
+          "coins": 586
+        },
+        "29": {
+          "score": 1410,
+          "coins": 470
+        },
+        "30": {
+          "score": 1300,
+          "coins": 433
+        },
+        "31": {
+          "score": 1140,
+          "coins": 380
+        },
+        "32": {
+          "score": 1380,
+          "coins": 460
+        },
+        "33": {
+          "score": 1670,
+          "coins": 556
+        },
+        "34": {
+          "score": 1040,
+          "coins": 346
+        },
+        "35": {
+          "score": 1660,
+          "coins": 553
+        },
+        "36": {
+          "score": 2150,
+          "coins": 716
+        },
+        "37": {
+          "score": 1270,
+          "coins": 423
+        },
+        "38": {
+          "score": 1410,
+          "coins": 470
+        },
+        "39": {
+          "score": 2000,
+          "coins": 666
+        },
+        "40": {
+          "score": 1740,
+          "coins": 580
+        },
+        "41": {
+          "score": 1410,
+          "coins": 470
+        },
+        "42": {
+          "score": 2470,
+          "coins": 823
+        },
+        "43": {
+          "score": 1560,
+          "coins": 520
+        },
+        "44": {
+          "score": 2490,
+          "coins": 830
+        },
+        "45": {
+          "score": 1520,
+          "coins": 506
+        },
+        "46": {
+          "score": 1300,
+          "coins": 433
+        },
+        "47": {
+          "score": 2220,
+          "coins": 740
+        },
+        "48": {
+          "score": 1330,
+          "coins": 443
+        },
+        "49": {
+          "score": 1400,
+          "coins": 466
+        },
+        "50": {
+          "score": 1870,
+          "coins": 623
+        },
+        "51": {
+          "score": 1390,
+          "coins": 463
+        },
+        "52": {
+          "score": 360,
+          "coins": 120
+        },
+        "53": {
+          "score": 730,
+          "coins": 243
+        },
+        "54": {
+          "score": 740,
+          "coins": 246
+        },
+        "55": {
+          "score": 1840,
+          "coins": 613
+        },
+        "56": {
+          "score": 1750,
+          "coins": 583
+        },
+        "57": {
+          "score": 1080,
+          "coins": 360
+        }
+      }
     }
   ],
   "scores": [

@@ -587,7 +587,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 58897,
+      "coins": 8897,
       "owned": [
         "char_default",
         "acc_bee",
@@ -3875,6 +3875,13 @@
       "puzzle": 50,
       "score": 970,
       "timestamp": 1796246524533
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 58,
+      "score": 1460,
+      "timestamp": 1796251824035
     }
   ],
   "submissions": [

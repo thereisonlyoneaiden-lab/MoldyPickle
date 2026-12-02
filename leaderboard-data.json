@@ -1997,7 +1997,8 @@
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
-        "acc_picklet"
+        "acc_picklet",
+        "acc_cat"
       ],
       "claimedAdvent": [
         1,

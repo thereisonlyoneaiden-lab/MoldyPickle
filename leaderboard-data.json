@@ -173,7 +173,8 @@
         "acc_lollipop",
         "acc_headphones",
         "acc_cap",
-        "acc_hats"
+        "acc_hats",
+        "acc_psychic"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -191,7 +192,8 @@
         "pickle_muncher",
         "pickle_above_all",
         "puzzle_lord",
-        "stylish"
+        "stylish",
+        "psychic"
       ],
       "completedPuzzles": [
         56,

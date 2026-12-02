@@ -2836,21 +2836,23 @@
     {
       "code": "NJCUJ",
       "username": "mrs bumface",
-      "coins": 1000,
+      "coins": 1100,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [],
       "completedPuzzles": [],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
-      "puzzleRewards": {}
+      "puzzleRewards": {},
+      "avatarBg": "#ffffff"
     },
     {
       "code": "GSQWL",

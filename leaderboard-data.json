@@ -1684,14 +1684,15 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 19701,
+      "coins": 12201,
       "owned": [
         "char_default",
         "char_void",
         "acc_jar",
         "acc_snow",
         "acc_picklet",
-        "acc_hats"
+        "acc_hats",
+        "acc_cat"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

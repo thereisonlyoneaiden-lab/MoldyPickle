@@ -1365,7 +1365,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 4186,
+      "coins": 4352,
       "owned": [
         "char_default",
         "acc_redbelt",
@@ -1404,6 +1404,10 @@
         "57": {
           "score": 1150,
           "coins": 383
+        },
+        "58": {
+          "score": 250,
+          "coins": 166
         }
       },
       "unlockedAchievements": [
@@ -1412,7 +1416,8 @@
       ],
       "completedPuzzles": [
         56,
-        57
+        57,
+        58
       ],
       "permGoldName": false,
       "permGreenBg": false,

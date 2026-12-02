@@ -3818,7 +3818,9 @@
         "acc_mod_crown"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_mod_crown"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [],

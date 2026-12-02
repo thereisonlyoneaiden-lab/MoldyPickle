@@ -1401,7 +1401,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 31536,
+      "coins": 37536,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1437,7 +1437,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "puzzle_lord"
+        "puzzle_lord",
+        "helping_hand"
       ],
       "completedPuzzles": [
         58

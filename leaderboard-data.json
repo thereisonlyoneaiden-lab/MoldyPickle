@@ -1997,7 +1997,6 @@
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
-        "acc_carrot",
         "acc_redact",
         "acc_claws",
         "acc_picklet"

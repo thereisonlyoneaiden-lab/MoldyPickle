@@ -570,7 +570,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 4461,
+      "coins": 4561,
       "owned": [
         "char_default",
         "acc_bee",
@@ -604,7 +604,8 @@
         "acc_sword"
       ],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",

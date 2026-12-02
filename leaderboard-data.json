@@ -1684,9 +1684,10 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 31676,
+      "coins": 24176,
       "owned": [
-        "char_default"
+        "char_default",
+        "char_void"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -1983,7 +1984,8 @@
           "score": 780,
           "coins": 260
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "demonic vampire",

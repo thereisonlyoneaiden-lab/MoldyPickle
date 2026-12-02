@@ -1698,14 +1698,15 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 31776,
+      "coins": 32776,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "claimedAdvent": [
-        2
+        2,
+        1
       ],
       "unlockedAchievements": [
         "first_bite",

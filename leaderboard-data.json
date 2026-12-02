@@ -1960,7 +1960,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 7639,
+      "coins": 7739,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2003,7 +2003,8 @@
         "acc_picklet"
       ],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",

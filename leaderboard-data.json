@@ -1690,19 +1690,22 @@
         "char_void",
         "acc_jar",
         "acc_snow",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_hats"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_jar",
-        "acc_snow"
+        "acc_snow",
+        "acc_picklet"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
-        "what_a_bargain"
+        "what_a_bargain",
+        "stylish"
       ],
       "completedPuzzles": [
         56,

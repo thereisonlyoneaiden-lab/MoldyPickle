@@ -172,7 +172,8 @@
         "acc_redbelt",
         "acc_lollipop",
         "acc_headphones",
-        "acc_cap"
+        "acc_cap",
+        "acc_hats"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -188,7 +189,8 @@
         "first_bite",
         "pickle_muncher",
         "pickle_above_all",
-        "puzzle_lord"
+        "puzzle_lord",
+        "stylish"
       ],
       "completedPuzzles": [
         56,
@@ -481,7 +483,8 @@
           "score": 360,
           "coins": 120
         }
-      }
+      },
+      "avatarBg": "#69eb05"
     },
     {
       "username": "juicy knight",

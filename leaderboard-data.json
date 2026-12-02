@@ -1365,16 +1365,20 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 3086,
+      "coins": 4186,
       "owned": [
         "char_default",
-        "acc_redbelt"
+        "acc_redbelt",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_mod_crown"
       ],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        2,
+        1
+      ],
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "44": {
@@ -1403,7 +1407,8 @@
         }
       },
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "psychic"
       ],
       "completedPuzzles": [
         56,

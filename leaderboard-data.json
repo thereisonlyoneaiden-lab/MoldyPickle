@@ -143,7 +143,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 31915,
+      "coins": 1915,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -3837,6 +3837,13 @@
       "puzzle": 58,
       "score": 240,
       "timestamp": 1796246213318
+    },
+    {
+      "code": "WPSTG",
+      "username": "chive the hedgehog",
+      "puzzle": 58,
+      "score": 1460,
+      "timestamp": 1796246315486
     }
   ],
   "submissions": [

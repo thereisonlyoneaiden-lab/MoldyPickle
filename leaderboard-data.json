@@ -2815,9 +2815,10 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 7393,
+      "coins": 6118,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_jar"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -2830,7 +2831,8 @@
       "unlockedAchievements": [
         "first_bite",
         "gherking",
-        "pickle_muncher"
+        "pickle_muncher",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         1,

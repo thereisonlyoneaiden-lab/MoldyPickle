@@ -949,7 +949,8 @@
         "char_void",
         "char_chess",
         "char_golden",
-        "acc_hats"
+        "acc_hats",
+        "acc_psychic"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -967,7 +968,8 @@
         "gherking",
         "helping_hand",
         "puzzle_lord",
-        "stylish"
+        "stylish",
+        "psychic"
       ],
       "completedPuzzles": [
         43,

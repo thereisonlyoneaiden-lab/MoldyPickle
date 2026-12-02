@@ -2398,7 +2398,8 @@
       "coins": 3259,
       "owned": [
         "char_default",
-        "acc_redact"
+        "acc_redact",
+        "acc_mod_crown"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

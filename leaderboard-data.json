@@ -1711,7 +1711,9 @@
         "acc_music",
         "acc_bee",
         "acc_sword",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_cap",
+        "acc_redact"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

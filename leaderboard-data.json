@@ -1684,18 +1684,20 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 24176,
+      "coins": 22901,
       "owned": [
         "char_default",
-        "char_void"
+        "char_void",
+        "acc_jar"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_void",
       "equippedAccs": [],
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "puzzle_lord"
+        "puzzle_lord",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         56,

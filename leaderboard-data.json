@@ -3814,7 +3814,8 @@
       "username": "batman toilet paper",
       "coins": 0,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_mod_crown"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

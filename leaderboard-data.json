@@ -570,7 +570,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 4561,
+      "coins": 5346,
       "owned": [
         "char_default",
         "acc_bee",
@@ -593,7 +593,8 @@
         "acc_glasses",
         "acc_tophat",
         "acc_wings",
-        "acc_hats"
+        "acc_hats",
+        "acc_cap"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
@@ -615,7 +616,8 @@
         "gherking",
         "zoologist",
         "stylish",
-        "pickle_above_all"
+        "pickle_above_all",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         43,

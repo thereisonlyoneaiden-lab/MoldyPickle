@@ -1960,7 +1960,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 7767,
+      "coins": 9067,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1999,7 +1999,8 @@
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
-        "acc_picklet"
+        "acc_picklet",
+        "acc_psychic"
       ],
       "claimedAdvent": [
         1,
@@ -2013,7 +2014,8 @@
         "puzzle_lord",
         "zoologist",
         "stylish",
-        "psychic"
+        "psychic",
+        "mom_look"
       ],
       "completedPuzzles": [
         45,

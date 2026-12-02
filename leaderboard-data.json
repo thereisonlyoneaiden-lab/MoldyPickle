@@ -2820,7 +2820,9 @@
         "char_default"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_mod_crown"
+      ],
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

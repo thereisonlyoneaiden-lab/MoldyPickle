@@ -1994,7 +1994,8 @@
         "acc_music",
         "acc_jar",
         "acc_hats",
-        "acc_snow"
+        "acc_snow",
+        "acc_psychic"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
@@ -2011,7 +2012,8 @@
         "helping_hand",
         "puzzle_lord",
         "zoologist",
-        "stylish"
+        "stylish",
+        "psychic"
       ],
       "completedPuzzles": [
         45,

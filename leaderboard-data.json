@@ -3615,7 +3615,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 7357,
+      "coins": 8357,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -3634,9 +3634,12 @@
         "acc_cat",
         "acc_picklet",
         "acc_tophat",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_carrot"
       ],
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [
         "first_bite",
         "gherking",

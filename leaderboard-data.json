@@ -2815,7 +2815,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 3700,
+      "coins": 6293,
       "owned": [
         "char_default"
       ],
@@ -2841,8 +2841,26 @@
       ],
       "permGoldName": false,
       "permGreenBg": false,
-      "legacyPointsConverted": false,
-      "puzzleRewards": {}
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1920,
+          "coins": 640
+        },
+        "2": {
+          "score": 1960,
+          "coins": 653
+        },
+        "3": {
+          "score": 1920,
+          "coins": 640
+        },
+        "8": {
+          "score": 1980,
+          "coins": 660
+        }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "code": "VNFGU",

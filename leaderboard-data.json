@@ -2536,7 +2536,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 43075,
+      "coins": 23075,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2580,7 +2580,8 @@
         "stylish",
         "psychic",
         "what_a_bargain",
-        "mom_look"
+        "mom_look",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         56,
@@ -2642,7 +2643,7 @@
         2,
         58
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -3829,7 +3830,15 @@
       "puzzleRewards": {}
     }
   ],
-  "scores": [],
+  "scores": [
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 58,
+      "score": 240,
+      "timestamp": 1796246213318
+    }
+  ],
   "submissions": [
     {
       "category": "type of cylindrical object",

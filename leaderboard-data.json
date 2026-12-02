@@ -1684,7 +1684,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 6401,
+      "coins": 4601,
       "owned": [
         "char_default",
         "char_void",
@@ -1694,7 +1694,8 @@
         "acc_hats",
         "acc_cat",
         "acc_music",
-        "acc_bee"
+        "acc_bee",
+        "acc_sword"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
@@ -1703,7 +1704,9 @@
         "acc_picklet",
         "acc_hats",
         "acc_cat",
-        "acc_music"
+        "acc_music",
+        "acc_bee",
+        "acc_sword"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [
@@ -1711,7 +1714,8 @@
         "pickle_muncher",
         "puzzle_lord",
         "what_a_bargain",
-        "stylish"
+        "stylish",
+        "zoologist"
       ],
       "completedPuzzles": [
         56,
@@ -1773,7 +1777,7 @@
         57
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

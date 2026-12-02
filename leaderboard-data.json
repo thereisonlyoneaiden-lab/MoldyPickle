@@ -1684,7 +1684,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 1936,
+      "coins": 436,
       "owned": [
         "char_default",
         "char_void",
@@ -1700,7 +1700,8 @@
         "acc_redact",
         "acc_cap",
         "acc_headphones",
-        "acc_wings"
+        "acc_wings",
+        "char_golden"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

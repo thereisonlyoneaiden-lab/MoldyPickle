@@ -3096,7 +3096,8 @@
         "char_rainbow",
         "char_chess",
         "char_goblin",
-        "char_traffic"
+        "char_traffic",
+        "acc_mod_crown"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

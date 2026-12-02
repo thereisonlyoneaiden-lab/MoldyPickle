@@ -592,7 +592,8 @@
         "acc_sunglasses",
         "acc_glasses",
         "acc_tophat",
-        "acc_wings"
+        "acc_wings",
+        "acc_hats"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
@@ -611,7 +612,8 @@
         "puzzle_lord",
         "helping_hand",
         "gherking",
-        "zoologist"
+        "zoologist",
+        "stylish"
       ],
       "completedPuzzles": [
         43,
@@ -904,7 +906,8 @@
           "score": 2210,
           "coins": 736
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "phil Running",

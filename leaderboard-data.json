@@ -7428,6 +7428,19 @@
       "explanation": "DC character",
       "credit": "Marc",
       "timestamp": 1796233353305
+    },
+    {
+      "id": "sub_1796233665007_vlm82",
+      "category": "Thing Tatsuki Fujimoto has done",
+      "choices": [
+        "Fell in love with Hatsune Miku",
+        "Enjoy being kicked of his bike",
+        "Eat a dead goldfish",
+        "Pretend to be a little girl online"
+      ],
+      "explanation": "Didn't do it",
+      "credit": "Marc",
+      "timestamp": 1796233665008
     }
   ],
   "banned": [

@@ -1684,7 +1684,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 10201,
+      "coins": 6401,
       "owned": [
         "char_default",
         "char_void",
@@ -1693,7 +1693,8 @@
         "acc_picklet",
         "acc_hats",
         "acc_cat",
-        "acc_music"
+        "acc_music",
+        "acc_bee"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
@@ -1701,7 +1702,8 @@
         "acc_snow",
         "acc_picklet",
         "acc_hats",
-        "acc_cat"
+        "acc_cat",
+        "acc_music"
       ],
       "claimedAdvent": [],
       "unlockedAchievements": [

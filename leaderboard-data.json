@@ -2605,7 +2605,7 @@
         "acc_psychic",
         "char_traffic"
       ],
-      "equippedChar": "char_goblin",
+      "equippedChar": "char_traffic",
       "equippedAccs": [
         "acc_picklet",
         "acc_jar",

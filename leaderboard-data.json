@@ -3268,7 +3268,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 28898,
+      "coins": 28448,
       "owned": [
         "char_default",
         "char_golden",
@@ -3282,7 +3282,8 @@
         "char_chess",
         "char_goblin",
         "char_traffic",
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_wings"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

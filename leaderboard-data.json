@@ -3912,7 +3912,7 @@
     {
       "code": "EAPEL",
       "username": "potato brother",
-      "coins": 2354,
+      "coins": 7354,
       "owned": [
         "char_default"
       ],
@@ -3921,7 +3921,8 @@
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "gherking"
       ],
       "completedPuzzles": [
         59,
@@ -4020,6 +4021,14 @@
       "score": 1185,
       "isDaily": true,
       "timestamp": 1796328122383
+    },
+    {
+      "code": "EAPEL",
+      "username": "potato brother",
+      "puzzle": 59,
+      "score": 1650,
+      "isDaily": true,
+      "timestamp": 1796329214675
     }
   ],
   "submissions": [

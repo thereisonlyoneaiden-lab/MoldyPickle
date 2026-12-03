@@ -1464,8 +1464,7 @@
       "equippedChar": "char_snowman",
       "equippedAccs": [
         "acc_tophat",
-        "acc_bee",
-        "acc_cat"
+        "acc_bee"
       ],
       "claimedAdvent": [
         1,
@@ -1477,14 +1476,15 @@
         "puzzle_lord",
         "helping_hand",
         "what_a_bargain",
-        "stylish"
+        "stylish",
+        "zoologist"
       ],
       "completedPuzzles": [
         58,
         59
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

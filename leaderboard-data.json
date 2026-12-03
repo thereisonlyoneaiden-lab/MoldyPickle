@@ -963,7 +963,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 2088,
+      "coins": 4688,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1005,7 +1005,8 @@
         "stylish",
         "psychic",
         "what_a_bargain",
-        "pickle_above_all"
+        "pickle_above_all",
+        "mom_look"
       ],
       "completedPuzzles": [
         43,

@@ -632,8 +632,7 @@
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
-        "acc_music",
-        "acc_sword"
+        "acc_music"
       ],
       "claimedAdvent": [
         1,

@@ -2608,7 +2608,8 @@
       "equippedChar": "char_traffic",
       "equippedAccs": [
         "acc_picklet",
-        "acc_jar"
+        "acc_jar",
+        "acc_hats"
       ],
       "claimedAdvent": [
         1,

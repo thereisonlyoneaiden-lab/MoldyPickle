@@ -2527,7 +2527,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 23398,
+      "coins": 27314,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2555,12 +2555,12 @@
         "acc_jar",
         "acc_lasereyes",
         "acc_redbelt",
-        "acc_tophat",
-        "acc_psychic"
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -2633,7 +2633,8 @@
         4,
         3,
         2,
-        58
+        58,
+        59
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -2783,9 +2784,25 @@
           "score": 1940,
           "coins": 646
         },
+        "47": {
+          "score": 1680,
+          "coins": 1120
+        },
+        "48": {
+          "score": 1200,
+          "coins": 800
+        },
+        "49": {
+          "score": 0,
+          "coins": 0
+        },
         "50": {
           "score": 970,
           "coins": 323
+        },
+        "51": {
+          "score": 1665,
+          "coins": 1110
         },
         "52": {
           "score": 2250,
@@ -2814,6 +2831,10 @@
         "58": {
           "score": 380,
           "coins": 126
+        },
+        "59": {
+          "score": 730,
+          "coins": 486
         }
       },
       "avatarBg": "#52d6fc"
@@ -3937,6 +3958,14 @@
       "score": 250,
       "isDaily": true,
       "timestamp": 1796327353216
+    },
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 59,
+      "score": 1675,
+      "isDaily": true,
+      "timestamp": 1796327375516
     }
   ],
   "submissions": [

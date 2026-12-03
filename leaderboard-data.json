@@ -509,7 +509,8 @@
         "acc_wings",
         "acc_picklet",
         "char_golden",
-        "acc_hats"
+        "acc_hats",
+        "acc_psychic"
       ],
       "equippedChar": "char_golden",
       "equippedAccs": [
@@ -523,7 +524,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "stylish"
+        "stylish",
+        "psychic"
       ],
       "completedPuzzles": [
         43,

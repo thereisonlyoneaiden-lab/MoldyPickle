@@ -3269,7 +3269,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 26982,
+      "coins": 43020,
       "owned": [
         "char_default",
         "char_golden",
@@ -3306,7 +3306,9 @@
         "pickle_muncher",
         "puzzle_lord",
         "what_a_bargain",
-        "stylish"
+        "stylish",
+        "mom_look",
+        "helping_hand"
       ],
       "completedPuzzles": [
         51,
@@ -3365,7 +3367,9 @@
         54,
         55,
         56,
-        57
+        57,
+        58,
+        59
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3598,6 +3602,14 @@
         "57": {
           "score": 1080,
           "coins": 360
+        },
+        "58": {
+          "score": 950,
+          "coins": 632
+        },
+        "59": {
+          "score": 1210,
+          "coins": 806
         }
       }
     },

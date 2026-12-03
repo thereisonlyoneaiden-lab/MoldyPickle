@@ -1421,7 +1421,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 57536,
+      "coins": 37536,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1460,7 +1460,8 @@
         "helping_hand"
       ],
       "completedPuzzles": [
-        58
+        58,
+        59
       ],
       "permGoldName": false,
       "permGreenBg": false,

@@ -3269,7 +3269,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 42019,
+      "coins": 17019,
       "owned": [
         "char_default",
         "char_golden",
@@ -3288,9 +3288,10 @@
         "acc_sword",
         "acc_picklet",
         "acc_hats",
-        "char_gradient"
+        "char_gradient",
+        "char_kies"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_wings",
         "acc_sword",

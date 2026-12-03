@@ -3908,6 +3908,43 @@
           "coins": 166
         }
       }
+    },
+    {
+      "code": "EAPEL",
+      "username": "potato brother",
+      "coins": 2354,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        59,
+        1,
+        2
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1190,
+          "coins": 792
+        },
+        "2": {
+          "score": 695,
+          "coins": 462
+        },
+        "59": {
+          "score": 1050,
+          "coins": 700
+        }
+      }
     }
   ],
   "scores": [

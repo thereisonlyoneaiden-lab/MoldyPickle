@@ -1004,7 +1004,8 @@
         "puzzle_lord",
         "stylish",
         "psychic",
-        "what_a_bargain"
+        "what_a_bargain",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         43,
@@ -1067,7 +1068,7 @@
         58,
         59
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {

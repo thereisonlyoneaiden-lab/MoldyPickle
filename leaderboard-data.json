@@ -3925,10 +3925,11 @@
     {
       "code": "EAPEL",
       "username": "potato brother",
-      "coins": 7054,
+      "coins": 6604,
       "owned": [
         "char_default",
-        "char_banana"
+        "char_banana",
+        "acc_wings"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [],

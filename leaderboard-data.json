@@ -3920,9 +3920,10 @@
     {
       "code": "EAPEL",
       "username": "potato brother",
-      "coins": 7354,
+      "coins": 7054,
       "owned": [
-        "char_default"
+        "char_default",
+        "char_banana"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

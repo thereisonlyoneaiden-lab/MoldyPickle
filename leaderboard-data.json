@@ -1461,10 +1461,9 @@
         "acc_cat",
         "acc_bee"
       ],
-      "equippedChar": "char_snowman",
+      "equippedChar": "char_golden",
       "equippedAccs": [
-        "acc_tophat",
-        "acc_bee"
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1,

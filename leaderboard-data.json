@@ -1385,7 +1385,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69696669,
+      "coins": 69701669,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1422,9 +1422,12 @@
       },
       "unlockedAchievements": [
         "first_bite",
-        "what_a_bargain"
+        "what_a_bargain",
+        "gherking"
       ],
-      "completedPuzzles": [],
+      "completedPuzzles": [
+        59
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "avatarBg": "#fffa61"

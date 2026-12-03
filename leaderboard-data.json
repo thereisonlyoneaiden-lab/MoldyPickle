@@ -500,7 +500,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 4282,
+      "coins": 9282,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -525,7 +525,8 @@
         "first_bite",
         "pickle_muncher",
         "stylish",
-        "psychic"
+        "psychic",
+        "gherking"
       ],
       "completedPuzzles": [
         43,

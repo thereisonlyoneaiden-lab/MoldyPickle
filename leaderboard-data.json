@@ -3269,7 +3269,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 43020,
+      "coins": 42019,
       "owned": [
         "char_default",
         "char_golden",
@@ -3287,7 +3287,8 @@
         "acc_wings",
         "acc_sword",
         "acc_picklet",
-        "acc_hats"
+        "acc_hats",
+        "char_gradient"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -3295,7 +3296,7 @@
         "acc_sword",
         "acc_picklet"
       ],
-      "avatarBg": "#707070",
+      "avatarBg": "#b51a00",
       "claimedAdvent": [
         1,
         2,

@@ -2608,9 +2608,7 @@
       "equippedChar": "char_traffic",
       "equippedAccs": [
         "acc_picklet",
-        "acc_jar",
-        "acc_lasereyes",
-        "acc_redbelt"
+        "acc_jar"
       ],
       "claimedAdvent": [
         1,

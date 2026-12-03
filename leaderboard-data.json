@@ -1460,8 +1460,7 @@
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [
-        "acc_tophat",
-        "acc_hats"
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1,

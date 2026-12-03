@@ -3843,12 +3843,13 @@
       "unlockedAchievements": [
         "first_bite",
         "psychic",
-        "gherking"
+        "gherking",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         59
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {

@@ -1432,7 +1432,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 37536,
+      "coins": 39980,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1454,9 +1454,11 @@
         "char_rainbow",
         "char_chess",
         "char_goblin",
-        "char_traffic"
+        "char_traffic",
+        "acc_snow",
+        "acc_hats"
       ],
-      "equippedChar": "char_snowman",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_tophat"
       ],
@@ -1468,7 +1470,9 @@
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
-        "helping_hand"
+        "helping_hand",
+        "what_a_bargain",
+        "stylish"
       ],
       "completedPuzzles": [
         58,
@@ -1709,9 +1713,13 @@
         "58": {
           "score": 1355,
           "coins": 451
+        },
+        "59": {
+          "score": 1180,
+          "coins": 786
         }
       },
-      "avatarBg": "#000000"
+      "avatarBg": "#8f1515"
     },
     {
       "username": "the incredible uncharacteristical",

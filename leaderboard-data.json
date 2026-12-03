@@ -143,7 +143,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 3161,
+      "coins": 4819,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -175,7 +175,8 @@
         "acc_cap",
         "acc_hats",
         "acc_psychic",
-        "acc_cat"
+        "acc_cat",
+        "acc_snow"
       ],
       "equippedChar": "char_chess",
       "equippedAccs": [
@@ -199,7 +200,8 @@
         "stylish",
         "psychic",
         "gherking",
-        "mom_look"
+        "mom_look",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         56,

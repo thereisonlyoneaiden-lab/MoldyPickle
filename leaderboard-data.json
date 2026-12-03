@@ -602,7 +602,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 9178,
+      "coins": 78,
       "owned": [
         "char_default",
         "acc_bee",
@@ -628,12 +628,11 @@
         "acc_hats",
         "acc_cap",
         "acc_mod_crown",
-        "acc_psychic"
+        "acc_psychic",
+        "char_clown"
       ],
       "equippedChar": "char_kies",
-      "equippedAccs": [
-        "acc_music"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [
         1,
         2,

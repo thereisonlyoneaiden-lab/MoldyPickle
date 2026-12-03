@@ -963,7 +963,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 9873,
+      "coins": 273,
       "owned": [
         "char_default",
         "char_snowman",
@@ -979,7 +979,8 @@
         "char_chess",
         "char_golden",
         "acc_hats",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_pistols"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -990,7 +991,8 @@
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3
       ],
       "unlockedAchievements": [
         "first_bite",

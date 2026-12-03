@@ -1385,11 +1385,12 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69701669,
+      "coins": 69702731,
       "owned": [
         "char_default",
         "acc_mod_crown",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -1418,12 +1419,17 @@
         "55": {
           "score": 390,
           "coins": 130
+        },
+        "59": {
+          "score": 1595,
+          "coins": 1062
         }
       },
       "unlockedAchievements": [
         "first_bite",
         "what_a_bargain",
-        "gherking"
+        "gherking",
+        "psychic"
       ],
       "completedPuzzles": [
         59

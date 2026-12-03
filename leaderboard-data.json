@@ -3268,7 +3268,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 28448,
+      "coins": 29582,
       "owned": [
         "char_default",
         "char_golden",
@@ -3283,10 +3283,13 @@
         "char_goblin",
         "char_traffic",
         "acc_mod_crown",
-        "acc_wings"
+        "acc_wings",
+        "acc_sword"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_wings"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,
@@ -3295,7 +3298,8 @@
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
-        "puzzle_lord"
+        "puzzle_lord",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         51,

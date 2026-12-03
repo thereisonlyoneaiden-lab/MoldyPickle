@@ -3883,26 +3883,24 @@
     {
       "code": "XGUDM",
       "username": "kapow uncharacteristical",
-      "coins": 7666,
+      "coins": 69696669,
       "owned": [
         "char_default",
         "acc_mod_crown",
-        "acc_psychic"
+        "acc_picklet"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
-      "avatarBg": "#ffffff",
+      "equippedAccs": [
+        "acc_mod_crown"
+      ],
+      "avatarBg": "#fffa61",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "psychic",
-        "gherking",
-        "pickle_above_all"
+        "what_a_bargain"
       ],
-      "completedPuzzles": [
-        59
-      ],
-      "permGoldName": true,
+      "completedPuzzles": [],
+      "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -3925,10 +3923,6 @@
         "55": {
           "score": 390,
           "coins": 130
-        },
-        "59": {
-          "score": 250,
-          "coins": 166
         }
       }
     },

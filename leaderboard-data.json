@@ -3856,9 +3856,7 @@
         "acc_psychic"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        "acc_mod_crown"
-      ],
+      "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [

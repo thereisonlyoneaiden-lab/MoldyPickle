@@ -963,7 +963,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 29673,
+      "coins": 9873,
       "owned": [
         "char_default",
         "char_snowman",
@@ -989,7 +989,8 @@
         "acc_headphones"
       ],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",

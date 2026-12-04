@@ -4634,12 +4634,13 @@
     {
       "code": "XEDVM",
       "username": "cheese kaboom",
-      "coins": 18349,
+      "coins": 3349,
       "owned": [
         "char_default",
         "char_golden",
         "acc_wings",
-        "acc_claws"
+        "acc_claws",
+        "acc_crown"
       ],
       "equippedChar": "char_golden",
       "equippedAccs": [

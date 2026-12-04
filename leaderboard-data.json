@@ -4791,11 +4791,10 @@
         "char_gradient",
         "char_void"
       ],
-      "equippedChar": "char_gradient",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_headphones",
-        "acc_music",
-        "acc_wings"
+        "acc_music"
       ],
       "avatarBg": "#219c8b",
       "claimedAdvent": [

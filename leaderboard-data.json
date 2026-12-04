@@ -5662,6 +5662,19 @@
       "explanation": "It is",
       "credit": "James",
       "timestamp": 1796416750323
+    },
+    {
+      "id": "sub_1796421761072_fdg3r",
+      "category": "Weird history",
+      "choices": [
+        "In Switzerland, it is illegal to flush a toilet after 10:00 PM in an apartment building.",
+        "In Switzerland, it is illegal to own just one guinea pig.",
+        "In Singapore, importing and selling chewing gum has been banned since 1992",
+        "In Milan, Italy, it is legally required to smile at all times, except during funerals or hospital visits."
+      ],
+      "explanation": "• While Swiss apartment buildings often have strict quiet-hour house rules, there is no national law banning flushing toilets after 10:00 PM. However, Swiss animal welfare laws genuinely prohibit keeping a single guinea pig because they are social animals, Singapore strictly regulates chewing gum, and Milan still has an unrepealed Austro-Hungarian-era ordinance requiring smiles.",
+      "credit": "Riley",
+      "timestamp": 1796421761435
     }
   ],
   "banned": [

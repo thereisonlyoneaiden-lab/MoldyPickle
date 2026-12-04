@@ -2667,7 +2667,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 22278,
+      "coins": 20778,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2691,7 +2691,8 @@
         "char_banana",
         "acc_redact",
         "acc_crown",
-        "acc_wings"
+        "acc_wings",
+        "char_chess"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

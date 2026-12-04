@@ -2168,9 +2168,7 @@
         "char_gradient"
       ],
       "equippedChar": "char_void",
-      "equippedAccs": [
-        "acc_redact"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [
         1,
         2,

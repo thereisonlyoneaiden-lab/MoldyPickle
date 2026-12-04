@@ -2700,14 +2700,15 @@
         "char_golden",
         "acc_snow"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_picklet",
         "acc_jar",
         "acc_carrot",
         "acc_crown",
         "acc_wings",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_redact"
       ],
       "claimedAdvent": [
         1,

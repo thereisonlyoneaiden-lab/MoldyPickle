@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 7598,
+      "coins": 8764,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4548,6 +4548,10 @@
         "59": {
           "score": 250,
           "coins": 166
+        },
+        "60": {
+          "score": 1750,
+          "coins": 1166
         }
       }
     }
@@ -4721,6 +4725,14 @@
       "score": 1000,
       "isDaily": true,
       "timestamp": 1796415365008
+    },
+    {
+      "code": "KUIDS",
+      "username": "pencil star",
+      "puzzle": 60,
+      "score": 1735,
+      "isDaily": true,
+      "timestamp": 1796415438664
     }
   ],
   "submissions": [

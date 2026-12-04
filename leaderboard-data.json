@@ -4266,7 +4266,10 @@
         "acc_pistols",
         "acc_cap",
         "acc_lollipop",
-        "acc_redbelt"
+        "acc_redbelt",
+        "acc_carrot",
+        "acc_glasses",
+        "acc_sunglasses"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

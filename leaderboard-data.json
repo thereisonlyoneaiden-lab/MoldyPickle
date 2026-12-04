@@ -4780,7 +4780,7 @@
     {
       "code": "CDIEQ",
       "username": "lava scrabbler",
-      "coins": 5428,
+      "coins": 6658,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -4824,7 +4824,8 @@
         2,
         3,
         4,
-        57
+        57,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4845,6 +4846,14 @@
         "4": {
           "score": 685,
           "coins": 456
+        },
+        "56": {
+          "score": 705,
+          "coins": 470
+        },
+        "57": {
+          "score": 1140,
+          "coins": 760
         },
         "58": {
           "score": 1145,

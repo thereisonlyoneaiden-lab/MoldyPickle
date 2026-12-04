@@ -4259,7 +4259,6 @@
         "acc_music",
         "acc_cat",
         "acc_redact",
-        "acc_redbelt",
         "acc_cap",
         "acc_headphones",
         "acc_crown",
@@ -4268,7 +4267,6 @@
         "acc_carrot",
         "acc_pistols",
         "acc_snow",
-        "acc_wings",
         "acc_none",
         "acc_tophat"
       ],

@@ -2705,11 +2705,9 @@
         "acc_picklet",
         "acc_jar",
         "acc_carrot",
-        "acc_redact",
         "acc_crown",
         "acc_wings",
-        "acc_lollipop",
-        "acc_snow"
+        "acc_lollipop"
       ],
       "claimedAdvent": [
         1,

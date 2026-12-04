@@ -4596,6 +4596,24 @@
           "coins": 1166
         }
       }
+    },
+    {
+      "code": "AGLBU",
+      "username": "bubble potato",
+      "coins": 0,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [],
+      "unlockedAchievements": [],
+      "completedPuzzles": [],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {}
     }
   ],
   "scores": [

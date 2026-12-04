@@ -4776,6 +4776,82 @@
           "coins": 260
         }
       }
+    },
+    {
+      "code": "CDIEQ",
+      "username": "lava scrabbler",
+      "coins": 11728,
+      "owned": [
+        "char_default",
+        "acc_psychic",
+        "acc_headphones",
+        "acc_music",
+        "acc_wings",
+        "acc_hats",
+        "char_gradient"
+      ],
+      "equippedChar": "char_gradient",
+      "equippedAccs": [
+        "acc_headphones",
+        "acc_music",
+        "acc_wings"
+      ],
+      "avatarBg": "#219c8b",
+      "claimedAdvent": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "unlockedAchievements": [
+        "first_bite",
+        "psychic",
+        "gherking",
+        "what_a_bargain",
+        "stylish"
+      ],
+      "completedPuzzles": [
+        60,
+        59,
+        58,
+        1,
+        2,
+        3,
+        4
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 695,
+          "coins": 462
+        },
+        "2": {
+          "score": 670,
+          "coins": 446
+        },
+        "3": {
+          "score": 910,
+          "coins": 606
+        },
+        "4": {
+          "score": 685,
+          "coins": 456
+        },
+        "58": {
+          "score": 1145,
+          "coins": 762
+        },
+        "59": {
+          "score": 1095,
+          "coins": 730
+        },
+        "60": {
+          "score": 1365,
+          "coins": 910
+        }
+      }
     }
   ],
   "scores": [

@@ -3371,7 +3371,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 4019,
+      "coins": 5935,
       "owned": [
         "char_default",
         "char_golden",
@@ -3404,7 +3404,8 @@
       "claimedAdvent": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -3716,6 +3717,10 @@
         "59": {
           "score": 1210,
           "coins": 806
+        },
+        "60": {
+          "score": 1375,
+          "coins": 916
         }
       }
     },

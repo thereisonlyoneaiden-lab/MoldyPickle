@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 21187,
+      "coins": 6187,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4241,7 +4241,8 @@
         "char_goblin",
         "char_chess",
         "acc_pistols",
-        "acc_snow"
+        "acc_snow",
+        "acc_crown"
       ],
       "equippedChar": "char_traffic",
       "equippedAccs": [
@@ -4265,7 +4266,8 @@
         "acc_snow",
         "acc_claws",
         "acc_cap",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_wings"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [

@@ -4138,7 +4138,7 @@
     {
       "code": "XVNCO",
       "username": "pencil bartius",
-      "coins": 5157,
+      "coins": 5557,
       "owned": [
         "char_default",
         "acc_wings"
@@ -4155,9 +4155,12 @@
         4
       ],
       "unlockedAchievements": [
-        "what_a_bargain"
+        "what_a_bargain",
+        "first_bite"
       ],
-      "completedPuzzles": [],
+      "completedPuzzles": [
+        60
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,

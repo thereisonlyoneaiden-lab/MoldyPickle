@@ -4144,7 +4144,9 @@
         "acc_wings"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_wings"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,

@@ -2700,7 +2700,7 @@
         "char_golden",
         "acc_snow"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_picklet",
         "acc_jar",

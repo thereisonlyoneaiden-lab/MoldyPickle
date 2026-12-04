@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 7055,
+      "coins": 27387,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4270,7 +4270,8 @@
         "zoologist",
         "stylish",
         "psychic",
-        "what_a_bargain"
+        "what_a_bargain",
+        "puzzle_lord"
       ],
       "completedPuzzles": [
         1,
@@ -4331,7 +4332,8 @@
         60,
         47,
         46,
-        45
+        45,
+        48
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -4513,11 +4515,19 @@
           "score": 1160,
           "coins": 386
         },
+        "45": {
+          "score": 250,
+          "coins": 166
+        },
         "46": {
           "score": 0,
           "coins": 0
         },
         "47": {
+          "score": 250,
+          "coins": 166
+        },
+        "48": {
           "score": 250,
           "coins": 166
         },

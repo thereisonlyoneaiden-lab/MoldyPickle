@@ -2130,7 +2130,8 @@
         "stylish",
         "psychic",
         "mom_look",
-        "what_a_bargain"
+        "what_a_bargain",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         45,
@@ -2194,7 +2195,7 @@
         59,
         60
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {

@@ -4263,7 +4263,9 @@
         "acc_music",
         "acc_cat",
         "acc_picklet",
-        "acc_snow"
+        "acc_snow",
+        "acc_pistols",
+        "acc_hats"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

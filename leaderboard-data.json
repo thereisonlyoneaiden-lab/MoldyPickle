@@ -1302,7 +1302,7 @@
     {
       "username": "walala flying",
       "code": "ZRLPV",
-      "coins": 15765,
+      "coins": 17607,
       "owned": [
         "char_default"
       ],
@@ -1339,7 +1339,8 @@
         51,
         52,
         11,
-        60
+        60,
+        59
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -1424,6 +1425,14 @@
         "52": {
           "score": 1510,
           "coins": 503
+        },
+        "59": {
+          "score": 1615,
+          "coins": 1076
+        },
+        "60": {
+          "score": 1150,
+          "coins": 766
         }
       },
       "avatarBg": "#ffffff"

@@ -5545,6 +5545,19 @@
       "explanation": "Bet your not wearing it",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796336026206
+    },
+    {
+      "id": "sub_1796416450179_vntm9",
+      "category": "Football team",
+      "choices": [
+        "Manchester town",
+        "Ipswich town",
+        "Wolverhampton wanderers",
+        "Wycombe wanderers"
+      ],
+      "explanation": "It is",
+      "credit": "James",
+      "timestamp": 1796416450387
     }
   ],
   "banned": [

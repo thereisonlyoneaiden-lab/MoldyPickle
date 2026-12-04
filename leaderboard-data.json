@@ -4134,6 +4134,24 @@
           "coins": 700
         }
       }
+    },
+    {
+      "code": "XVNCO",
+      "username": "pencil bartius",
+      "coins": 0,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [],
+      "unlockedAchievements": [],
+      "completedPuzzles": [],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {}
     }
   ],
   "scores": [

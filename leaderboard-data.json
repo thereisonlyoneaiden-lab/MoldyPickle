@@ -4261,14 +4261,14 @@
         "acc_redact",
         "acc_cap",
         "acc_headphones",
-        "acc_crown",
         "acc_bee",
         "acc_picklet",
         "acc_carrot",
         "acc_pistols",
         "acc_snow",
         "acc_none",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_crown"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

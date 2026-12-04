@@ -4270,7 +4270,8 @@
         "acc_none",
         "acc_carrot",
         "acc_pistols",
-        "acc_snow"
+        "acc_snow",
+        "acc_wings"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

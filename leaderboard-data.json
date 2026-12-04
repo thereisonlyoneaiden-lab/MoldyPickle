@@ -32,14 +32,16 @@
     {
       "username": "beedy scrabbler",
       "code": "NSSVD",
-      "coins": 0,
+      "coins": 2000,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "avatarBg": "#ffffff",
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [],
       "completedPuzzles": [],
       "permGoldName": false,

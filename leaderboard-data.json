@@ -640,7 +640,8 @@
         "acc_picklet",
         "acc_music",
         "acc_sword",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_mod_crown"
       ],
       "claimedAdvent": [
         1,

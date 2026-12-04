@@ -4265,7 +4265,9 @@
         "acc_picklet",
         "acc_snow",
         "acc_pistols",
-        "acc_wings"
+        "acc_cap",
+        "acc_lollipop",
+        "acc_redbelt"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

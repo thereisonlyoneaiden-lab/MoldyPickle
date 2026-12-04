@@ -4702,6 +4702,81 @@
           "coins": 782
         }
       }
+    },
+    {
+      "code": "JNCYJ",
+      "username": "unholy pickle",
+      "coins": 2000,
+      "owned": [
+        "char_default",
+        "char_rainbow",
+        "acc_wings",
+        "acc_cap",
+        "acc_headphones",
+        "acc_hats",
+        "acc_claws",
+        "acc_sword",
+        "acc_music",
+        "acc_redact",
+        "acc_snow",
+        "acc_picklet",
+        "acc_mod_crown"
+      ],
+      "equippedChar": "char_rainbow",
+      "equippedAccs": [
+        "acc_cap",
+        "acc_headphones",
+        "acc_claws",
+        "acc_sword",
+        "acc_music",
+        "acc_redact",
+        "acc_hats",
+        "acc_snow",
+        "acc_picklet",
+        "acc_mod_crown",
+        "acc_wings"
+      ],
+      "avatarBg": "#00ffff",
+      "claimedAdvent": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "unlockedAchievements": [
+        "first_bite",
+        "mom_look",
+        "helping_hand",
+        "stylish",
+        "what_a_bargain"
+      ],
+      "completedPuzzles": [
+        42,
+        49,
+        57,
+        59
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "42": {
+          "score": 1750,
+          "coins": 583
+        },
+        "49": {
+          "score": 350,
+          "coins": 116
+        },
+        "57": {
+          "score": 1110,
+          "coins": 370
+        },
+        "59": {
+          "score": 390,
+          "coins": 260
+        }
+      }
     }
   ],
   "scores": [

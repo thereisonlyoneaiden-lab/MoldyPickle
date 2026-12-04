@@ -5770,6 +5770,19 @@
       "explanation": "Does not appear",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796421942929
+    },
+    {
+      "id": "sub_1796423580857_2r17b",
+      "category": "What is the hidden achievement",
+      "choices": [
+        "Don't know",
+        "Don't know",
+        "Don't know",
+        "Don't know"
+      ],
+      "explanation": "It is",
+      "credit": "J",
+      "timestamp": 1796423581098
     }
   ],
   "banned": [

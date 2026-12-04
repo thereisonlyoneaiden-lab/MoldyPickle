@@ -143,7 +143,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 4819,
+      "coins": 5219,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -191,7 +191,8 @@
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3
       ],
       "unlockedAchievements": [
         "first_bite",

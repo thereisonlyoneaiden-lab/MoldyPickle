@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 4687,
+      "coins": 4362,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4243,7 +4243,8 @@
         "acc_pistols",
         "acc_snow",
         "acc_crown",
-        "char_golden"
+        "char_golden",
+        "char_rainbow"
       ],
       "equippedChar": "char_traffic",
       "equippedAccs": [

@@ -1294,14 +1294,15 @@
     {
       "username": "walala flying",
       "code": "ZRLPV",
-      "coins": 33693,
+      "coins": 13893,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1408,7 +1409,8 @@
           "score": 1510,
           "coins": 503
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "mr larry",

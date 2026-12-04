@@ -2622,10 +2622,10 @@
       "equippedAccs": [
         "acc_picklet",
         "acc_jar",
-        "acc_hats",
         "acc_lollipop",
         "acc_carrot",
-        "acc_redact"
+        "acc_redact",
+        "acc_crown"
       ],
       "claimedAdvent": [
         1,

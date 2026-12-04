@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 7363,
+      "coins": 8389,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4237,7 +4237,8 @@
         "acc_hats",
         "acc_psychic",
         "char_gradient",
-        "char_traffic"
+        "char_traffic",
+        "char_goblin"
       ],
       "equippedChar": "char_traffic",
       "equippedAccs": [
@@ -4267,7 +4268,8 @@
         "gherking",
         "zoologist",
         "stylish",
-        "psychic"
+        "psychic",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         1,

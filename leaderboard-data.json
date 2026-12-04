@@ -1523,7 +1523,8 @@
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [
-        "acc_tophat"
+        "acc_tophat",
+        "acc_psychic"
       ],
       "claimedAdvent": [
         1,

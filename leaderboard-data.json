@@ -127,11 +127,13 @@
       "owned": [
         "char_default",
         "acc_sunglasses",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_mod_crown"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_glasses"
+        "acc_glasses",
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1
@@ -150,7 +152,8 @@
           "score": 2230,
           "coins": 743
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "username": "chester strawberry",

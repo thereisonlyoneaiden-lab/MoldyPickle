@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 27387,
+      "coins": 27587,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4260,7 +4260,8 @@
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",

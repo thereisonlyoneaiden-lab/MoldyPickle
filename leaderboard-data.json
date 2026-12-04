@@ -4780,7 +4780,7 @@
     {
       "code": "CDIEQ",
       "username": "lava scrabbler",
-      "coins": 11728,
+      "coins": 14328,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -4808,7 +4808,8 @@
         "psychic",
         "gherking",
         "what_a_bargain",
-        "stylish"
+        "stylish",
+        "mom_look"
       ],
       "completedPuzzles": [
         60,

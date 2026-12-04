@@ -4266,11 +4266,11 @@
         "acc_crown",
         "acc_bee",
         "acc_picklet",
-        "acc_sunglasses",
         "acc_carrot",
         "acc_pistols",
         "acc_snow",
-        "acc_wings"
+        "acc_wings",
+        "acc_none"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

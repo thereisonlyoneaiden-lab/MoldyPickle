@@ -4780,7 +4780,7 @@
     {
       "code": "CDIEQ",
       "username": "lava scrabbler",
-      "coins": 6828,
+      "coins": 5628,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -4789,12 +4789,14 @@
         "acc_wings",
         "acc_hats",
         "char_gradient",
-        "char_void"
+        "char_void",
+        "acc_claws"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_headphones",
-        "acc_music"
+        "acc_music",
+        "acc_wings"
       ],
       "avatarBg": "#219c8b",
       "claimedAdvent": [

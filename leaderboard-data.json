@@ -1298,7 +1298,7 @@
     {
       "username": "walala flying",
       "code": "ZRLPV",
-      "coins": 13893,
+      "coins": 15765,
       "owned": [
         "char_default"
       ],
@@ -1306,7 +1306,9 @@
       "equippedAccs": [],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3,
+        4
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1331,7 +1333,8 @@
         49,
         10,
         51,
-        52
+        52,
+        11
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -1376,6 +1379,10 @@
         "10": {
           "score": 1960,
           "coins": 653
+        },
+        "11": {
+          "score": 710,
+          "coins": 472
         },
         "37": {
           "score": 2720,

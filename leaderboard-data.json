@@ -2593,7 +2593,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 34512,
+      "coins": 35512,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2629,7 +2629,8 @@
       "claimedAdvent": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "unlockedAchievements": [
         "first_bite",

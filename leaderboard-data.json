@@ -4265,7 +4265,8 @@
         "acc_crown",
         "acc_bee",
         "acc_picklet",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_none"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

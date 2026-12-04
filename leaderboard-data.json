@@ -1459,7 +1459,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 23080,
+      "coins": 23790,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1486,7 +1486,8 @@
         "acc_hats",
         "acc_picklet",
         "acc_cat",
-        "acc_bee"
+        "acc_bee",
+        "acc_psychic"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [
@@ -1505,7 +1506,8 @@
         "helping_hand",
         "what_a_bargain",
         "stylish",
-        "zoologist"
+        "zoologist",
+        "psychic"
       ],
       "completedPuzzles": [
         58,
@@ -1751,6 +1753,10 @@
         "59": {
           "score": 1180,
           "coins": 786
+        },
+        "60": {
+          "score": 1065,
+          "coins": 710
         }
       },
       "avatarBg": "#8f1515"

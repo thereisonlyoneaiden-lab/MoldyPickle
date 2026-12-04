@@ -4799,8 +4799,7 @@
         "acc_music",
         "acc_wings",
         "acc_claws",
-        "acc_snow",
-        "acc_hats"
+        "acc_snow"
       ],
       "avatarBg": "#219c8b",
       "claimedAdvent": [
@@ -4824,7 +4823,8 @@
         1,
         2,
         3,
-        4
+        4,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": false,

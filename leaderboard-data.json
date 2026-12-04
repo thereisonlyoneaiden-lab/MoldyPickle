@@ -4263,7 +4263,9 @@
         "acc_hats",
         "acc_pistols",
         "acc_snow",
-        "acc_claws"
+        "acc_claws",
+        "acc_cap",
+        "acc_headphones"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [

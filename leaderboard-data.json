@@ -4330,7 +4330,8 @@
         59,
         60,
         47,
-        46
+        46,
+        45
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -4511,6 +4512,10 @@
         "44": {
           "score": 1160,
           "coins": 386
+        },
+        "46": {
+          "score": 0,
+          "coins": 0
         },
         "47": {
           "score": 250,

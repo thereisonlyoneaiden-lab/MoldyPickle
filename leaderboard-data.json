@@ -4260,12 +4260,12 @@
         "acc_redbelt",
         "acc_cap",
         "acc_headphones",
-        "acc_wings",
         "acc_crown",
         "acc_bee",
         "acc_picklet",
         "acc_sunglasses",
-        "acc_none"
+        "acc_none",
+        "acc_carrot"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

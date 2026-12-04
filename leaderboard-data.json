@@ -4634,7 +4634,7 @@
     {
       "code": "XEDVM",
       "username": "cheese kaboom",
-      "coins": 5567,
+      "coins": 18349,
       "owned": [
         "char_default",
         "char_golden",
@@ -4655,7 +4655,8 @@
       ],
       "unlockedAchievements": [
         "what_a_bargain",
-        "first_bite"
+        "first_bite",
+        "helping_hand"
       ],
       "completedPuzzles": [
         59,
@@ -4688,6 +4689,10 @@
         "59": {
           "score": 670,
           "coins": 446
+        },
+        "60": {
+          "score": 1175,
+          "coins": 782
         }
       }
     }

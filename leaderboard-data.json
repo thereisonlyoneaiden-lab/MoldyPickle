@@ -4227,7 +4227,8 @@
         "acc_headphones",
         "acc_cap",
         "acc_wings",
-        "acc_hats"
+        "acc_hats",
+        "acc_psychic"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -4256,7 +4257,8 @@
         "pickle_above_all",
         "gherking",
         "zoologist",
-        "stylish"
+        "stylish",
+        "psychic"
       ],
       "completedPuzzles": [
         1,
@@ -4529,6 +4531,10 @@
         "57": {
           "score": 2790,
           "coins": 930
+        },
+        "58": {
+          "score": 0,
+          "coins": 0
         }
       }
     }

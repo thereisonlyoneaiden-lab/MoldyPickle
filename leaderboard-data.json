@@ -4630,6 +4630,64 @@
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {}
+    },
+    {
+      "code": "XEDVM",
+      "username": "cheese kaboom",
+      "coins": 4567,
+      "owned": [
+        "char_default",
+        "char_golden",
+        "acc_wings",
+        "acc_claws"
+      ],
+      "equippedChar": "char_golden",
+      "equippedAccs": [
+        "acc_wings",
+        "acc_claws"
+      ],
+      "avatarBg": "#000000",
+      "claimedAdvent": [
+        1,
+        2,
+        3
+      ],
+      "unlockedAchievements": [
+        "what_a_bargain",
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        59,
+        1,
+        2,
+        3,
+        4
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 225,
+          "coins": 150
+        },
+        "2": {
+          "score": 475,
+          "coins": 316
+        },
+        "3": {
+          "score": 1070,
+          "coins": 712
+        },
+        "4": {
+          "score": 450,
+          "coins": 300
+        },
+        "59": {
+          "score": 670,
+          "coins": 446
+        }
+      }
     }
   ],
   "scores": [

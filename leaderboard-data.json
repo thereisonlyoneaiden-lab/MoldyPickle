@@ -2723,7 +2723,8 @@
         "acc_redact",
         "acc_redbelt",
         "acc_cat",
-        "acc_bee"
+        "acc_bee",
+        "acc_none"
       ],
       "claimedAdvent": [
         1,

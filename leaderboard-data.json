@@ -4256,7 +4256,6 @@
         "acc_glasses",
         "acc_tophat",
         "acc_music",
-        "acc_picklet",
         "acc_cat",
         "acc_redact",
         "acc_redbelt",
@@ -4264,7 +4263,6 @@
         "acc_sunglasses",
         "acc_psychic",
         "acc_hats",
-        "acc_pistols",
         "acc_snow",
         "acc_claws",
         "acc_cap",
@@ -4272,7 +4270,8 @@
         "acc_wings",
         "acc_crown",
         "acc_lasereyes",
-        "acc_bee"
+        "acc_bee",
+        "acc_picklet"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [

@@ -1459,7 +1459,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 23790,
+      "coins": 26390,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1507,7 +1507,8 @@
         "what_a_bargain",
         "stylish",
         "zoologist",
-        "psychic"
+        "psychic",
+        "mom_look"
       ],
       "completedPuzzles": [
         58,

@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 37598,
+      "coins": 7598,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4322,7 +4322,8 @@
         43,
         44,
         58,
-        59
+        59,
+        60
       ],
       "permGoldName": true,
       "permGreenBg": true,

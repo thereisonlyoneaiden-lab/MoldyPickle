@@ -602,7 +602,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 78,
+      "coins": 9974,
       "owned": [
         "char_default",
         "acc_bee",
@@ -628,11 +628,17 @@
         "acc_hats",
         "acc_cap",
         "acc_mod_crown",
-        "acc_psychic",
-        "char_clown"
+        "acc_psychic"
       ],
-      "equippedChar": "char_clown",
-      "equippedAccs": [],
+      "equippedChar": "char_kies",
+      "equippedAccs": [
+        "acc_bee",
+        "acc_cat",
+        "acc_picklet",
+        "acc_music",
+        "acc_sword",
+        "acc_psychic"
+      ],
       "claimedAdvent": [
         1,
         2,
@@ -711,7 +717,8 @@
         56,
         57,
         58,
-        59
+        59,
+        60
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -952,9 +959,13 @@
         "59": {
           "score": 245,
           "coins": 81
+        },
+        "60": {
+          "score": 1195,
+          "coins": 796
         }
       },
-      "avatarBg": "#b40e90"
+      "avatarBg": "#ffffff"
     },
     {
       "username": "phil Running",
@@ -4239,6 +4250,14 @@
       "score": 1730,
       "isDaily": true,
       "timestamp": 1796371287555
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 60,
+      "score": 1195,
+      "isDaily": true,
+      "timestamp": 1796373353708
     }
   ],
   "submissions": [

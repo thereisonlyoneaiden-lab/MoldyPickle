@@ -4138,7 +4138,7 @@
     {
       "code": "XVNCO",
       "username": "pencil bartius",
-      "coins": 2200,
+      "coins": 2600,
       "owned": [
         "char_default"
       ],
@@ -4147,7 +4147,8 @@
       "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,
-        2
+        2,
+        3
       ],
       "unlockedAchievements": [],
       "completedPuzzles": [],

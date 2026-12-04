@@ -4239,7 +4239,7 @@
         "char_gradient",
         "char_traffic"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_traffic",
       "equippedAccs": [
         "acc_jar",
         "acc_sword",

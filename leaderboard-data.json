@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 4294,
+      "coins": 16294,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4290,7 +4290,8 @@
         "stylish",
         "psychic",
         "what_a_bargain",
-        "puzzle_lord"
+        "puzzle_lord",
+        "helping_hand"
       ],
       "completedPuzzles": [
         1,

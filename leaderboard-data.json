@@ -4254,7 +4254,6 @@
       ],
       "equippedChar": "char_chess",
       "equippedAccs": [
-        "acc_music",
         "acc_cat",
         "acc_bee",
         "acc_picklet",
@@ -4263,7 +4262,8 @@
         "acc_snow",
         "acc_none",
         "acc_tophat",
-        "acc_crown"
+        "acc_crown",
+        "acc_jar"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

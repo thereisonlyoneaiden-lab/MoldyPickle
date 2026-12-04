@@ -4634,7 +4634,7 @@
     {
       "code": "XEDVM",
       "username": "cheese kaboom",
-      "coins": 4567,
+      "coins": 5567,
       "owned": [
         "char_default",
         "char_golden",
@@ -4650,7 +4650,8 @@
       "claimedAdvent": [
         1,
         2,
-        3
+        3,
+        4
       ],
       "unlockedAchievements": [
         "what_a_bargain",

@@ -4247,7 +4247,7 @@
         "char_rainbow",
         "char_moldypickle"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_chess",
       "equippedAccs": [
         "acc_jar",
         "acc_sword",
@@ -4261,7 +4261,6 @@
         "acc_redbelt",
         "acc_carrot",
         "acc_sunglasses",
-        "acc_hats",
         "acc_claws",
         "acc_cap",
         "acc_headphones",

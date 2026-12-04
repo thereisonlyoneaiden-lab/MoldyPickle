@@ -4256,14 +4256,14 @@
       "equippedAccs": [
         "acc_bee",
         "acc_carrot",
-        "acc_pistols",
         "acc_none",
         "acc_tophat",
         "acc_crown",
         "acc_jar",
         "acc_music",
         "acc_cat",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_snow"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

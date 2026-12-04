@@ -4209,7 +4209,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 18894,
+      "coins": 5894,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4245,7 +4245,8 @@
         "acc_crown",
         "char_golden",
         "char_rainbow",
-        "char_moldypickle"
+        "char_moldypickle",
+        "char_clown"
       ],
       "equippedChar": "char_chess",
       "equippedAccs": [

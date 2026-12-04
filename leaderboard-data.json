@@ -4254,8 +4254,6 @@
       ],
       "equippedChar": "char_chess",
       "equippedAccs": [
-        "acc_jar",
-        "acc_sword",
         "acc_music",
         "acc_cat",
         "acc_bee",

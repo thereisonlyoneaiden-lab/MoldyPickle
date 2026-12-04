@@ -4780,7 +4780,7 @@
     {
       "code": "CDIEQ",
       "username": "lava scrabbler",
-      "coins": 5628,
+      "coins": 5428,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -4790,7 +4790,8 @@
         "acc_hats",
         "char_gradient",
         "char_void",
-        "acc_claws"
+        "acc_claws",
+        "acc_snow"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [

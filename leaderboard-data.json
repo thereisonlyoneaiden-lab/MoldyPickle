@@ -4662,12 +4662,14 @@
         "char_golden",
         "acc_wings",
         "acc_claws",
-        "acc_crown"
+        "acc_crown",
+        "acc_hats"
       ],
       "equippedChar": "char_golden",
       "equippedAccs": [
         "acc_wings",
-        "acc_claws"
+        "acc_claws",
+        "acc_crown"
       ],
       "avatarBg": "#000000",
       "claimedAdvent": [
@@ -4679,7 +4681,8 @@
       "unlockedAchievements": [
         "what_a_bargain",
         "first_bite",
-        "helping_hand"
+        "helping_hand",
+        "stylish"
       ],
       "completedPuzzles": [
         59,
@@ -4687,7 +4690,8 @@
         2,
         3,
         4,
-        60
+        60,
+        61
       ],
       "permGoldName": false,
       "permGreenBg": false,

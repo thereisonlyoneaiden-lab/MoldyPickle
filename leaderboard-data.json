@@ -3427,7 +3427,9 @@
         "acc_jar"
       ],
       "equippedChar": "char_goblin",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_jar"
+      ],
       "avatarBg": "#ff4015",
       "claimedAdvent": [
         1,

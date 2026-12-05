@@ -4494,7 +4494,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 2942,
+      "coins": 3092,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -4508,7 +4508,8 @@
         "acc_redact",
         "acc_snow",
         "acc_picklet",
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -4529,7 +4530,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -4569,6 +4571,10 @@
         "60": {
           "score": 1415,
           "coins": 942
+        },
+        "61": {
+          "score": 225,
+          "coins": 150
         }
       }
     },

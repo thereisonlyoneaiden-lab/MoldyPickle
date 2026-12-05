@@ -1022,7 +1022,8 @@
         "acc_psychic",
         "acc_pistols",
         "acc_snow",
-        "char_gradient"
+        "char_gradient",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -1035,7 +1036,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "first_bite",

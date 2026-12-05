@@ -3401,7 +3401,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 6737,
+      "coins": 2612,
       "owned": [
         "char_default",
         "char_golden",
@@ -3423,7 +3423,8 @@
         "char_gradient",
         "char_kies",
         "char_clown",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_jar"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [],

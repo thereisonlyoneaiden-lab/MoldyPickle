@@ -5934,6 +5934,19 @@
       "explanation": "Micheal would never…",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796423904966
+    },
+    {
+      "id": "sub_1796466775100_u88kq",
+      "category": "Fake A Christmas carol ghost",
+      "choices": [
+        "Ghost of Christmas future",
+        "Ghost of Christmas past",
+        "Ghost of Christmas present",
+        "Ghost of ignorance"
+      ],
+      "explanation": "It’s ghost of Christmas yet to come",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1796466775429
     }
   ],
   "banned": [

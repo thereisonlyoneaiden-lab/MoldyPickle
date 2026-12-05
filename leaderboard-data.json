@@ -3429,7 +3429,8 @@
       "equippedChar": "char_santa",
       "equippedAccs": [
         "acc_jar",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_sword"
       ],
       "avatarBg": "#ff4015",
       "claimedAdvent": [

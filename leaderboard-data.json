@@ -3422,7 +3422,8 @@
         "acc_hats",
         "char_gradient",
         "char_kies",
-        "char_clown"
+        "char_clown",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -3435,7 +3436,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "first_bite",

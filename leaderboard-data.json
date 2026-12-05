@@ -3432,7 +3432,9 @@
         "acc_jar",
         "acc_picklet",
         "acc_sword",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_sunglasses",
+        "acc_wings"
       ],
       "avatarBg": "#ff4015",
       "claimedAdvent": [

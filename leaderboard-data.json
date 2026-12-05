@@ -3427,7 +3427,6 @@
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
-        "acc_sword",
         "acc_picklet"
       ],
       "avatarBg": "#ffffff",

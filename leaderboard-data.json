@@ -4494,7 +4494,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 2000,
+      "coins": 2942,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -4543,7 +4543,8 @@
         49,
         57,
         59,
-        60
+        60,
+        61
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4564,6 +4565,10 @@
         "59": {
           "score": 390,
           "coins": 260
+        },
+        "60": {
+          "score": 1415,
+          "coins": 942
         }
       }
     },

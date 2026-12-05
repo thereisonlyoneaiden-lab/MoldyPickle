@@ -3413,56 +3413,18 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 2412,
+      "coins": 18952,
       "owned": [
-        "char_default",
-        "char_golden",
-        "char_void",
-        "char_banana",
-        "char_santa",
-        "char_snowman",
-        "char_thunder",
-        "char_moldypickle",
-        "char_rainbow",
-        "char_chess",
-        "char_goblin",
-        "char_traffic",
-        "acc_mod_crown",
-        "acc_wings",
-        "acc_sword",
-        "acc_picklet",
-        "acc_hats",
-        "char_gradient",
-        "char_kies",
-        "char_clown",
-        "acc_sunglasses",
-        "acc_jar",
-        "acc_headphones"
+        "char_default"
       ],
-      "equippedChar": "char_kies",
-      "equippedAccs": [
-        "acc_jar",
-        "acc_picklet",
-        "acc_headphones",
-        "acc_sunglasses",
-        "acc_wings",
-        "acc_hats"
-      ],
-      "avatarBg": "#ff4015",
-      "claimedAdvent": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
-        "what_a_bargain",
-        "stylish",
-        "mom_look",
         "helping_hand"
       ],
       "completedPuzzles": [
@@ -3522,255 +3484,16 @@
         54,
         55,
         56,
-        57,
-        58,
         59,
-        60,
         61
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
-        "1": {
-          "score": 1160,
-          "coins": 386
-        },
-        "2": {
-          "score": 1810,
-          "coins": 603
-        },
-        "3": {
-          "score": 1620,
-          "coins": 540
-        },
-        "4": {
-          "score": 1460,
-          "coins": 486
-        },
-        "5": {
-          "score": 710,
-          "coins": 236
-        },
-        "6": {
-          "score": 710,
-          "coins": 236
-        },
-        "7": {
-          "score": 1410,
-          "coins": 470
-        },
-        "8": {
-          "score": 1730,
-          "coins": 576
-        },
-        "9": {
-          "score": 1440,
-          "coins": 480
-        },
-        "10": {
-          "score": 1450,
-          "coins": 483
-        },
-        "11": {
-          "score": 1850,
-          "coins": 616
-        },
-        "12": {
-          "score": 1320,
-          "coins": 440
-        },
-        "13": {
-          "score": 1310,
-          "coins": 436
-        },
-        "14": {
-          "score": 1680,
-          "coins": 560
-        },
-        "15": {
-          "score": 1030,
-          "coins": 343
-        },
-        "16": {
-          "score": 660,
-          "coins": 220
-        },
-        "17": {
-          "score": 2010,
-          "coins": 670
-        },
-        "18": {
-          "score": 2620,
-          "coins": 873
-        },
-        "19": {
-          "score": 2170,
-          "coins": 723
-        },
-        "20": {
-          "score": 1720,
-          "coins": 573
-        },
-        "21": {
-          "score": 1440,
-          "coins": 480
-        },
-        "22": {
-          "score": 2090,
-          "coins": 696
-        },
-        "23": {
-          "score": 1630,
-          "coins": 543
-        },
-        "24": {
-          "score": 2530,
-          "coins": 843
-        },
-        "25": {
-          "score": 1410,
-          "coins": 470
-        },
-        "26": {
-          "score": 2060,
-          "coins": 686
-        },
-        "27": {
-          "score": 2070,
-          "coins": 690
-        },
-        "28": {
-          "score": 1760,
-          "coins": 586
-        },
-        "29": {
-          "score": 1410,
-          "coins": 470
-        },
-        "30": {
-          "score": 1300,
-          "coins": 433
-        },
-        "31": {
-          "score": 1140,
-          "coins": 380
-        },
-        "32": {
-          "score": 1380,
-          "coins": 460
-        },
-        "33": {
-          "score": 1670,
-          "coins": 556
-        },
-        "34": {
-          "score": 1040,
-          "coins": 346
-        },
-        "35": {
-          "score": 1660,
-          "coins": 553
-        },
-        "36": {
-          "score": 2150,
-          "coins": 716
-        },
-        "37": {
-          "score": 1270,
-          "coins": 423
-        },
-        "38": {
-          "score": 1410,
-          "coins": 470
-        },
-        "39": {
-          "score": 2000,
-          "coins": 666
-        },
-        "40": {
-          "score": 1740,
-          "coins": 580
-        },
-        "41": {
-          "score": 1410,
-          "coins": 470
-        },
-        "42": {
-          "score": 2470,
-          "coins": 823
-        },
-        "43": {
-          "score": 1560,
-          "coins": 520
-        },
-        "44": {
-          "score": 2490,
-          "coins": 830
-        },
-        "45": {
-          "score": 1520,
-          "coins": 506
-        },
-        "46": {
-          "score": 1300,
-          "coins": 433
-        },
-        "47": {
-          "score": 2220,
-          "coins": 740
-        },
-        "48": {
-          "score": 1330,
-          "coins": 443
-        },
-        "49": {
-          "score": 1400,
-          "coins": 466
-        },
-        "50": {
-          "score": 1870,
-          "coins": 623
-        },
-        "51": {
-          "score": 1390,
-          "coins": 463
-        },
-        "52": {
-          "score": 360,
-          "coins": 120
-        },
-        "53": {
-          "score": 730,
-          "coins": 243
-        },
-        "54": {
-          "score": 740,
-          "coins": 246
-        },
-        "55": {
-          "score": 1840,
-          "coins": 613
-        },
-        "56": {
-          "score": 1750,
-          "coins": 583
-        },
-        "57": {
-          "score": 1080,
-          "coins": 360
-        },
-        "58": {
-          "score": 950,
-          "coins": 632
-        },
         "59": {
-          "score": 1210,
-          "coins": 806
-        },
-        "60": {
-          "score": 1375,
-          "coins": 916
+          "score": 1425,
+          "coins": 950
         },
         "61": {
           "score": 1205,

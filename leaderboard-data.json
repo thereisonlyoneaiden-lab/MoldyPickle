@@ -1847,13 +1847,14 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 7179,
+      "coins": 6779,
       "owned": [
         "char_default",
         "acc_psychic",
         "char_golden",
         "char_cyclops",
-        "char_clown"
+        "char_clown",
+        "char_traffic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

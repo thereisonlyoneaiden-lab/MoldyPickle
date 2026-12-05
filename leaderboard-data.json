@@ -1556,9 +1556,7 @@
         "acc_psychic"
       ],
       "equippedChar": "char_void",
-      "equippedAccs": [
-        "acc_tophat"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [
         1,
         2,

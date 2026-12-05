@@ -1557,14 +1557,14 @@
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [
-        "acc_tophat",
-        "acc_psychic"
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "first_bite",

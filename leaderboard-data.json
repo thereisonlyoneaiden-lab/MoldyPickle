@@ -4656,14 +4656,15 @@
     {
       "code": "XEDVM",
       "username": "cheese kaboom",
-      "coins": 3349,
+      "coins": 3959,
       "owned": [
         "char_default",
         "char_golden",
         "acc_wings",
         "acc_claws",
         "acc_crown",
-        "acc_hats"
+        "acc_hats",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_golden",
       "equippedAccs": [
@@ -4676,7 +4677,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "what_a_bargain",
@@ -4720,6 +4722,10 @@
         "60": {
           "score": 1175,
           "coins": 782
+        },
+        "61": {
+          "score": 915,
+          "coins": 610
         }
       }
     },

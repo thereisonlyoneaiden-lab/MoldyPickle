@@ -3426,9 +3426,7 @@
         "acc_sunglasses"
       ],
       "equippedChar": "char_goblin",
-      "equippedAccs": [
-        "acc_picklet"
-      ],
+      "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,

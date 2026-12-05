@@ -1847,10 +1847,11 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 33429,
+      "coins": 34239,
       "owned": [
         "char_default",
-        "acc_psychic"
+        "acc_psychic",
+        "char_golden"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -1862,7 +1863,8 @@
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
-        "psychic"
+        "psychic",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         56,

@@ -3428,8 +3428,7 @@
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
-        "acc_jar",
-        "acc_sunglasses"
+        "acc_jar"
       ],
       "avatarBg": "#ff4015",
       "claimedAdvent": [

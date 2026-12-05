@@ -3401,7 +3401,7 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 5935,
+      "coins": 6737,
       "owned": [
         "char_default",
         "char_golden",
@@ -3506,7 +3506,8 @@
         57,
         58,
         59,
-        60
+        60,
+        61
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3751,6 +3752,10 @@
         "60": {
           "score": 1375,
           "coins": 916
+        },
+        "61": {
+          "score": 1205,
+          "coins": 802
         }
       }
     },
@@ -5092,6 +5097,14 @@
       "score": 1210,
       "isDaily": true,
       "timestamp": 1796456713863
+    },
+    {
+      "code": "TDAWQ",
+      "username": "moldy potato",
+      "puzzle": 61,
+      "score": 1205,
+      "isDaily": true,
+      "timestamp": 1796467545878
     }
   ],
   "submissions": [

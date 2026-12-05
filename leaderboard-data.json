@@ -1847,7 +1847,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 2654,
+      "coins": 2437,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -1855,7 +1855,8 @@
         "char_cyclops",
         "char_clown",
         "char_traffic",
-        "acc_jar"
+        "acc_jar",
+        "acc_redact"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],

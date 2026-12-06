@@ -4067,9 +4067,9 @@
         "acc_hats",
         "acc_psychic",
         "acc_lasereyes",
-        "acc_redbelt",
         "acc_none",
-        "acc_crown"
+        "acc_crown",
+        "acc_lollipop"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

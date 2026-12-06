@@ -643,7 +643,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 3374,
+      "coins": 3860,
       "owned": [
         "char_default",
         "acc_bee",
@@ -680,7 +680,8 @@
         "acc_music",
         "acc_sword",
         "acc_psychic",
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_pistols"
       ],
       "claimedAdvent": [
         1,
@@ -762,7 +763,8 @@
         57,
         58,
         59,
-        60
+        60,
+        62
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -1007,6 +1009,10 @@
         "60": {
           "score": 1195,
           "coins": 796
+        },
+        "62": {
+          "score": 730,
+          "coins": 486
         }
       },
       "avatarBg": "#ffffff"
@@ -5792,6 +5798,14 @@
       "score": 480,
       "isDaily": true,
       "timestamp": 1796586491214
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 62,
+      "score": 730,
+      "isDaily": true,
+      "timestamp": 1796587628191
     }
   ],
   "submissions": [

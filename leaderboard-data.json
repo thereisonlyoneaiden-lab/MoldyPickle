@@ -4550,7 +4550,8 @@
         "acc_snow",
         "acc_picklet",
         "acc_mod_crown",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_psychic"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -4580,7 +4581,8 @@
         "mom_look",
         "helping_hand",
         "stylish",
-        "what_a_bargain"
+        "what_a_bargain",
+        "psychic"
       ],
       "completedPuzzles": [
         42,

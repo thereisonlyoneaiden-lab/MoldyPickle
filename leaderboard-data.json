@@ -2736,7 +2736,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 14579,
+      "coins": 15515,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2787,7 +2787,8 @@
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -3113,6 +3114,10 @@
         "61": {
           "score": 700,
           "coins": 466
+        },
+        "62": {
+          "score": 955,
+          "coins": 636
         }
       },
       "avatarBg": "#52d6fc"
@@ -5358,6 +5363,14 @@
       "score": 1250,
       "isDaily": true,
       "timestamp": 1796569466263
+    },
+    {
+      "code": "UDKNX",
+      "username": "Jilbert the hedgehog",
+      "puzzle": 62,
+      "score": 0,
+      "isDaily": true,
+      "timestamp": 1796580200717
     }
   ],
   "submissions": [

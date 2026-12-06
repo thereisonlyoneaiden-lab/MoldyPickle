@@ -4071,7 +4071,9 @@
         "acc_sword",
         "acc_claws",
         "acc_redact",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_wings",
+        "acc_lasereyes"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

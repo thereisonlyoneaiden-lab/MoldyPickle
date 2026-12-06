@@ -4064,10 +4064,8 @@
         "acc_snow",
         "acc_pistols",
         "acc_cap",
-        "acc_lollipop",
         "acc_carrot",
-        "acc_glasses",
-        "acc_sunglasses"
+        "acc_glasses"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

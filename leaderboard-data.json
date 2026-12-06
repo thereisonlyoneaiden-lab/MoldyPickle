@@ -4063,7 +4063,9 @@
         "acc_hats",
         "acc_crown",
         "acc_lollipop",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_bee",
+        "acc_redact"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

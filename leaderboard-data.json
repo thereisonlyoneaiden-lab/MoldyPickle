@@ -208,7 +208,7 @@
         "acc_redact",
         "acc_snow",
         "acc_claws",
-        "acc_cat"
+        "acc_bee"
       ],
       "claimedAdvent": [
         1,
@@ -227,7 +227,8 @@
         "psychic",
         "gherking",
         "mom_look",
-        "what_a_bargain"
+        "what_a_bargain",
+        "zoologist"
       ],
       "completedPuzzles": [
         56,
@@ -294,7 +295,7 @@
         62
       ],
       "permGoldName": true,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

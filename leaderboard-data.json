@@ -4535,7 +4535,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 3092,
+      "coins": 3412,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -4590,7 +4590,8 @@
         57,
         59,
         60,
-        61
+        61,
+        62
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4619,6 +4620,10 @@
         "61": {
           "score": 225,
           "coins": 150
+        },
+        "62": {
+          "score": 480,
+          "coins": 320
         }
       }
     },
@@ -5401,6 +5406,14 @@
       "score": 695,
       "isDaily": true,
       "timestamp": 1796583886068
+    },
+    {
+      "code": "JNCYJ",
+      "username": "unholy pickle",
+      "puzzle": 62,
+      "score": 480,
+      "isDaily": true,
+      "timestamp": 1796586491214
     }
   ],
   "submissions": [

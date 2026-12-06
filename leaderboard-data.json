@@ -4748,7 +4748,8 @@
         "acc_headphones",
         "acc_sunglasses",
         "acc_wings",
-        "acc_hats"
+        "acc_hats",
+        "acc_mod_crown"
       ],
       "avatarBg": "#ff4015",
       "claimedAdvent": [

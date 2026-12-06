@@ -4553,10 +4553,8 @@
         "acc_sunglasses",
         "acc_psychic"
       ],
-      "equippedChar": "char_rainbow",
-      "equippedAccs": [
-        "acc_psychic"
-      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
       "avatarBg": "#00ffff",
       "claimedAdvent": [
         1,

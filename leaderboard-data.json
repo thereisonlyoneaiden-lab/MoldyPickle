@@ -552,7 +552,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 10618,
+      "coins": 12318,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -572,7 +572,11 @@
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3,
+        4,
+        5,
+        6
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -592,7 +596,8 @@
         55,
         57,
         56,
-        59
+        59,
+        62
       ],
       "permGoldName": false,
       "permGreenBg": false,

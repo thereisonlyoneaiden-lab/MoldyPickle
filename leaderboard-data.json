@@ -4066,11 +4066,10 @@
         "acc_sunglasses",
         "acc_hats",
         "acc_psychic",
-        "acc_wings",
         "acc_lasereyes",
-        "acc_lollipop",
         "acc_redbelt",
-        "acc_none"
+        "acc_none",
+        "acc_crown"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

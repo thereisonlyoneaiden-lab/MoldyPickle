@@ -643,7 +643,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 3374,
+      "coins": 3860,
       "owned": [
         "char_default",
         "acc_bee",
@@ -687,7 +687,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1009,6 +1010,10 @@
         "60": {
           "score": 1195,
           "coins": 796
+        },
+        "62": {
+          "score": 730,
+          "coins": 486
         }
       },
       "avatarBg": "#ffffff"

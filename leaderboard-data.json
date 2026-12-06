@@ -4555,10 +4555,6 @@
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
-        "acc_cap",
-        "acc_claws",
-        "acc_sword",
-        "acc_music",
         "acc_hats",
         "acc_snow",
         "acc_picklet",

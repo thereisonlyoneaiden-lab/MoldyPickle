@@ -552,7 +552,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 12318,
+      "coins": 12790,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -646,6 +646,10 @@
         "59": {
           "score": 1705,
           "coins": 1136
+        },
+        "62": {
+          "score": 710,
+          "coins": 472
         }
       },
       "avatarBg": "#ffffff"
@@ -5817,6 +5821,14 @@
       "score": 730,
       "isDaily": true,
       "timestamp": 1796587628191
+    },
+    {
+      "code": "NYOIQ",
+      "username": "juicy knight",
+      "puzzle": 62,
+      "score": 710,
+      "isDaily": true,
+      "timestamp": 1796589215039
     }
   ],
   "submissions": [

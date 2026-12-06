@@ -4715,7 +4715,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 6434,
+      "coins": 6734,
       "owned": [
         "char_default",
         "char_golden",
@@ -4756,7 +4756,8 @@
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "unlockedAchievements": [
         "first_bite",

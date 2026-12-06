@@ -4054,7 +4054,6 @@
       "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_bee",
-        "acc_tophat",
         "acc_jar",
         "acc_music",
         "acc_cat",
@@ -4066,7 +4065,6 @@
         "acc_sunglasses",
         "acc_hats",
         "acc_psychic",
-        "acc_lasereyes",
         "acc_none",
         "acc_crown",
         "acc_lollipop"

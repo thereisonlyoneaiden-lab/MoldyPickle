@@ -4073,7 +4073,10 @@
         "acc_redact",
         "acc_headphones",
         "acc_wings",
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "acc_lollipop",
+        "acc_redbelt",
+        "acc_none"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

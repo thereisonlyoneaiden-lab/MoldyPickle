@@ -4066,7 +4066,9 @@
         "acc_carrot",
         "acc_glasses",
         "acc_sunglasses",
-        "acc_hats"
+        "acc_hats",
+        "acc_psychic",
+        "acc_sword"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

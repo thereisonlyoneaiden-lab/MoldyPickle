@@ -199,7 +199,6 @@
       ],
       "equippedChar": "char_chess",
       "equippedAccs": [
-        "acc_claws",
         "acc_wings",
         "acc_picklet",
         "acc_none",

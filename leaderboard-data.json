@@ -5136,7 +5136,8 @@
         "char_thunder",
         "char_void",
         "char_golden",
-        "acc_snow"
+        "acc_snow",
+        "acc_mod_crown"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

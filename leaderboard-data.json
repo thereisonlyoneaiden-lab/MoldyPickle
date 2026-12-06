@@ -4051,10 +4051,9 @@
         "char_clown",
         "char_thunder"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_bee",
-        "acc_none",
         "acc_tophat",
         "acc_crown",
         "acc_jar",
@@ -4065,7 +4064,8 @@
         "acc_pistols",
         "acc_cap",
         "acc_carrot",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_sunglasses"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

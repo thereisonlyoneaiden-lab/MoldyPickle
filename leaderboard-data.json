@@ -4715,7 +4715,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 6734,
+      "coins": 7050,
       "owned": [
         "char_default",
         "char_golden",
@@ -5080,6 +5080,10 @@
         "61": {
           "score": 1205,
           "coins": 802
+        },
+        "62": {
+          "score": 475,
+          "coins": 316
         }
       }
     }
@@ -5373,6 +5377,14 @@
       "score": 0,
       "isDaily": true,
       "timestamp": 1796580200717
+    },
+    {
+      "code": "EKGGP",
+      "username": "kapow potato",
+      "puzzle": 62,
+      "score": 475,
+      "isDaily": true,
+      "timestamp": 1796581537552
     }
   ],
   "submissions": [

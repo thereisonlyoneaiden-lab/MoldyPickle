@@ -4062,9 +4062,9 @@
         "acc_pistols",
         "acc_carrot",
         "acc_hats",
-        "acc_psychic",
         "acc_crown",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_sunglasses"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

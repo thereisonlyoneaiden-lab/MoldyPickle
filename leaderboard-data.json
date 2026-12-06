@@ -6687,6 +6687,19 @@
       "explanation": "It’s ghost of Christmas yet to come",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1796466775429
+    },
+    {
+      "id": "sub_1796591549306_58rrf",
+      "category": "Find the fake island with a Union Jack on it's flag",
+      "choices": [
+        "Barbados",
+        "Fiji",
+        "Anguilla",
+        "St Helena"
+      ],
+      "explanation": "Changed its flag",
+      "credit": "Big fat David",
+      "timestamp": 1796591549716
     }
   ],
   "banned": [

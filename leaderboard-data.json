@@ -2301,7 +2301,10 @@
         "acc_sword",
         "acc_redact",
         "acc_claws",
-        "acc_cap"
+        "acc_cap",
+        "acc_headphones",
+        "acc_wings",
+        "acc_lollipop"
       ],
       "claimedAdvent": [
         1,

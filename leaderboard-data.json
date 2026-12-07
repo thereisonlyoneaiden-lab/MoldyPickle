@@ -5380,7 +5380,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 3712,
+      "coins": 4752,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -5456,6 +5456,10 @@
         "57": {
           "score": 1110,
           "coins": 370
+        },
+        "58": {
+          "score": 1560,
+          "coins": 1040
         },
         "59": {
           "score": 390,

@@ -2651,7 +2651,341 @@
     },
     {
       "username": "demonic vampire",
-      "code": "CMNCT"
+      "code": "CMNCT",
+      "coins": 19132,
+      "owned": [
+        "char_default",
+        "acc_carrot",
+        "acc_none",
+        "acc_jar",
+        "char_void",
+        "char_banana",
+        "char_snowman",
+        "acc_sword",
+        "acc_redbelt",
+        "acc_lollipop",
+        "acc_lasereyes",
+        "acc_glasses",
+        "acc_tophat",
+        "acc_sunglasses",
+        "acc_music",
+        "acc_bee",
+        "acc_picklet",
+        "acc_cat",
+        "acc_claws",
+        "acc_redact",
+        "acc_headphones",
+        "acc_cap",
+        "acc_wings",
+        "acc_hats",
+        "acc_snow"
+      ],
+      "equippedChar": "char_banana",
+      "equippedAccs": [
+        "acc_jar",
+        "acc_sword",
+        "acc_lollipop",
+        "acc_none",
+        "acc_glasses",
+        "acc_tophat",
+        "acc_music",
+        "acc_bee",
+        "acc_picklet",
+        "acc_cat",
+        "acc_redbelt",
+        "acc_carrot",
+        "acc_sunglasses"
+      ],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "unlockedAchievements": [
+        "first_bite",
+        "pickle_muncher",
+        "pickle_above_all",
+        "gherking",
+        "zoologist",
+        "stylish"
+      ],
+      "completedPuzzles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        55,
+        56,
+        33,
+        34,
+        36,
+        35,
+        37,
+        38,
+        39,
+        40,
+        54,
+        53,
+        52,
+        50,
+        51,
+        49,
+        41,
+        57,
+        42,
+        43,
+        44
+      ],
+      "permGoldName": true,
+      "permGreenBg": true,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "1": {
+          "score": 1960,
+          "coins": 653
+        },
+        "2": {
+          "score": 1960,
+          "coins": 653
+        },
+        "3": {
+          "score": 1960,
+          "coins": 653
+        },
+        "4": {
+          "score": 1950,
+          "coins": 650
+        },
+        "5": {
+          "score": 1970,
+          "coins": 656
+        },
+        "6": {
+          "score": 1960,
+          "coins": 653
+        },
+        "7": {
+          "score": 1970,
+          "coins": 656
+        },
+        "8": {
+          "score": 1950,
+          "coins": 650
+        },
+        "9": {
+          "score": 1950,
+          "coins": 650
+        },
+        "10": {
+          "score": 1950,
+          "coins": 650
+        },
+        "11": {
+          "score": 1980,
+          "coins": 660
+        },
+        "12": {
+          "score": 1960,
+          "coins": 653
+        },
+        "13": {
+          "score": 1960,
+          "coins": 653
+        },
+        "14": {
+          "score": 1950,
+          "coins": 650
+        },
+        "15": {
+          "score": 2000,
+          "coins": 666
+        },
+        "16": {
+          "score": 1970,
+          "coins": 656
+        },
+        "17": {
+          "score": 2750,
+          "coins": 916
+        },
+        "18": {
+          "score": 2780,
+          "coins": 926
+        },
+        "19": {
+          "score": 2770,
+          "coins": 923
+        },
+        "20": {
+          "score": 2780,
+          "coins": 926
+        },
+        "21": {
+          "score": 2780,
+          "coins": 926
+        },
+        "22": {
+          "score": 2760,
+          "coins": 920
+        },
+        "23": {
+          "score": 400,
+          "coins": 133
+        },
+        "24": {
+          "score": 2790,
+          "coins": 930
+        },
+        "25": {
+          "score": 2780,
+          "coins": 926
+        },
+        "26": {
+          "score": 2760,
+          "coins": 920
+        },
+        "27": {
+          "score": 2720,
+          "coins": 906
+        },
+        "28": {
+          "score": 2350,
+          "coins": 783
+        },
+        "29": {
+          "score": 2780,
+          "coins": 926
+        },
+        "30": {
+          "score": 2730,
+          "coins": 910
+        },
+        "31": {
+          "score": 2370,
+          "coins": 790
+        },
+        "32": {
+          "score": 2360,
+          "coins": 786
+        },
+        "33": {
+          "score": 1560,
+          "coins": 520
+        },
+        "34": {
+          "score": 1560,
+          "coins": 520
+        },
+        "35": {
+          "score": 2780,
+          "coins": 926
+        },
+        "36": {
+          "score": 2370,
+          "coins": 790
+        },
+        "37": {
+          "score": 1960,
+          "coins": 653
+        },
+        "38": {
+          "score": 1180,
+          "coins": 393
+        },
+        "39": {
+          "score": 400,
+          "coins": 133
+        },
+        "40": {
+          "score": 1180,
+          "coins": 393
+        },
+        "41": {
+          "score": 2760,
+          "coins": 920
+        },
+        "42": {
+          "score": 1170,
+          "coins": 390
+        },
+        "43": {
+          "score": 390,
+          "coins": 130
+        },
+        "44": {
+          "score": 1160,
+          "coins": 386
+        },
+        "49": {
+          "score": 2700,
+          "coins": 900
+        },
+        "50": {
+          "score": 2750,
+          "coins": 916
+        },
+        "51": {
+          "score": 2360,
+          "coins": 786
+        },
+        "52": {
+          "score": 1570,
+          "coins": 523
+        },
+        "53": {
+          "score": 2730,
+          "coins": 910
+        },
+        "54": {
+          "score": 2350,
+          "coins": 783
+        },
+        "55": {
+          "score": 2770,
+          "coins": 923
+        },
+        "56": {
+          "score": 1960,
+          "coins": 653
+        },
+        "57": {
+          "score": 2790,
+          "coins": 930
+        }
+      }
     },
     {
       "username": "mario pooping",

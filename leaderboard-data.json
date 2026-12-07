@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 8357,
+      "coins": 8457,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4206,7 +4206,8 @@
         "acc_picklet",
         "acc_tophat",
         "acc_lollipop",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_hats"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -4219,13 +4220,15 @@
         "acc_carrot"
       ],
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",
         "gherking",
         "pickle_muncher",
-        "helping_hand"
+        "helping_hand",
+        "stylish"
       ],
       "completedPuzzles": [
         57,
@@ -4283,7 +4286,8 @@
           "score": 1650,
           "coins": 550
         }
-      }
+      },
+      "avatarBg": "#ffffff"
     },
     {
       "code": "TDAWQ",

@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 629,
+      "coins": 157,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4297,10 +4297,6 @@
         "57": {
           "score": 1650,
           "coins": 550
-        },
-        "63": {
-          "score": 710,
-          "coins": 472
         }
       },
       "avatarBg": "#000000"

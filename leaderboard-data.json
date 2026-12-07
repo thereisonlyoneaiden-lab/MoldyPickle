@@ -4034,7 +4034,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 7232,
+      "coins": 7432,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4081,7 +4081,8 @@
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
-        1
+        1,
+        2
       ],
       "unlockedAchievements": [
         "first_bite",

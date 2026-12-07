@@ -5398,9 +5398,23 @@
         "acc_sunglasses",
         "acc_psychic"
       ],
-      "equippedChar": "char_default",
-      "equippedAccs": [],
-      "avatarBg": "#ff00ff",
+      "equippedChar": "char_rainbow",
+      "equippedAccs": [
+        "acc_cap",
+        "acc_headphones",
+        "acc_claws",
+        "acc_sword",
+        "acc_music",
+        "acc_redact",
+        "acc_hats",
+        "acc_snow",
+        "acc_picklet",
+        "acc_mod_crown",
+        "acc_wings",
+        "acc_sunglasses",
+        "acc_psychic"
+      ],
+      "avatarBg": "#00ffff",
       "claimedAdvent": [
         1,
         2,
@@ -5424,7 +5438,8 @@
         59,
         60,
         61,
-        62
+        62,
+        58
       ],
       "permGoldName": false,
       "permGreenBg": false,

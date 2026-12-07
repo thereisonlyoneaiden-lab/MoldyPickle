@@ -2652,7 +2652,7 @@
     {
       "username": "demonic vampire",
       "code": "CMNCT",
-      "coins": 5131,
+      "coins": 1991,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -2680,7 +2680,8 @@
         "acc_hats",
         "acc_snow",
         "char_gradient",
-        "char_clown"
+        "char_clown",
+        "char_cyclops"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -2709,7 +2710,8 @@
         "pickle_above_all",
         "gherking",
         "zoologist",
-        "stylish"
+        "stylish",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         1,

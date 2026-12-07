@@ -1574,7 +1574,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 28856,
+      "coins": 27934,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -1884,10 +1884,6 @@
         "62": {
           "score": 695,
           "coins": 462
-        },
-        "63": {
-          "score": 1385,
-          "coins": 922
         }
       },
       "avatarBg": "#5b0d6b"

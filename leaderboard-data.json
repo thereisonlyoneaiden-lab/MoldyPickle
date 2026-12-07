@@ -2780,7 +2780,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 13867,
+      "coins": 17889,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2847,7 +2847,8 @@
         "psychic",
         "what_a_bargain",
         "mom_look",
-        "pickle_above_all"
+        "pickle_above_all",
+        "jupiter_never_forget"
       ],
       "completedPuzzles": [
         56,

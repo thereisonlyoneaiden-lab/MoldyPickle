@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 20157,
+      "coins": 10157,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4208,7 +4208,8 @@
         "acc_lollipop",
         "acc_carrot",
         "acc_hats",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_bee"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [

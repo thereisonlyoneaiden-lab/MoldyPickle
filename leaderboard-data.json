@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 10157,
+      "coins": 157,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4209,7 +4209,8 @@
         "acc_carrot",
         "acc_hats",
         "acc_sunglasses",
-        "acc_bee"
+        "acc_bee",
+        "acc_pistols"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -4219,7 +4220,8 @@
         "acc_picklet",
         "acc_tophat",
         "acc_lollipop",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_bee"
       ],
       "claimedAdvent": [
         1,
@@ -4235,7 +4237,8 @@
         "gherking",
         "pickle_muncher",
         "helping_hand",
-        "stylish"
+        "stylish",
+        "zoologist"
       ],
       "completedPuzzles": [
         57,
@@ -4250,7 +4253,7 @@
         9
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

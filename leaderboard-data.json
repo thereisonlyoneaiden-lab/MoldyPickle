@@ -2682,16 +2682,11 @@
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
-        "acc_jar",
-        "acc_sword",
         "acc_lollipop",
         "acc_none",
         "acc_glasses",
         "acc_tophat",
-        "acc_music",
-        "acc_bee",
         "acc_picklet",
-        "acc_cat",
         "acc_redbelt",
         "acc_carrot",
         "acc_sunglasses"

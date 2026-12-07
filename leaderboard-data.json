@@ -4221,7 +4221,8 @@
         "acc_tophat",
         "acc_lollipop",
         "acc_carrot",
-        "acc_bee"
+        "acc_bee",
+        "acc_pistols"
       ],
       "claimedAdvent": [
         1,
@@ -4297,7 +4298,7 @@
           "coins": 550
         }
       },
-      "avatarBg": "#0000ff"
+      "avatarBg": "#000000"
     },
     {
       "code": "TDAWQ",

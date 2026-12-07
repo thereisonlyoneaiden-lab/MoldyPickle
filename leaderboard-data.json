@@ -5380,7 +5380,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 4752,
+      "coins": 9752,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -5429,7 +5429,8 @@
         "helping_hand",
         "stylish",
         "what_a_bargain",
-        "psychic"
+        "psychic",
+        "gherking"
       ],
       "completedPuzzles": [
         42,
@@ -5439,7 +5440,8 @@
         60,
         61,
         62,
-        58
+        58,
+        63
       ],
       "permGoldName": false,
       "permGreenBg": false,

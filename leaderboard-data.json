@@ -1996,7 +1996,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 6495,
+      "coins": 5295,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2030,7 +2030,8 @@
         "char_clown",
         "char_kies",
         "acc_wings",
-        "acc_sword"
+        "acc_sword",
+        "acc_claws"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [],

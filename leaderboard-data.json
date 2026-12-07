@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 8857,
+      "coins": 20157,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4207,7 +4207,8 @@
         "acc_tophat",
         "acc_lollipop",
         "acc_carrot",
-        "acc_hats"
+        "acc_hats",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -4222,7 +4223,11 @@
       "claimedAdvent": [
         1,
         2,
-        3
+        3,
+        4,
+        5,
+        6,
+        7
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -4288,7 +4293,7 @@
           "coins": 550
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#0000ff"
     },
     {
       "code": "TDAWQ",

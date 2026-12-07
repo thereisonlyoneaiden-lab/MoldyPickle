@@ -2274,7 +2274,7 @@
         "char_gradient",
         "char_kies"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_kies",
       "equippedAccs": [
         "acc_snow",
         "acc_picklet"

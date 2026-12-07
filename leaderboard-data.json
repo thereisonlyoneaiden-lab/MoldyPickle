@@ -1372,9 +1372,10 @@
     {
       "username": "walala flying",
       "code": "ZRLPV",
-      "coins": 17607,
+      "coins": 17913,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -1382,7 +1383,8 @@
         1,
         2,
         3,
-        4
+        4,
+        5
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1496,6 +1498,10 @@
         "52": {
           "score": 1510,
           "coins": 503
+        },
+        "58": {
+          "score": 460,
+          "coins": 306
         },
         "59": {
           "score": 1615,

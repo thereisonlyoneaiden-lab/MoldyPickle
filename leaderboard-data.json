@@ -2652,7 +2652,7 @@
     {
       "username": "demonic vampire",
       "code": "CMNCT",
-      "coins": 18131,
+      "coins": 5131,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -2679,7 +2679,8 @@
         "acc_wings",
         "acc_hats",
         "acc_snow",
-        "char_gradient"
+        "char_gradient",
+        "char_clown"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -2689,7 +2690,8 @@
         "acc_tophat",
         "acc_redbelt",
         "acc_carrot",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_picklet"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [

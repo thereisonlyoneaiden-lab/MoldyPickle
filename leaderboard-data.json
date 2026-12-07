@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 157,
+      "coins": 629,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4251,7 +4251,8 @@
         6,
         7,
         8,
-        9
+        9,
+        63
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -4296,6 +4297,10 @@
         "57": {
           "score": 1650,
           "coins": 550
+        },
+        "63": {
+          "score": 710,
+          "coins": 472
         }
       },
       "avatarBg": "#000000"
@@ -7021,6 +7026,14 @@
       "score": 1720,
       "isDaily": true,
       "timestamp": 1796657233902
+    },
+    {
+      "code": "WCAJM",
+      "username": "chive knight",
+      "puzzle": 63,
+      "score": 710,
+      "isDaily": true,
+      "timestamp": 1796663783583
     }
   ],
   "submissions": [

@@ -2294,7 +2294,11 @@
         "acc_pistols",
         "acc_psychic",
         "acc_hats",
-        "acc_cat"
+        "acc_cat",
+        "acc_music",
+        "acc_bee",
+        "acc_jar",
+        "acc_sword"
       ],
       "claimedAdvent": [
         1,

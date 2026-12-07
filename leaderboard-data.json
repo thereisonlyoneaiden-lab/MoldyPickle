@@ -4196,7 +4196,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 8457,
+      "coins": 8857,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4221,7 +4221,8 @@
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3
       ],
       "unlockedAchievements": [
         "first_bite",

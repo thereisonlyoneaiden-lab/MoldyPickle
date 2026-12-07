@@ -2287,7 +2287,7 @@
         "char_gradient",
         "char_kies"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_moldypickle",
       "equippedAccs": [
         "acc_snow",
         "acc_picklet",
@@ -2304,7 +2304,10 @@
         "acc_cap",
         "acc_headphones",
         "acc_wings",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_lasereyes",
+        "acc_carrot",
+        "acc_redbelt"
       ],
       "claimedAdvent": [
         1,

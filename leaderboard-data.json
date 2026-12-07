@@ -2290,7 +2290,8 @@
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_snow",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_pistols"
       ],
       "claimedAdvent": [
         1,

@@ -162,7 +162,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 8850,
+      "coins": 8130,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -198,7 +198,8 @@
         "acc_snow",
         "acc_bee",
         "char_cyclops",
-        "char_gradient"
+        "char_gradient",
+        "acc_sword"
       ],
       "equippedChar": "char_cyclops",
       "equippedAccs": [

@@ -5380,7 +5380,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 10774,
+      "coins": 774,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -5396,7 +5396,8 @@
         "acc_picklet",
         "acc_mod_crown",
         "acc_sunglasses",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_pistols"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [

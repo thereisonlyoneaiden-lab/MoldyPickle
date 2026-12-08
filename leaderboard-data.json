@@ -162,7 +162,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 8130,
+      "coins": 9226,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -555,6 +555,10 @@
         "63": {
           "score": 950,
           "coins": 632
+        },
+        "64": {
+          "score": 1645,
+          "coins": 1096
         }
       },
       "avatarBg": "#e292fe"
@@ -7150,6 +7154,14 @@
       "score": 1650,
       "isDaily": true,
       "timestamp": 1796716822438
+    },
+    {
+      "code": "WPSTG",
+      "username": "chive the hedgehog",
+      "puzzle": 64,
+      "score": 1645,
+      "isDaily": true,
+      "timestamp": 1796743709472
     }
   ],
   "submissions": [

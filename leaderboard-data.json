@@ -6703,6 +6703,34 @@
           "coins": 922
         }
       }
+    },
+    {
+      "code": "FOQUQ",
+      "username": "slothy knight",
+      "coins": 14500,
+      "owned": [
+        "char_default",
+        "acc_sunglasses"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [
+        8,
+        7,
+        6,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "unlockedAchievements": [],
+      "completedPuzzles": [],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {}
     }
   ],
   "scores": [

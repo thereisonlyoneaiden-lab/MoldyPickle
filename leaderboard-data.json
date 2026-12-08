@@ -210,8 +210,7 @@
         "acc_psychic",
         "acc_redact",
         "acc_snow",
-        "acc_claws",
-        "acc_mod_crown"
+        "acc_claws"
       ],
       "claimedAdvent": [
         1,
@@ -298,7 +297,8 @@
         60,
         61,
         62,
-        63
+        63,
+        64
       ],
       "permGoldName": true,
       "permGreenBg": true,

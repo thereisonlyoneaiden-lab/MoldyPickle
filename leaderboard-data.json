@@ -5305,7 +5305,7 @@
     {
       "code": "XEDVM",
       "username": "cheese kaboom",
-      "coins": 14415,
+      "coins": 20015,
       "owned": [
         "char_default",
         "char_golden",
@@ -5329,13 +5329,15 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "unlockedAchievements": [
         "what_a_bargain",
         "first_bite",
         "helping_hand",
-        "stylish"
+        "stylish",
+        "gherking"
       ],
       "completedPuzzles": [
         59,
@@ -5345,7 +5347,8 @@
         4,
         60,
         61,
-        62
+        62,
+        64
       ],
       "permGoldName": false,
       "permGreenBg": false,

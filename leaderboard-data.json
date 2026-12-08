@@ -2011,7 +2011,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 31100,
+      "coins": 31700,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2051,7 +2051,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "unlockedAchievements": [
         "first_bite",

@@ -679,7 +679,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 14662,
+      "coins": 14462,
       "owned": [
         "char_default",
         "acc_bee",
@@ -707,7 +707,8 @@
         "acc_mod_crown",
         "acc_psychic",
         "acc_pistols",
-        "acc_claws"
+        "acc_claws",
+        "acc_headphones"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [

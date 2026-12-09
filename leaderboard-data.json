@@ -5420,7 +5420,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 774,
+      "coins": 10774,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -5463,7 +5463,8 @@
         3,
         4,
         5,
-        6
+        6,
+        7
       ],
       "unlockedAchievements": [
         "first_bite",

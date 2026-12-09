@@ -4101,8 +4101,7 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_jar",
-        "acc_mod_crown"
+        "acc_jar"
       ],
       "claimedAdvent": [
         1,

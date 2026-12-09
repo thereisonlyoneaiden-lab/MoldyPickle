@@ -5046,7 +5046,7 @@
         "char_thunder",
         "char_kies"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_snowman",
       "equippedAccs": [
         "acc_jar",
         "acc_music",
@@ -5064,7 +5064,8 @@
         "acc_cap",
         "acc_sword",
         "acc_glasses",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_none"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

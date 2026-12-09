@@ -123,7 +123,7 @@
     {
       "username": "banana mold",
       "code": "QCHWX",
-      "coins": 1943,
+      "coins": 2143,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -144,7 +144,8 @@
         "psychic"
       ],
       "completedPuzzles": [
-        43
+        43,
+        65
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -153,6 +154,10 @@
         "43": {
           "score": 2230,
           "coins": 743
+        },
+        "65": {
+          "score": 300,
+          "coins": 200
         }
       },
       "avatarBg": "#ffffff",
@@ -7963,6 +7968,14 @@
       "score": 1205,
       "isDaily": true,
       "timestamp": 1796850429905
+    },
+    {
+      "code": "QCHWX",
+      "username": "banana mold",
+      "puzzle": 65,
+      "score": 300,
+      "isDaily": true,
+      "timestamp": 1796855704484
     }
   ],
   "submissions": [

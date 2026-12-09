@@ -727,7 +727,9 @@
         "acc_tophat",
         "acc_glasses",
         "acc_sunglasses",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_redact",
+        "acc_hats"
       ],
       "claimedAdvent": [
         1,

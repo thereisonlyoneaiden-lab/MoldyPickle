@@ -2032,8 +2032,10 @@
         "acc_claws",
         "char_gradient"
       ],
-      "equippedChar": "char_void",
-      "equippedAccs": [],
+      "equippedChar": "char_banana",
+      "equippedAccs": [
+        "acc_lasereyes"
+      ],
       "claimedAdvent": [
         1,
         2,

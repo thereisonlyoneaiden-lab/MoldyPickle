@@ -3059,7 +3059,8 @@
       ],
       "equippedChar": "char_traffic",
       "equippedAccs": [
-        "acc_picklet"
+        "acc_picklet",
+        "acc_glasses"
       ],
       "claimedAdvent": [
         1,

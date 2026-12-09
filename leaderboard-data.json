@@ -6768,15 +6768,16 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 21312,
+      "coins": 22671,
       "owned": [
         "char_default",
         "acc_sunglasses",
-        "acc_glasses"
+        "acc_glasses",
+        "char_goblin"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
-      "avatarBg": "#0e0c0c",
+      "avatarBg": "#000000",
       "claimedAdvent": [
         1,
         2,
@@ -6790,7 +6791,8 @@
       ],
       "unlockedAchievements": [
         "first_bite",
-        "gherking"
+        "gherking",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         1,

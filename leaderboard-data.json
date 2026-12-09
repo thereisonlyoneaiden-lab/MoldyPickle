@@ -718,7 +718,8 @@
         "acc_sword",
         "acc_psychic",
         "acc_mod_crown",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_cap"
       ],
       "claimedAdvent": [
         1,

@@ -6774,13 +6774,15 @@
         "acc_sunglasses",
         "acc_glasses",
         "char_goblin",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_hats"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
         "acc_glasses",
         "acc_sunglasses",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_hats"
       ],
       "avatarBg": "#000000",
       "claimedAdvent": [
@@ -6800,7 +6802,8 @@
         "what_a_bargain",
         "helping_hand",
         "mom_look",
-        "psychic"
+        "psychic",
+        "stylish"
       ],
       "completedPuzzles": [
         1,

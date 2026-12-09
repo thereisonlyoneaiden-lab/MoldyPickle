@@ -2063,7 +2063,8 @@
         "acc_glasses",
         "acc_none",
         "acc_sunglasses",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_music"
       ],
       "claimedAdvent": [
         1,

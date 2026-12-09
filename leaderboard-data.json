@@ -2356,7 +2356,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 2122,
+      "coins": 2288,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2442,7 +2442,8 @@
         58,
         60,
         61,
-        62
+        62,
+        65
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -2683,6 +2684,10 @@
         "61": {
           "score": 490,
           "coins": 326
+        },
+        "62": {
+          "score": 250,
+          "coins": 166
         }
       },
       "avatarBg": "#ffffff"

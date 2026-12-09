@@ -8092,6 +8092,19 @@
       "explanation": "Changed its flag",
       "credit": "Big fat David",
       "timestamp": 1796591549716
+    },
+    {
+      "id": "sub_1796805686254_35dwk",
+      "category": "kirk",
+      "choices": [
+        "evil kirk",
+        "kirk",
+        "kirk",
+        "kirk"
+      ],
+      "explanation": "not kirk",
+      "credit": "kirky poo",
+      "timestamp": 1796805686665
     }
   ],
   "banned": [

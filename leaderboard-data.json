@@ -3456,11 +3456,13 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 3859,
+      "coins": 15559,
       "owned": [
         "char_default",
         "acc_redact",
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_glasses",
+        "acc_sunglasses"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -3469,7 +3471,13 @@
       "claimedAdvent": [
         1,
         2,
-        8
+        8,
+        3,
+        9,
+        4,
+        5,
+        7,
+        6
       ],
       "unlockedAchievements": [
         "first_bite"
@@ -3506,7 +3514,7 @@
           "coins": 263
         }
       },
-      "avatarBg": "#69eb05"
+      "avatarBg": "#ff00ff"
     },
     {
       "username": "butcher Morales",

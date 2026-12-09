@@ -6768,7 +6768,7 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 15772,
+      "coins": 16312,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -6807,6 +6807,10 @@
         "2": {
           "score": 635,
           "coins": 422
+        },
+        "65": {
+          "score": 810,
+          "coins": 540
         }
       }
     }
@@ -7268,6 +7272,14 @@
       "score": 1195,
       "isDaily": true,
       "timestamp": 1796805561045
+    },
+    {
+      "code": "XQZTV",
+      "username": "juicy toilet paper",
+      "puzzle": 65,
+      "score": 810,
+      "isDaily": true,
+      "timestamp": 1796807854575
     }
   ],
   "submissions": [

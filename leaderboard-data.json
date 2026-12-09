@@ -3539,7 +3539,79 @@
     },
     {
       "username": "rubble pickle",
-      "code": "GDKJO"
+      "code": "GDKJO",
+      "coins": 12059,
+      "owned": [
+        "char_default",
+        "acc_redact",
+        "acc_mod_crown",
+        "acc_glasses",
+        "acc_sunglasses",
+        "acc_pistols",
+        "acc_snow",
+        "acc_hats",
+        "acc_picklet",
+        "acc_music",
+        "acc_claws",
+        "acc_sword"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [
+        "acc_redact",
+        "acc_mod_crown",
+        "acc_snow",
+        "acc_pistols"
+      ],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [
+        1,
+        2,
+        8,
+        3,
+        9,
+        4,
+        5,
+        7,
+        6
+      ],
+      "unlockedAchievements": [
+        "first_bite",
+        "stylish",
+        "what_a_bargain",
+        "helping_hand"
+      ],
+      "completedPuzzles": [
+        46,
+        45,
+        44,
+        43,
+        57
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "legacyPointsConverted": true,
+      "puzzleRewards": {
+        "43": {
+          "score": 2310,
+          "coins": 770
+        },
+        "44": {
+          "score": 2350,
+          "coins": 783
+        },
+        "45": {
+          "score": 1420,
+          "coins": 473
+        },
+        "46": {
+          "score": 1110,
+          "coins": 370
+        },
+        "57": {
+          "score": 790,
+          "coins": 263
+        }
+      }
     },
     {
       "username": "demonic pickle",

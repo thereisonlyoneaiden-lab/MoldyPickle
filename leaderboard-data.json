@@ -8311,6 +8311,19 @@
       "explanation": "Clock numbers don't go over 60 (14:65 wrong / 15:05 right)",
       "credit": "Juicy toilet paper",
       "timestamp": 1796808857643
+    },
+    {
+      "id": "sub_1796847629916_c18xx",
+      "category": "Type of car",
+      "choices": [
+        "F",
+        "G",
+        "G",
+        "H"
+      ],
+      "explanation": "It",
+      "credit": "LAD",
+      "timestamp": 1796847629847
     }
   ],
   "banned": [

@@ -4092,7 +4092,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 12118,
+      "coins": 12518,
       "owned": [
         "char_default",
         "acc_jar"
@@ -4104,7 +4104,8 @@
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        3
       ],
       "unlockedAchievements": [
         "first_bite",

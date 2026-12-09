@@ -162,7 +162,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 10022,
+      "coins": 9226,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -560,10 +560,6 @@
         "64": {
           "score": 1645,
           "coins": 1096
-        },
-        "65": {
-          "score": 1195,
-          "coins": 796
         }
       },
       "avatarBg": "#e292fe"

@@ -7965,18 +7965,6 @@
   ],
   "submissions": [
     {
-      "category": "type of cylindrical object",
-      "choices": [
-        "pear",
-        "lamp post",
-        "baghuit",
-        "can of coke"
-      ],
-      "explanation": "pears have a phatt ass",
-      "credit": "spiderman",
-      "timestamp": 1794817928643
-    },
-    {
       "category": "Fake Triforce segment",
       "choices": [
         "Strength",
@@ -8909,6 +8897,7 @@
     }
   ],
   "hiddenSubmissionIds": [
-    "sub_1796848446320_uhh91"
+    "sub_1796848446320_uhh91",
+    "1794817928643_type of cylindrical object_spiderman_0"
   ]
 }

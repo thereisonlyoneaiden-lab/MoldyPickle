@@ -8398,6 +8398,19 @@
       "explanation": "F",
       "credit": "G",
       "timestamp": 1796847719828
+    },
+    {
+      "id": "sub_1796848446320_uhh91",
+      "category": "Find the fake country involved in WW2",
+      "choices": [
+        "Portuguese Republic",
+        "Imperial State of Iran",
+        "Union of Soviet Socialist Republics",
+        "Kingdom of Thailand"
+      ],
+      "explanation": "Stayed neutral",
+      "credit": "Big Dave",
+      "timestamp": 1796848447366
     }
   ],
   "banned": [

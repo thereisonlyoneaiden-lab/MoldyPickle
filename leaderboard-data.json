@@ -8170,6 +8170,19 @@
       "explanation": "not kirk",
       "credit": "kirky poo",
       "timestamp": 1796805686665
+    },
+    {
+      "id": "sub_1796808857256_irkwt",
+      "category": "Find the fake 24 hour time.",
+      "choices": [
+        "04:61",
+        "09:47",
+        "17:19",
+        "13:31"
+      ],
+      "explanation": "Clock numbers don't go over 60 (14:65 wrong / 15:05 right)",
+      "credit": "Juicy toilet paper",
+      "timestamp": 1796808857643
     }
   ],
   "banned": [

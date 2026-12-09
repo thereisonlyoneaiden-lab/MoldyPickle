@@ -2112,7 +2112,7 @@
         64,
         65
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -2377,7 +2377,11 @@
           "coins": 736
         }
       },
-      "avatarBg": "#bd0000"
+      "avatarBg": "#ff00ff",
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "username": "the incredible uncharacteristical",

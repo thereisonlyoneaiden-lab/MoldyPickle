@@ -4137,7 +4137,8 @@
         7,
         8,
         56,
-        9
+        9,
+        65
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4158,6 +4159,10 @@
         "8": {
           "score": 1980,
           "coins": 660
+        },
+        "65": {
+          "score": 0,
+          "coins": 0
         }
       },
       "avatarBg": "#c01c28"
@@ -7489,6 +7494,14 @@
       "score": 1700,
       "isDaily": true,
       "timestamp": 1796847695604
+    },
+    {
+      "code": "AJGBK",
+      "username": "master potato",
+      "puzzle": 65,
+      "score": 0,
+      "isDaily": true,
+      "timestamp": 1796848704747
     }
   ],
   "submissions": [

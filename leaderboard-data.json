@@ -5063,7 +5063,9 @@
         "acc_redact",
         "acc_cap",
         "acc_sword",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_tophat",
+        "acc_none"
       ],
       "avatarBg": "#ff0000",
       "claimedAdvent": [

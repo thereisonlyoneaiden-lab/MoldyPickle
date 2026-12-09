@@ -7965,18 +7965,6 @@
   ],
   "submissions": [
     {
-      "category": "DCEU movie",
-      "choices": [
-        "Supergirl",
-        "Flash",
-        "Justice league",
-        "Shazam"
-      ],
-      "explanation": "is a DCU movie",
-      "credit": "Marc",
-      "timestamp": 1794940945751
-    },
-    {
       "category": "Who is the real moldy pickle?",
       "choices": [
         "Moldy cucumber",
@@ -8887,6 +8875,7 @@
   "hiddenSubmissionIds": [
     "sub_1796848446320_uhh91",
     "1794817928643_type of cylindrical object_spiderman_0",
-    "1794933042447_Fake Triforce segment_juicy pickle (yummmm)_0"
+    "1794933042447_Fake Triforce segment_juicy pickle (yummmm)_0",
+    "1794940945751_DCEU movie_Marc_0"
   ]
 }

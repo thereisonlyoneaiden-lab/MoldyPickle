@@ -8879,6 +8879,17 @@
         ],
         "explanation": "This was a tester question",
         "credit": "Ryan"
+      },
+      {
+        "category": "Cheese",
+        "choices": [
+          "Pink",
+          "Blue",
+          "Black",
+          "Moldy"
+        ],
+        "explanation": "This was a tester question",
+        "credit": "Ryan"
       }
     ]
   }

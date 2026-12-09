@@ -6768,7 +6768,7 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 14900,
+      "coins": 15350,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -6792,12 +6792,18 @@
         "first_bite"
       ],
       "completedPuzzles": [
-        1
+        1,
+        2
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
-      "puzzleRewards": {}
+      "puzzleRewards": {
+        "1": {
+          "score": 675,
+          "coins": 450
+        }
+      }
     }
   ],
   "scores": [

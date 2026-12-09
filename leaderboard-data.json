@@ -8866,5 +8866,20 @@
     "1794933042447_Fake Triforce segment_juicy pickle (yummmm)_0",
     "1794940945751_DCEU movie_Marc_0",
     "1794949179270_Who is the real moldy pickle?_Jamal Cucumber_0"
-  ]
+  ],
+  "customQuestions": {
+    "65": [
+      {
+        "category": "Cheese",
+        "choices": [
+          "Pink",
+          "Blue",
+          "Black",
+          "Moldy"
+        ],
+        "explanation": "This was a tester question",
+        "credit": "Ryan"
+      }
+    ]
+  }
 }

@@ -5717,7 +5717,13 @@
           "score": 1535,
           "coins": 1022
         }
-      }
+      },
+      "completedCrosswords": [
+        "cw_1796852023269"
+      ],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "code": "CDIEQ",

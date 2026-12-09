@@ -1648,10 +1648,8 @@
         "char_clown"
       ],
       "equippedChar": "char_banana",
-      "equippedAccs": [
-        "acc_lollipop"
-      ],
-      "avatarBg": "#0000ff",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,
         2,

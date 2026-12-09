@@ -3456,7 +3456,7 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 359,
+      "coins": 1859,
       "owned": [
         "char_default",
         "acc_redact",
@@ -3467,7 +3467,8 @@
         "acc_snow",
         "acc_hats",
         "acc_picklet",
-        "acc_music"
+        "acc_music",
+        "acc_claws"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -3489,7 +3490,8 @@
       ],
       "unlockedAchievements": [
         "first_bite",
-        "stylish"
+        "stylish",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         46,

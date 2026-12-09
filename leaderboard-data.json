@@ -4099,12 +4099,14 @@
         "acc_sunglasses",
         "acc_glasses",
         "acc_snow",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_hats"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_mod_crown",
-        "acc_snow"
+        "acc_snow",
+        "acc_pistols",
+        "acc_mod_crown"
       ],
       "claimedAdvent": [
         1,
@@ -4122,7 +4124,8 @@
         "gherking",
         "pickle_muncher",
         "what_a_bargain",
-        "helping_hand"
+        "helping_hand",
+        "stylish"
       ],
       "completedPuzzles": [
         1,
@@ -4157,7 +4160,7 @@
           "coins": 660
         }
       },
-      "avatarBg": "#99c1f1"
+      "avatarBg": "#c01c28"
     },
     {
       "code": "VNFGU",

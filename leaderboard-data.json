@@ -722,7 +722,9 @@
         "acc_cap",
         "acc_claws",
         "acc_wings",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_glasses",
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1,

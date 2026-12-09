@@ -5461,7 +5461,9 @@
         "acc_wings",
         "acc_sunglasses",
         "acc_psychic",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_cat",
+        "acc_glasses"
       ],
       "avatarBg": "#000000",
       "claimedAdvent": [

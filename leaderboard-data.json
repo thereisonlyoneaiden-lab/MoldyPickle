@@ -2019,7 +2019,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 32436,
+      "coins": 32136,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2048,7 +2048,8 @@
         "acc_cat",
         "acc_bee",
         "acc_psychic",
-        "char_kies"
+        "char_kies",
+        "acc_claws"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [],

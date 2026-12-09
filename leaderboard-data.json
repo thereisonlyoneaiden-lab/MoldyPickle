@@ -2012,7 +2012,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 2712,
+      "coins": 32136,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2042,43 +2042,10 @@
         "acc_bee",
         "acc_psychic",
         "char_kies",
-        "acc_claws",
-        "char_gradient",
-        "acc_wings",
-        "acc_cap",
-        "acc_headphones",
-        "acc_redact",
-        "acc_pistols",
-        "acc_music",
-        "acc_sword",
-        "char_clown"
+        "acc_claws"
       ],
-      "equippedChar": "char_snowman",
-      "equippedAccs": [
-        "acc_lasereyes",
-        "acc_carrot",
-        "acc_redbelt",
-        "acc_lollipop",
-        "acc_jar",
-        "acc_picklet",
-        "acc_bee",
-        "acc_cat",
-        "acc_snow",
-        "acc_hats",
-        "acc_psychic",
-        "acc_claws",
-        "acc_redact",
-        "acc_sword",
-        "acc_headphones",
-        "acc_cap",
-        "acc_wings",
-        "acc_tophat",
-        "acc_glasses",
-        "acc_none",
-        "acc_sunglasses",
-        "acc_pistols",
-        "acc_music"
-      ],
+      "equippedChar": "char_void",
+      "equippedAccs": [],
       "claimedAdvent": [
         1,
         2,
@@ -2377,7 +2344,7 @@
           "coins": 736
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#d40000"
     },
     {
       "username": "the incredible uncharacteristical",

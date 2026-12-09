@@ -6768,7 +6768,7 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 35059,
+      "coins": 34763,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -6820,10 +6820,6 @@
         "3": {
           "score": 140,
           "coins": 92
-        },
-        "4": {
-          "score": 445,
-          "coins": 296
         },
         "65": {
           "score": 810,

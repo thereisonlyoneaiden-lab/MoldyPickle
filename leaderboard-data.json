@@ -2096,7 +2096,9 @@
         "acc_cap",
         "acc_claws",
         "acc_jar",
-        "acc_sword"
+        "acc_sword",
+        "acc_cat",
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1,

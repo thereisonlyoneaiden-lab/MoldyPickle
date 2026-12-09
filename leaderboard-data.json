@@ -4917,7 +4917,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 8974,
+      "coins": 9294,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5318,6 +5318,10 @@
         "62": {
           "score": 1250,
           "coins": 832
+        },
+        "63": {
+          "score": 480,
+          "coins": 320
         },
         "65": {
           "score": 1495,

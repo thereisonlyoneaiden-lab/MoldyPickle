@@ -1063,7 +1063,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 21068,
+      "coins": 21668,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1083,7 +1083,8 @@
         "acc_pistols",
         "acc_snow",
         "char_gradient",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_glasses"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -1099,7 +1100,9 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1177,7 +1180,8 @@
         61,
         62,
         63,
-        64
+        64,
+        65
       ],
       "permGoldName": true,
       "permGreenBg": false,

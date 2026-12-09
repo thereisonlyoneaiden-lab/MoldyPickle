@@ -3540,7 +3540,7 @@
     {
       "username": "rubble pickle",
       "code": "GDKJO",
-      "coins": 11058,
+      "coins": 10658,
       "owned": [
         "char_default",
         "acc_redact",
@@ -3554,7 +3554,8 @@
         "acc_music",
         "acc_claws",
         "acc_sword",
-        "char_gradient"
+        "char_gradient",
+        "char_traffic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

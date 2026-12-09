@@ -5425,7 +5425,7 @@
     {
       "code": "JNCYJ",
       "username": "unholy pickle",
-      "coins": 10774,
+      "coins": 3874,
       "owned": [
         "char_default",
         "char_rainbow",
@@ -5442,7 +5442,9 @@
         "acc_mod_crown",
         "acc_sunglasses",
         "acc_psychic",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_glasses",
+        "acc_cat"
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -5469,7 +5471,9 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9
       ],
       "unlockedAchievements": [
         "first_bite",

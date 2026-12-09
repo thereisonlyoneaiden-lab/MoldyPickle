@@ -6768,7 +6768,7 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 22671,
+      "coins": 34671,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -6795,7 +6795,8 @@
       "unlockedAchievements": [
         "first_bite",
         "gherking",
-        "what_a_bargain"
+        "what_a_bargain",
+        "helping_hand"
       ],
       "completedPuzzles": [
         1,

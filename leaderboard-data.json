@@ -2045,7 +2045,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 19661,
+      "coins": 13961,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2080,9 +2080,10 @@
         "acc_headphones",
         "acc_cap",
         "acc_sword",
-        "acc_pistols"
+        "acc_pistols",
+        "char_antivoid"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_antivoid",
       "equippedAccs": [
         "acc_sunglasses",
         "acc_none",
@@ -2101,7 +2102,9 @@
         "acc_cat",
         "acc_picklet",
         "acc_pistols",
-        "acc_hats"
+        "acc_hats",
+        "acc_snow",
+        "acc_psychic"
       ],
       "claimedAdvent": [
         1,

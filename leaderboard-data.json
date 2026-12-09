@@ -6768,10 +6768,11 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 3900,
+      "coins": 15350,
       "owned": [
         "char_default",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_glasses"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -6782,14 +6783,26 @@
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        9
       ],
-      "unlockedAchievements": [],
-      "completedPuzzles": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        1
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
-      "puzzleRewards": {}
+      "puzzleRewards": {
+        "1": {
+          "score": 675,
+          "coins": 450
+        }
+      }
     }
   ],
   "scores": [

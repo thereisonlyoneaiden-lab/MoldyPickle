@@ -1649,10 +1649,6 @@
       ],
       "equippedChar": "char_chess",
       "equippedAccs": [
-        "acc_snow",
-        "acc_pistols",
-        "acc_psychic",
-        "acc_hats",
         "acc_lollipop",
         "acc_lasereyes",
         "acc_carrot",

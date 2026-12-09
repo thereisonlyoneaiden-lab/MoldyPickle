@@ -4908,7 +4908,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 16956,
+      "coins": 3956,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4946,7 +4946,8 @@
         "char_rainbow",
         "char_moldypickle",
         "char_clown",
-        "char_thunder"
+        "char_thunder",
+        "char_kies"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -4974,7 +4975,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ],
       "unlockedAchievements": [
         "first_bite",

@@ -6768,12 +6768,13 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 38359,
+      "coins": 38915,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "acc_glasses",
-        "char_goblin"
+        "char_goblin",
+        "acc_psychic"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -6797,7 +6798,8 @@
         "gherking",
         "what_a_bargain",
         "helping_hand",
-        "mom_look"
+        "mom_look",
+        "psychic"
       ],
       "completedPuzzles": [
         1,
@@ -6831,6 +6833,10 @@
         "57": {
           "score": 1050,
           "coins": 700
+        },
+        "63": {
+          "score": 835,
+          "coins": 556
         },
         "65": {
           "score": 810,

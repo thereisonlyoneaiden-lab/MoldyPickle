@@ -1999,7 +1999,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 30135,
+      "coins": 29512,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2033,14 +2033,16 @@
         "char_gradient",
         "acc_wings",
         "acc_cap",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_redact"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
         "acc_lasereyes",
         "acc_carrot",
         "acc_redbelt",
-        "acc_lollipop"
+        "acc_lollipop",
+        "acc_jar"
       ],
       "claimedAdvent": [
         1,

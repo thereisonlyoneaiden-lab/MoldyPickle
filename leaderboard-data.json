@@ -2039,7 +2039,7 @@
         "acc_music",
         "acc_sword"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_lasereyes",
         "acc_carrot",
@@ -2058,7 +2058,10 @@
         "acc_headphones",
         "acc_cap",
         "acc_wings",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_glasses",
+        "acc_none",
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1,

@@ -7965,18 +7965,6 @@
   ],
   "submissions": [
     {
-      "category": "Who is the real moldy pickle?",
-      "choices": [
-        "Moldy cucumber",
-        "Picklerick",
-        "MoldypickleCEO",
-        "MoldyAiden"
-      ],
-      "explanation": "Ummmm because.",
-      "credit": "Jamal Cucumber",
-      "timestamp": 1794949179270
-    },
-    {
       "category": "Fake moldy pickle feature",
       "choices": [
         "Weekly quizzes",
@@ -8876,6 +8864,7 @@
     "sub_1796848446320_uhh91",
     "1794817928643_type of cylindrical object_spiderman_0",
     "1794933042447_Fake Triforce segment_juicy pickle (yummmm)_0",
-    "1794940945751_DCEU movie_Marc_0"
+    "1794940945751_DCEU movie_Marc_0",
+    "1794949179270_Who is the real moldy pickle?_Jamal Cucumber_0"
   ]
 }

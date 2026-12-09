@@ -8481,5 +8481,13 @@
     null,
     null,
     "NUSKW"
+  ],
+  "crosswords": [
+    {
+      "id": "cw_1796852022885",
+      "title": "Moldy Crossword 1",
+      "weekLabel": "December 9th 2026",
+      "embedUrl": "https://crosshare.org/embed/vEiZ876WkwG6GW9qPDkK"
+    }
   ]
 }

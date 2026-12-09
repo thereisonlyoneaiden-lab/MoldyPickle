@@ -1649,10 +1649,7 @@
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
-        "acc_lollipop",
-        "acc_lasereyes",
-        "acc_carrot",
-        "acc_redbelt"
+        "acc_lollipop"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

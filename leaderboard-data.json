@@ -4092,17 +4092,17 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 24418,
+      "coins": 24218,
       "owned": [
         "char_default",
         "acc_jar",
         "acc_sunglasses",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_snow"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_mod_crown",
-        "acc_sunglasses"
+        "acc_mod_crown"
       ],
       "claimedAdvent": [
         1,

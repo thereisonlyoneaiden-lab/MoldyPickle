@@ -6781,8 +6781,8 @@
       "equippedAccs": [
         "acc_glasses",
         "acc_sunglasses",
-        "acc_hats",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_hats"
       ],
       "avatarBg": "#000000",
       "claimedAdvent": [
@@ -6812,7 +6812,8 @@
         3,
         4,
         57,
-        63
+        63,
+        5
       ],
       "permGoldName": false,
       "permGreenBg": false,

@@ -2356,7 +2356,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 2288,
+      "coins": 2448,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2688,6 +2688,10 @@
         "62": {
           "score": 250,
           "coins": 166
+        },
+        "65": {
+          "score": 240,
+          "coins": 160
         }
       },
       "avatarBg": "#ffffff"
@@ -7344,6 +7348,14 @@
       "score": 1190,
       "isDaily": true,
       "timestamp": 1796830213426
+    },
+    {
+      "code": "OAAGY",
+      "username": "the incredible uncharacteristical",
+      "puzzle": 65,
+      "score": 240,
+      "isDaily": true,
+      "timestamp": 1796846937180
     }
   ],
   "submissions": [

@@ -720,7 +720,9 @@
         "acc_mod_crown",
         "acc_pistols",
         "acc_cap",
-        "acc_claws"
+        "acc_claws",
+        "acc_wings",
+        "acc_tophat"
       ],
       "claimedAdvent": [
         1,

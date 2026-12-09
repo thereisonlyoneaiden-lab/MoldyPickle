@@ -3057,9 +3057,8 @@
         "char_gradient",
         "char_kies"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_traffic",
       "equippedAccs": [
-        "acc_snow",
         "acc_picklet"
       ],
       "claimedAdvent": [

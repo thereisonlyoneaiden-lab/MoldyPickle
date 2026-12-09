@@ -162,7 +162,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 10622,
+      "coins": 22622,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -220,7 +220,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -233,7 +234,8 @@
         "mom_look",
         "what_a_bargain",
         "zoologist",
-        "jupiter_never_forget"
+        "jupiter_never_forget",
+        "helping_hand"
       ],
       "completedPuzzles": [
         56,

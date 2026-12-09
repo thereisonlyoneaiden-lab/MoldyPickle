@@ -1642,7 +1642,8 @@
       "avatarBg": "#fffa61",
       "completedCrosswords": [],
       "permThePrefix": false,
-      "pirateTokenExpiresAt": 0
+      "pirateTokenExpiresAt": 0,
+      "permPeakPixels": false
     },
     {
       "username": "mrs mold",

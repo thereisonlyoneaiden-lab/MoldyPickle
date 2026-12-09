@@ -8381,6 +8381,19 @@
       "explanation": "It",
       "credit": "LAD",
       "timestamp": 1796847629847
+    },
+    {
+      "id": "sub_1796847720020_yr63m",
+      "category": "Letter",
+      "choices": [
+        "C",
+        "D",
+        "C",
+        "D"
+      ],
+      "explanation": "F",
+      "credit": "G",
+      "timestamp": 1796847719828
     }
   ],
   "banned": [

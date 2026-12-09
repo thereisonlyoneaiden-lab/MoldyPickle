@@ -4120,7 +4120,13 @@
           "coins": 952
         }
       },
-      "avatarBg": "#52d6fc"
+      "avatarBg": "#52d6fc",
+      "completedCrosswords": [
+        "cw_1796852023269"
+      ],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "code": "AJGBK",

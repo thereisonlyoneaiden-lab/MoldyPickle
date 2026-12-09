@@ -2078,7 +2078,9 @@
         "acc_claws"
       ],
       "equippedChar": "char_void",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_sunglasses"
+      ],
       "claimedAdvent": [
         1,
         2,
@@ -2377,7 +2379,7 @@
           "coins": 736
         }
       },
-      "avatarBg": "#ff00ff",
+      "avatarBg": "#ffffff",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,

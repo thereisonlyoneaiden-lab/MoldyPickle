@@ -3468,7 +3468,9 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_redact"
+        "acc_redact",
+        "acc_mod_crown",
+        "acc_snow"
       ],
       "claimedAdvent": [
         1,

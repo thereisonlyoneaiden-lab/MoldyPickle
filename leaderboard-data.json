@@ -4917,7 +4917,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 3956,
+      "coins": 7978,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -4958,7 +4958,7 @@
         "char_thunder",
         "char_kies"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_kies",
       "equippedAccs": [
         "acc_jar",
         "acc_music",
@@ -4998,7 +4998,8 @@
         "what_a_bargain",
         "puzzle_lord",
         "helping_hand",
-        "mom_look"
+        "mom_look",
+        "jupiter_never_forget"
       ],
       "completedPuzzles": [
         1,

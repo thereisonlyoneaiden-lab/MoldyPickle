@@ -153,7 +153,11 @@
           "coins": 743
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#ffffff",
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "username": "chester strawberry",

@@ -2054,7 +2054,10 @@
         "acc_psychic",
         "acc_claws",
         "acc_redact",
-        "acc_sword"
+        "acc_sword",
+        "acc_headphones",
+        "acc_cap",
+        "acc_wings"
       ],
       "claimedAdvent": [
         1,

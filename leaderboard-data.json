@@ -6779,7 +6779,8 @@
       "equippedChar": "char_goblin",
       "equippedAccs": [
         "acc_glasses",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_psychic"
       ],
       "avatarBg": "#000000",
       "claimedAdvent": [

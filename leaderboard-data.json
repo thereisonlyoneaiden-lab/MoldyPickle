@@ -3456,7 +3456,7 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 2359,
+      "coins": 359,
       "owned": [
         "char_default",
         "acc_redact",
@@ -3466,7 +3466,8 @@
         "acc_pistols",
         "acc_snow",
         "acc_hats",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_music"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

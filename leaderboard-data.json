@@ -2043,7 +2043,10 @@
         "acc_redbelt",
         "acc_lollipop",
         "acc_jar",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_bee",
+        "acc_cat",
+        "acc_snow"
       ],
       "claimedAdvent": [
         1,

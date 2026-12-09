@@ -162,7 +162,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 22622,
+      "coins": 16922,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -199,9 +199,10 @@
         "acc_bee",
         "char_cyclops",
         "char_gradient",
-        "acc_sword"
+        "acc_sword",
+        "char_antivoid"
       ],
-      "equippedChar": "char_cyclops",
+      "equippedChar": "char_antivoid",
       "equippedAccs": [
         "acc_wings",
         "acc_picklet",
@@ -569,7 +570,11 @@
           "coins": 796
         }
       },
-      "avatarBg": "#e292fe"
+      "avatarBg": "#e292fe",
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "username": "juicy knight",

@@ -3456,13 +3456,15 @@
     {
       "username": "lord pickle",
       "code": "WJYNQ",
-      "coins": 15559,
+      "coins": 5359,
       "owned": [
         "char_default",
         "acc_redact",
         "acc_mod_crown",
         "acc_glasses",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_pistols",
+        "acc_snow"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [

@@ -2056,7 +2056,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 37136,
+      "coins": 38222,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2112,7 +2112,8 @@
         "psychic",
         "mom_look",
         "jupiter_never_forget",
-        "gherking"
+        "gherking",
+        "pickle_above_all"
       ],
       "completedPuzzles": [
         58,
@@ -2125,7 +2126,7 @@
         65,
         66
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -2388,6 +2389,10 @@
         "65": {
           "score": 1105,
           "coins": 736
+        },
+        "66": {
+          "score": 1630,
+          "coins": 1086
         }
       },
       "avatarBg": "#bd0000",

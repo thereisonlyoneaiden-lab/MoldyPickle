@@ -9061,6 +9061,19 @@
       "explanation": "its an element not a rock",
       "credit": "the big w",
       "timestamp": 1796938546100
+    },
+    {
+      "id": "sub_1796938661408_glsa3",
+      "category": "types of cloud",
+      "choices": [
+        "stitus",
+        "cirrus",
+        "altocumulus",
+        "cumulus"
+      ],
+      "explanation": "i made the word stitus up",
+      "credit": "the big w",
+      "timestamp": 1796938661886
     }
   ],
   "banned": [

@@ -7487,16 +7487,17 @@
     {
       "code": "VWKGO",
       "username": "lord pickle",
-      "coins": 8320,
+      "coins": 6820,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "acc_tophat",
         "acc_glasses",
         "acc_jar",
-        "char_golden"
+        "char_golden",
+        "char_chess"
       ],
-      "equippedChar": "char_golden",
+      "equippedChar": "char_chess",
       "equippedAccs": [
         "acc_jar"
       ],

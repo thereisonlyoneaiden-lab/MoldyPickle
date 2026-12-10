@@ -9046,6 +9046,19 @@
       "explanation": "its an element not a rock",
       "credit": "the big w",
       "timestamp": 1796938541895
+    },
+    {
+      "id": "sub_1796938543182_6bbjx",
+      "category": "volcanic rock",
+      "choices": [
+        "cobalt",
+        "rhyolite",
+        "basalt",
+        "obsidian"
+      ],
+      "explanation": "its an element not a rock",
+      "credit": "the big w",
+      "timestamp": 1796938546100
     }
   ],
   "banned": [

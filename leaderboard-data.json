@@ -8887,6 +8887,19 @@
       "explanation": "F",
       "credit": "G",
       "timestamp": 1796847719828
+    },
+    {
+      "id": "sub_1796890364235_1bv1f",
+      "category": "countries that border france",
+      "choices": [
+        "portugal",
+        "switzerland",
+        "italy",
+        "luxemborg"
+      ],
+      "explanation": "spain is in the way",
+      "credit": "you know who i am",
+      "timestamp": 1796890364619
     }
   ],
   "banned": [

@@ -9237,6 +9237,19 @@
       "explanation": "well yk who neils goildinus is ment to be",
       "credit": "the big w",
       "timestamp": 1796939577168
+    },
+    {
+      "id": "sub_1796940769999_xhtrz",
+      "category": "Type of tree",
+      "choices": [
+        "Fox",
+        "Birch",
+        "Pine",
+        "Pear"
+      ],
+      "explanation": "It is",
+      "credit": "J",
+      "timestamp": 1796940769672
     }
   ],
   "banned": [

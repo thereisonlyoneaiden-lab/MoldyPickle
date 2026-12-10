@@ -697,7 +697,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 16101,
+      "coins": 16381,
       "owned": [
         "char_default",
         "acc_bee",
@@ -1099,8 +1099,8 @@
           "coins": 802
         },
         "66": {
-          "score": 1600,
-          "coins": 1066
+          "score": 2020,
+          "coins": 1346
         }
       },
       "avatarBg": "#38571a",

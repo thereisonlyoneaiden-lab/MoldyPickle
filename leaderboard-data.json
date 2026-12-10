@@ -7487,14 +7487,16 @@
     {
       "code": "VWKGO",
       "username": "lord pickle",
-      "coins": 0,
+      "coins": 2000,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "avatarBg": "#ffffff",
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [],
       "completedPuzzles": [],
       "completedCrosswords": [],
@@ -7503,7 +7505,8 @@
       "permThePrefix": false,
       "permPeakPixels": false,
       "pirateTokenExpiresAt": 0,
-      "puzzleRewards": {}
+      "puzzleRewards": {},
+      "legacyPointsConverted": true
     }
   ],
   "scores": [

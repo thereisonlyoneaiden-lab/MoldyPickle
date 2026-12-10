@@ -5152,7 +5152,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 9294,
+      "coins": 8043,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5191,9 +5191,11 @@
         "char_moldypickle",
         "char_clown",
         "char_thunder",
-        "char_kies"
+        "char_kies",
+        "char_pink",
+        "char_antivoid"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_antivoid",
       "equippedAccs": [
         "acc_jar",
         "acc_music",
@@ -5238,7 +5240,8 @@
         "puzzle_lord",
         "helping_hand",
         "mom_look",
-        "jupiter_never_forget"
+        "jupiter_never_forget",
+        "groovy"
       ],
       "completedPuzzles": [
         1,
@@ -5304,7 +5307,8 @@
         61,
         62,
         65,
-        63
+        63,
+        66
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -5565,8 +5569,14 @@
         "65": {
           "score": 1495,
           "coins": 996
+        },
+        "66": {
+          "score": 2100,
+          "coins": 1400
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "code": "AGLBU",

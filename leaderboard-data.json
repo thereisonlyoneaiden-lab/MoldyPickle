@@ -66,7 +66,6 @@
         "acc_redact",
         "acc_snow",
         "acc_picklet"
-        
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -80,7 +79,6 @@
         "acc_hats",
         "acc_snow",
         "acc_picklet"
-        
       ],
       "avatarBg": "#00ffff",
       "claimedAdvent": [
@@ -1633,16 +1631,18 @@
       "code": "FUDYH"
     },
     {
-      "username": "The CEO",
+      "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69702731,
+      "coins": 69704331,
       "owned": [
         "char_default",
+        "acc_mod_crown",
         "acc_picklet",
         "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
+        "acc_mod_crown",
         "acc_picklet"
       ],
       "claimedAdvent": [],
@@ -1671,16 +1671,22 @@
         "59": {
           "score": 1595,
           "coins": 1062
+        },
+        "66": {
+          "score": 900,
+          "coins": 600
         }
       },
       "unlockedAchievements": [
         "first_bite",
         "what_a_bargain",
         "gherking",
-        "psychic"
+        "psychic",
+        "groovy"
       ],
       "completedPuzzles": [
-        59
+        59,
+        66
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3730,13 +3736,11 @@
         "acc_lollipop",
         "char_snowman",
         "char_void"
-        
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_sunglasses",
         "acc_redbelt"
-        
       ],
       "claimedAdvent": [
         1,
@@ -4222,7 +4226,6 @@
       "equippedAccs": [
         "acc_snow",
         "acc_pistols"
-        
       ],
       "claimedAdvent": [
         1,
@@ -5001,12 +5004,9 @@
       "coins": 0,
       "owned": [
         "char_default"
-        
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        
-      ],
+      "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [],
@@ -5025,9 +5025,7 @@
         "acc_picklet"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        
-      ],
+      "equippedAccs": [],
       "avatarBg": "#fffa61",
       "claimedAdvent": [],
       "unlockedAchievements": [
@@ -6322,7 +6320,6 @@
         "char_void",
         "char_golden",
         "acc_snow"
-        
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

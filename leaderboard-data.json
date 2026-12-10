@@ -2098,7 +2098,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 8222,
+      "coins": 9222,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2159,7 +2159,8 @@
         "mom_look",
         "jupiter_never_forget",
         "gherking",
-        "pickle_above_all"
+        "pickle_above_all",
+        "groovy"
       ],
       "completedPuzzles": [
         58,

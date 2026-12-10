@@ -66,7 +66,7 @@
         "acc_redact",
         "acc_snow",
         "acc_picklet",
-        "acc_mod_crown"
+        
       ],
       "equippedChar": "char_rainbow",
       "equippedAccs": [
@@ -80,7 +80,7 @@
         "acc_hats",
         "acc_snow",
         "acc_picklet",
-        "acc_mod_crown"
+        
       ],
       "avatarBg": "#00ffff",
       "claimedAdvent": [
@@ -128,7 +128,7 @@
         "char_default",
         "acc_sunglasses",
         "acc_glasses",
-        "acc_mod_crown",
+        ,
         "acc_psychic"
       ],
       "equippedChar": "char_default",
@@ -723,7 +723,7 @@
         "acc_wings",
         "acc_hats",
         "acc_cap",
-        "acc_mod_crown",
+        ,
         "acc_psychic",
         "acc_pistols",
         "acc_claws",
@@ -739,7 +739,7 @@
         "acc_music",
         "acc_sword",
         "acc_psychic",
-        "acc_mod_crown",
+        ,
         "acc_pistols",
         "acc_cap",
         "acc_claws",
@@ -1641,13 +1641,13 @@
       "coins": 69702731,
       "owned": [
         "char_default",
-        "acc_mod_crown",
+        ,
         "acc_picklet",
         "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_mod_crown",
+        ,
         "acc_picklet"
       ],
       "claimedAdvent": [],
@@ -3551,7 +3551,7 @@
       "owned": [
         "char_default",
         "acc_redact",
-        "acc_mod_crown",
+        ,
         "acc_glasses",
         "acc_sunglasses",
         "acc_pistols",
@@ -3565,7 +3565,7 @@
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_redact",
-        "acc_mod_crown",
+        ,
         "acc_snow",
         "acc_pistols"
       ],
@@ -3630,7 +3630,7 @@
       "owned": [
         "char_default",
         "acc_redact",
-        "acc_mod_crown",
+        ,
         "acc_glasses",
         "acc_sunglasses",
         "acc_pistols",
@@ -3646,7 +3646,7 @@
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_redact",
-        "acc_mod_crown",
+        ,
         "acc_snow",
         "acc_pistols"
       ],
@@ -3739,13 +3739,13 @@
         "acc_lollipop",
         "char_snowman",
         "char_void",
-        "acc_mod_crown"
+        
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_sunglasses",
         "acc_redbelt",
-        "acc_mod_crown"
+        
       ],
       "claimedAdvent": [
         1,
@@ -4231,7 +4231,7 @@
       "equippedAccs": [
         "acc_snow",
         "acc_pistols",
-        "acc_mod_crown"
+        
       ],
       "claimedAdvent": [
         1,
@@ -5010,11 +5010,11 @@
       "coins": 0,
       "owned": [
         "char_default",
-        "acc_mod_crown"
+        
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_mod_crown"
+        
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
@@ -5031,12 +5031,12 @@
       "coins": 69696669,
       "owned": [
         "char_default",
-        "acc_mod_crown",
+        ,
         "acc_picklet"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_mod_crown"
+        
       ],
       "avatarBg": "#fffa61",
       "claimedAdvent": [],
@@ -5719,7 +5719,7 @@
         "acc_redact",
         "acc_snow",
         "acc_picklet",
-        "acc_mod_crown",
+        ,
         "acc_sunglasses",
         "acc_psychic",
         "acc_pistols",
@@ -5738,7 +5738,7 @@
         "acc_hats",
         "acc_snow",
         "acc_picklet",
-        "acc_mod_crown",
+        ,
         "acc_wings",
         "acc_sunglasses",
         "acc_psychic",
@@ -5942,7 +5942,7 @@
         "char_chess",
         "char_goblin",
         "char_traffic",
-        "acc_mod_crown",
+        ,
         "acc_wings",
         "acc_sword",
         "acc_picklet",
@@ -6335,7 +6335,7 @@
         "char_void",
         "char_golden",
         "acc_snow",
-        "acc_mod_crown"
+        
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [

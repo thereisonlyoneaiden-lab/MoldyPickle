@@ -211,7 +211,7 @@
         "char_antivoid",
         "char_pink"
       ],
-      "equippedChar": "char_pink",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_none",
         "acc_snow",

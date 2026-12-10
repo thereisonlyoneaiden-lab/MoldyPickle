@@ -3514,7 +3514,9 @@
         }
       },
       "avatarBg": "#000000",
-      "completedCrosswords": [],
+      "completedCrosswords": [
+        "cw_1796852022885"
+      ],
       "permThePrefix": false,
       "permPeakPixels": false,
       "pirateTokenExpiresAt": 0

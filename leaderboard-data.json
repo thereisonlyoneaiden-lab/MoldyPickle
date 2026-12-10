@@ -5089,7 +5089,7 @@
     {
       "code": "XVNCO",
       "username": "pencil bartius",
-      "coins": 5557,
+      "coins": 12615,
       "owned": [
         "char_default",
         "acc_wings"
@@ -5107,15 +5107,30 @@
       ],
       "unlockedAchievements": [
         "what_a_bargain",
-        "first_bite"
+        "first_bite",
+        "gherking"
       ],
       "completedPuzzles": [
-        60
+        60,
+        66
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
-      "puzzleRewards": {}
+      "puzzleRewards": {
+        "60": {
+          "score": 1340,
+          "coins": 892
+        },
+        "66": {
+          "score": 1750,
+          "coins": 1166
+        }
+      },
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "code": "KUIDS",

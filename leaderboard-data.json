@@ -5220,14 +5220,15 @@
         "acc_sunglasses",
         "acc_none",
         "acc_cat",
-        "acc_picklet",
         "acc_bee",
         "acc_music",
         "acc_jar",
         "acc_sword",
         "acc_redact",
         "acc_snow",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_hats",
+        "acc_pistols"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

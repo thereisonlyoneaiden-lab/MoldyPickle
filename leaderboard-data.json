@@ -5222,7 +5222,10 @@
         "acc_none",
         "acc_cat",
         "acc_picklet",
-        "acc_bee"
+        "acc_bee",
+        "acc_music",
+        "acc_jar",
+        "acc_sword"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

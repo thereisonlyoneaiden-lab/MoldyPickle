@@ -65,7 +65,7 @@
         "acc_music",
         "acc_redact",
         "acc_snow",
-        "acc_picklet",
+        "acc_picklet"
         
       ],
       "equippedChar": "char_rainbow",
@@ -79,7 +79,7 @@
         "acc_redact",
         "acc_hats",
         "acc_snow",
-        "acc_picklet",
+        "acc_picklet"
         
       ],
       "avatarBg": "#00ffff",
@@ -723,7 +723,6 @@
         "acc_wings",
         "acc_hats",
         "acc_cap",
-        ,
         "acc_psychic",
         "acc_pistols",
         "acc_claws",
@@ -739,7 +738,6 @@
         "acc_music",
         "acc_sword",
         "acc_psychic",
-        ,
         "acc_pistols",
         "acc_cap",
         "acc_claws",
@@ -1647,7 +1645,6 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        ,
         "acc_picklet"
       ],
       "claimedAdvent": [],
@@ -3551,7 +3548,6 @@
       "owned": [
         "char_default",
         "acc_redact",
-        ,
         "acc_glasses",
         "acc_sunglasses",
         "acc_pistols",
@@ -3630,7 +3626,6 @@
       "owned": [
         "char_default",
         "acc_redact",
-        ,
         "acc_glasses",
         "acc_sunglasses",
         "acc_pistols",
@@ -3738,13 +3733,13 @@
         "char_santa",
         "acc_lollipop",
         "char_snowman",
-        "char_void",
+        "char_void"
         
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_sunglasses",
-        "acc_redbelt",
+        "acc_redbelt"
         
       ],
       "claimedAdvent": [
@@ -4230,7 +4225,7 @@
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_snow",
-        "acc_pistols",
+        "acc_pistols"
         
       ],
       "claimedAdvent": [
@@ -5719,7 +5714,6 @@
         "acc_redact",
         "acc_snow",
         "acc_picklet",
-        ,
         "acc_sunglasses",
         "acc_psychic",
         "acc_pistols",
@@ -5738,7 +5732,6 @@
         "acc_hats",
         "acc_snow",
         "acc_picklet",
-        ,
         "acc_wings",
         "acc_sunglasses",
         "acc_psychic",
@@ -5942,7 +5935,6 @@
         "char_chess",
         "char_goblin",
         "char_traffic",
-        ,
         "acc_wings",
         "acc_sword",
         "acc_picklet",
@@ -6334,7 +6326,7 @@
         "char_thunder",
         "char_void",
         "char_golden",
-        "acc_snow",
+        "acc_snow"
         
       ],
       "equippedChar": "char_banana",

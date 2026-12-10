@@ -2056,7 +2056,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 12761,
+      "coins": 38222,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2086,39 +2086,10 @@
         "acc_bee",
         "acc_psychic",
         "char_kies",
-        "acc_claws",
-        "acc_wings",
-        "acc_headphones",
-        "acc_cap",
-        "acc_sword",
-        "acc_pistols",
-        "char_antivoid",
-        "char_scottish",
-        "char_pink"
+        "acc_claws"
       ],
-      "equippedChar": "char_snowman",
-      "equippedAccs": [
-        "acc_sunglasses",
-        "acc_none",
-        "acc_glasses",
-        "acc_tophat",
-        "acc_carrot",
-        "acc_lasereyes",
-        "acc_redbelt",
-        "acc_lollipop",
-        "acc_wings",
-        "acc_headphones",
-        "acc_cap",
-        "acc_claws",
-        "acc_jar",
-        "acc_sword",
-        "acc_cat",
-        "acc_picklet",
-        "acc_pistols",
-        "acc_hats",
-        "acc_snow",
-        "acc_psychic"
-      ],
+      "equippedChar": "char_void",
+      "equippedAccs": [],
       "claimedAdvent": [
         1,
         2,
@@ -2140,7 +2111,8 @@
         "zoologist",
         "psychic",
         "mom_look",
-        "jupiter_never_forget"
+        "jupiter_never_forget",
+        "gherking"
       ],
       "completedPuzzles": [
         58,
@@ -2150,9 +2122,10 @@
         62,
         63,
         64,
-        65
+        65,
+        66
       ],
-      "permGoldName": true,
+      "permGoldName": false,
       "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
@@ -2415,9 +2388,13 @@
         "65": {
           "score": 1105,
           "coins": 736
+        },
+        "66": {
+          "score": 1630,
+          "coins": 1086
         }
       },
-      "avatarBg": "#ffffff",
+      "avatarBg": "#bd0000",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,
@@ -7996,6 +7973,14 @@
       "score": 1610,
       "isDaily": true,
       "timestamp": 1796885290967
+    },
+    {
+      "code": "INZML",
+      "username": "king potato",
+      "puzzle": 66,
+      "score": 1630,
+      "isDaily": true,
+      "timestamp": 1796886844777
     }
   ],
   "submissions": [

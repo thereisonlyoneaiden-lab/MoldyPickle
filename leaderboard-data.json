@@ -3786,7 +3786,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 4152,
+      "coins": 3802,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3823,7 +3823,8 @@
         "char_gradient",
         "acc_sword",
         "acc_music",
-        "char_scottish"
+        "char_scottish",
+        "acc_cap"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -3836,7 +3837,8 @@
         "acc_redact",
         "acc_redbelt",
         "acc_cat",
-        "acc_bee"
+        "acc_bee",
+        "acc_cap"
       ],
       "claimedAdvent": [
         1,

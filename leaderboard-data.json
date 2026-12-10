@@ -9131,6 +9131,19 @@
       "explanation": "baboons arent great apes",
       "credit": "the big w",
       "timestamp": 1796938950731
+    },
+    {
+      "id": "sub_1796938952096_iu2su",
+      "category": "great apes",
+      "choices": [
+        "baboon",
+        "humans",
+        "orangutang",
+        "gorilla"
+      ],
+      "explanation": "baboons arent great apes",
+      "credit": "the big w",
+      "timestamp": 1796938952767
     }
   ],
   "banned": [

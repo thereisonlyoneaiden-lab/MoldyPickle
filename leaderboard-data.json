@@ -2436,7 +2436,9 @@
         }
       },
       "avatarBg": "#bd0000",
-      "completedCrosswords": [],
+      "completedCrosswords": [
+        "cw_1796852023269"
+      ],
       "permThePrefix": false,
       "permPeakPixels": false,
       "pirateTokenExpiresAt": 0

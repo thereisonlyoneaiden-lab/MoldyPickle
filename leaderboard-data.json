@@ -1118,7 +1118,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 32800,
+      "coins": 22800,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1139,7 +1139,8 @@
         "acc_snow",
         "char_gradient",
         "acc_sunglasses",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_tophat"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -1157,7 +1158,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1463,7 +1465,11 @@
           "coins": 1132
         }
       },
-      "avatarBg": "#ee719e"
+      "avatarBg": "#ee719e",
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "username": "walala flying",

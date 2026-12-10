@@ -2090,7 +2090,9 @@
         "acc_crown"
       ],
       "equippedChar": "char_void",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_crown"
+      ],
       "claimedAdvent": [
         1,
         2,
@@ -2100,7 +2102,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "unlockedAchievements": [
         "first_bite",

@@ -5212,9 +5212,6 @@
       "equippedChar": "char_scottish",
       "equippedAccs": [
         "acc_jar",
-        "acc_music",
-        "acc_cat",
-        "acc_picklet",
         "acc_carrot",
         "acc_hats",
         "acc_crown",
@@ -5225,8 +5222,7 @@
         "acc_sword",
         "acc_glasses",
         "acc_tophat",
-        "acc_none",
-        "acc_snow"
+        "acc_none"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

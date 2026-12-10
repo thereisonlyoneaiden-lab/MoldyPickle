@@ -5225,7 +5225,9 @@
         "acc_bee",
         "acc_music",
         "acc_jar",
-        "acc_sword"
+        "acc_sword",
+        "acc_redact",
+        "acc_claws"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

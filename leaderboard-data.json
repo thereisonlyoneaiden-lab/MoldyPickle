@@ -5229,11 +5229,8 @@
         "acc_hats",
         "acc_pistols",
         "acc_picklet",
-        "acc_claws",
         "acc_headphones",
-        "acc_cap",
-        "acc_wings",
-        "acc_redbelt"
+        "acc_cap"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

@@ -8900,6 +8900,19 @@
       "explanation": "spain is in the way",
       "credit": "you know who i am",
       "timestamp": 1796890364619
+    },
+    {
+      "id": "sub_1796890363426_cvdcj",
+      "category": "countries that border france",
+      "choices": [
+        "portugal",
+        "switzerland",
+        "italy",
+        "luxemborg"
+      ],
+      "explanation": "spain is in the way",
+      "credit": "you know who i am",
+      "timestamp": 1796890368960
     }
   ],
   "banned": [

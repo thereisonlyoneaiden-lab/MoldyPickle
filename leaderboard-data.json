@@ -696,7 +696,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 16381,
+      "coins": 17381,
       "owned": [
         "char_default",
         "acc_bee",
@@ -721,6 +721,7 @@
         "acc_wings",
         "acc_hats",
         "acc_cap",
+        "acc_mod_crown",
         "acc_psychic",
         "acc_pistols",
         "acc_claws",
@@ -736,6 +737,7 @@
         "acc_music",
         "acc_sword",
         "acc_psychic",
+        "acc_mod_crown",
         "acc_pistols",
         "acc_cap",
         "acc_claws",
@@ -772,7 +774,8 @@
         "what_a_bargain",
         "jupiter_never_forget",
         "psychic",
-        "mom_look"
+        "mom_look",
+        "groovy"
       ],
       "completedPuzzles": [
         43,

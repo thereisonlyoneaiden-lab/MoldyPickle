@@ -5220,7 +5220,9 @@
         "acc_glasses",
         "acc_sunglasses",
         "acc_none",
-        "acc_cat"
+        "acc_cat",
+        "acc_picklet",
+        "acc_bee"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

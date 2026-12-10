@@ -5228,7 +5228,9 @@
         "acc_snow",
         "acc_psychic",
         "acc_hats",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_picklet",
+        "acc_claws"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

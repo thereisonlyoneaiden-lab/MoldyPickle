@@ -3148,7 +3148,7 @@
         "char_kies",
         "char_antivoid"
       ],
-      "equippedChar": "char_antivoid",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_snow",
         "acc_picklet"

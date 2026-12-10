@@ -3147,10 +3147,10 @@
         "char_gradient",
         "char_kies"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_void",
       "equippedAccs": [
-        "acc_picklet",
-        "acc_glasses"
+        "acc_snow",
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1,
@@ -3160,7 +3160,8 @@
         5,
         6,
         7,
-        8
+        8,
+        9
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -3508,7 +3509,11 @@
           "coins": 792
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#000000",
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "username": "lord pickle",

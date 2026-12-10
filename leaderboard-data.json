@@ -2098,7 +2098,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 3355,
+      "coins": 2905,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2132,11 +2132,13 @@
         "acc_crown",
         "char_scottish",
         "char_antivoid",
-        "char_pink"
+        "char_pink",
+        "acc_wings"
       ],
       "equippedChar": "char_pink",
       "equippedAccs": [
-        "acc_crown"
+        "acc_crown",
+        "acc_wings"
       ],
       "claimedAdvent": [
         1,

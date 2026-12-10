@@ -2098,7 +2098,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 405,
+      "coins": 55,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2135,14 +2135,16 @@
         "char_pink",
         "acc_wings",
         "acc_redact",
-        "acc_sword"
+        "acc_sword",
+        "acc_cap"
       ],
       "equippedChar": "char_pink",
       "equippedAccs": [
         "acc_crown",
         "acc_wings",
         "acc_redact",
-        "acc_sword"
+        "acc_sword",
+        "acc_cap"
       ],
       "claimedAdvent": [
         1,

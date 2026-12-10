@@ -9144,6 +9144,19 @@
       "explanation": "baboons arent great apes",
       "credit": "the big w",
       "timestamp": 1796938952767
+    },
+    {
+      "id": "sub_1796939154376_up1ms",
+      "category": "religious books",
+      "choices": [
+        "jango fett",
+        "qur’an",
+        "bible",
+        "guru granth sahib"
+      ],
+      "explanation": "jango fett is from star wars",
+      "credit": "the big w",
+      "timestamp": 1796939155109
     }
   ],
   "banned": [

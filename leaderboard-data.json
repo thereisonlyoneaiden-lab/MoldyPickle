@@ -9250,6 +9250,19 @@
       "explanation": "It is",
       "credit": "J",
       "timestamp": 1796940769672
+    },
+    {
+      "id": "sub_1796940787104_o20m7",
+      "category": "What is the hidden achievement",
+      "choices": [
+        "G",
+        "B",
+        "G",
+        "B"
+      ],
+      "explanation": "H",
+      "credit": "J",
+      "timestamp": 1796940786824
     }
   ],
   "banned": [

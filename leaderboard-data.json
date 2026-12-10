@@ -697,7 +697,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 15035,
+      "coins": 16101,
       "owned": [
         "char_default",
         "acc_bee",
@@ -839,7 +839,8 @@
         60,
         62,
         65,
-        63
+        63,
+        66
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -1096,9 +1097,17 @@
         "65": {
           "score": 1205,
           "coins": 802
+        },
+        "66": {
+          "score": 1600,
+          "coins": 1066
         }
       },
-      "avatarBg": "#38571a"
+      "avatarBg": "#38571a",
+      "completedCrosswords": [],
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "pirateTokenExpiresAt": 0
     },
     {
       "username": "phil Running",
@@ -8012,6 +8021,14 @@
       "score": 1880,
       "isDaily": true,
       "timestamp": 1796890158837
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 66,
+      "score": 1600,
+      "isDaily": true,
+      "timestamp": 1796891692716
     }
   ],
   "submissions": [

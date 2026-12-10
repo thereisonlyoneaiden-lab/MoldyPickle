@@ -5222,7 +5222,9 @@
         "acc_sword",
         "acc_glasses",
         "acc_tophat",
-        "acc_none"
+        "acc_none",
+        "acc_pistols",
+        "acc_snow"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

@@ -7487,10 +7487,11 @@
     {
       "code": "VWKGO",
       "username": "lord pickle",
-      "coins": 3600,
+      "coins": 14500,
       "owned": [
         "char_default",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_tophat"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -7500,7 +7501,11 @@
         2,
         3,
         5,
-        4
+        4,
+        6,
+        7,
+        8,
+        10
       ],
       "unlockedAchievements": [],
       "completedPuzzles": [],

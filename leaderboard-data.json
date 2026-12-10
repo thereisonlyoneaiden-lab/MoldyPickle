@@ -5217,14 +5217,11 @@
         "acc_crown",
         "acc_lollipop",
         "acc_sunglasses",
-        "acc_redact",
         "acc_cap",
         "acc_sword",
         "acc_glasses",
         "acc_tophat",
-        "acc_none",
-        "acc_pistols",
-        "acc_snow"
+        "acc_none"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

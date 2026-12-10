@@ -5213,14 +5213,11 @@
       "equippedAccs": [
         "acc_carrot",
         "acc_hats",
-        "acc_crown",
         "acc_lollipop",
         "acc_sunglasses",
-        "acc_cap",
         "acc_glasses",
         "acc_tophat",
-        "acc_none",
-        "acc_headphones"
+        "acc_none"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

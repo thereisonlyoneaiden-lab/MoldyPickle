@@ -5217,7 +5217,10 @@
         "acc_crown",
         "acc_lollipop",
         "acc_carrot",
-        "acc_glasses"
+        "acc_glasses",
+        "acc_sunglasses",
+        "acc_none",
+        "acc_cat"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

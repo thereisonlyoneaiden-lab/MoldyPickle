@@ -9118,6 +9118,19 @@
       "explanation": "kirk",
       "credit": "the big w",
       "timestamp": 1796938856499
+    },
+    {
+      "id": "sub_1796938950399_1203f",
+      "category": "great apes",
+      "choices": [
+        "baboon",
+        "humans",
+        "orangutang",
+        "gorilla"
+      ],
+      "explanation": "baboons arent great apes",
+      "credit": "the big w",
+      "timestamp": 1796938950731
     }
   ],
   "banned": [

@@ -121,13 +121,14 @@
     {
       "username": "banana mold",
       "code": "QCHWX",
-      "coins": 2343,
+      "coins": 14643,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "acc_glasses",
         "acc_mod_crown",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_tophat"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -136,7 +137,15 @@
       ],
       "claimedAdvent": [
         1,
-        2
+        2,
+        6,
+        10,
+        7,
+        9,
+        8,
+        5,
+        3,
+        4
       ],
       "unlockedAchievements": [
         "first_bite",

@@ -5231,7 +5231,10 @@
         "acc_picklet",
         "acc_claws",
         "acc_headphones",
-        "acc_cap"
+        "acc_cap",
+        "acc_wings",
+        "acc_redbelt",
+        "acc_lasereyes"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

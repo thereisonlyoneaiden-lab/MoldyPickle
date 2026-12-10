@@ -5213,7 +5213,9 @@
       "equippedAccs": [
         "acc_hats",
         "acc_tophat",
-        "acc_cap"
+        "acc_cap",
+        "acc_crown",
+        "acc_wings"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

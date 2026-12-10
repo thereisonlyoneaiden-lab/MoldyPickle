@@ -5215,19 +5215,18 @@
         "acc_music",
         "acc_cat",
         "acc_picklet",
-        "acc_pistols",
         "acc_carrot",
         "acc_hats",
         "acc_crown",
         "acc_lollipop",
         "acc_sunglasses",
-        "acc_bee",
         "acc_redact",
         "acc_cap",
         "acc_sword",
         "acc_glasses",
         "acc_tophat",
-        "acc_none"
+        "acc_none",
+        "acc_snow"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

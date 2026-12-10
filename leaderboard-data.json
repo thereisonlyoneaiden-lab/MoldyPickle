@@ -5212,7 +5212,8 @@
       "equippedChar": "char_scottish",
       "equippedAccs": [
         "acc_hats",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_cap"
       ],
       "avatarBg": "#0000ff",
       "claimedAdvent": [

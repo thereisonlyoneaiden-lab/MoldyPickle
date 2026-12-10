@@ -9157,6 +9157,19 @@
       "explanation": "jango fett is from star wars",
       "credit": "the big w",
       "timestamp": 1796939155109
+    },
+    {
+      "id": "sub_1796939244717_oyqlw",
+      "category": "cat breeds",
+      "choices": [
+        "dutch",
+        "maine coon",
+        "siamese",
+        "shorthair"
+      ],
+      "explanation": "dutch is a rabbit breed",
+      "credit": "the big w",
+      "timestamp": 1796939246154
     }
   ],
   "banned": [

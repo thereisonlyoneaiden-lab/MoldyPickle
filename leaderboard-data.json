@@ -9033,6 +9033,19 @@
       "explanation": "spain is in the way",
       "credit": "you know who i am",
       "timestamp": 1796890368960
+    },
+    {
+      "id": "sub_1796938541139_vohrt",
+      "category": "volcanic rock",
+      "choices": [
+        "cobalt",
+        "rhyolite",
+        "basalt",
+        "obsidian"
+      ],
+      "explanation": "its an element not a rock",
+      "credit": "the big w",
+      "timestamp": 1796938541895
     }
   ],
   "banned": [

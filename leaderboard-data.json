@@ -128,7 +128,6 @@
         "char_default",
         "acc_sunglasses",
         "acc_glasses",
-        ,
         "acc_psychic"
       ],
       "equippedChar": "char_default",
@@ -1639,7 +1638,6 @@
       "coins": 69702731,
       "owned": [
         "char_default",
-        ,
         "acc_picklet",
         "acc_psychic"
       ],
@@ -3561,7 +3559,6 @@
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_redact",
-        ,
         "acc_snow",
         "acc_pistols"
       ],
@@ -3641,7 +3638,6 @@
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_redact",
-        ,
         "acc_snow",
         "acc_pistols"
       ],
@@ -5004,7 +5000,7 @@
       "username": "batman toilet paper",
       "coins": 0,
       "owned": [
-        "char_default",
+        "char_default"
         
       ],
       "equippedChar": "char_default",
@@ -5026,7 +5022,6 @@
       "coins": 69696669,
       "owned": [
         "char_default",
-        ,
         "acc_picklet"
       ],
       "equippedChar": "char_default",

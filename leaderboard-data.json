@@ -1145,7 +1145,7 @@
         "acc_picklet",
         "acc_bee"
       ],
-      "equippedChar": "char_santa",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_jar",
         "acc_cat",
@@ -1177,7 +1177,8 @@
         "psychic",
         "what_a_bargain",
         "pickle_above_all",
-        "mom_look"
+        "mom_look",
+        "zoologist"
       ],
       "completedPuzzles": [
         43,
@@ -1248,7 +1249,7 @@
         66
       ],
       "permGoldName": true,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

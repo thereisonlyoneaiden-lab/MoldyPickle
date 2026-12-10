@@ -9183,6 +9183,19 @@
       "explanation": "dutch is a rabbit breed",
       "credit": "the big w",
       "timestamp": 1796939248348
+    },
+    {
+      "id": "sub_1796939248693_guvo3",
+      "category": "cat breeds",
+      "choices": [
+        "dutch",
+        "maine coon",
+        "siamese",
+        "shorthair"
+      ],
+      "explanation": "dutch is a rabbit breed",
+      "credit": "the big w",
+      "timestamp": 1796939250744
     }
   ],
   "banned": [

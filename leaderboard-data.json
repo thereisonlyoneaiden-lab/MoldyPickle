@@ -7487,14 +7487,18 @@
     {
       "code": "VWKGO",
       "username": "lord pickle",
-      "coins": 14500,
+      "coins": 7000,
       "owned": [
         "char_default",
         "acc_sunglasses",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_glasses",
+        "acc_jar"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_jar"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,
@@ -7505,7 +7509,8 @@
         6,
         7,
         8,
-        10
+        10,
+        9
       ],
       "unlockedAchievements": [],
       "completedPuzzles": [],

@@ -2502,7 +2502,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 2448,
+      "coins": 16540,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2512,20 +2512,32 @@
         "char_traffic",
         "acc_jar",
         "acc_redact",
-        "acc_wings"
+        "acc_wings",
+        "acc_sunglasses",
+        "acc_tophat",
+        "acc_glasses"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "claimedAdvent": [
         2,
-        1
+        1,
+        3,
+        4,
+        5,
+        10,
+        9,
+        8,
+        7,
+        6
       ],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
         "psychic",
-        "what_a_bargain"
+        "what_a_bargain",
+        "groovy"
       ],
       "completedPuzzles": [
         56,
@@ -2589,7 +2601,8 @@
         60,
         61,
         62,
-        65
+        65,
+        66
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -2838,9 +2851,15 @@
         "65": {
           "score": 240,
           "coins": 160
+        },
+        "66": {
+          "score": 1190,
+          "coins": 792
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#ffffff",
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "username": "demonic vampire",

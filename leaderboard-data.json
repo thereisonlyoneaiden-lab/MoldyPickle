@@ -5962,7 +5962,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 17050,
+      "coins": 17650,
       "owned": [
         "char_default",
         "char_golden",
@@ -5986,7 +5986,10 @@
         "char_clown",
         "acc_sunglasses",
         "acc_jar",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_glasses",
+        "acc_tophat",
+        "acc_carrot"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
@@ -6005,7 +6008,11 @@
         4,
         5,
         6,
-        7
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "unlockedAchievements": [
         "first_bite",

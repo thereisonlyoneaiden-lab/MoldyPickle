@@ -1139,7 +1139,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 14330,
+      "coins": 15330,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1201,7 +1201,8 @@
         "what_a_bargain",
         "pickle_above_all",
         "mom_look",
-        "zoologist"
+        "zoologist",
+        "groovy"
       ],
       "completedPuzzles": [
         43,

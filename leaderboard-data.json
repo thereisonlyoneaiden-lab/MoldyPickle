@@ -222,7 +222,7 @@
         "char_antivoid",
         "char_pink"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_none",
         "acc_snow",

@@ -7705,13 +7705,18 @@
     {
       "code": "MFZTF",
       "username": "unholy rainbows",
-      "coins": 3900,
+      "coins": 14500,
       "owned": [
         "char_default",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_glasses",
+        "acc_tophat",
+        "acc_carrot"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_glasses"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,
@@ -7719,7 +7724,12 @@
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
       ],
       "unlockedAchievements": [],
       "completedPuzzles": [],

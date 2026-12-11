@@ -5996,9 +5996,7 @@
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
-        "acc_picklet",
-        "acc_hats",
-        "acc_cat"
+        "acc_hats"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [

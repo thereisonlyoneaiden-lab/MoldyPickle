@@ -2155,7 +2155,7 @@
         "acc_cap",
         "acc_headphones"
       ],
-      "equippedChar": "char_scottish",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_crown",
         "acc_sword"

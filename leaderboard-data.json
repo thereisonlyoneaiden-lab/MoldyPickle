@@ -7710,7 +7710,7 @@
     {
       "code": "MFZTF",
       "username": "unholy rainbows",
-      "coins": 2500,
+      "coins": 3486,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -7744,14 +7744,22 @@
       "unlockedAchievements": [
         "stylish",
         "groovy",
-        "psychic"
+        "psychic",
+        "first_bite"
       ],
-      "completedPuzzles": [],
+      "completedPuzzles": [
+        67
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "permThePrefix": false,
       "permPeakPixels": false,
-      "puzzleRewards": {},
+      "puzzleRewards": {
+        "67": {
+          "score": 880,
+          "coins": 586
+        }
+      },
       "legacyPointsConverted": true
     }
   ],

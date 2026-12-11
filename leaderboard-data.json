@@ -3212,9 +3212,10 @@
         "char_antivoid",
         "char_pink"
       ],
-      "equippedChar": "char_void",
+      "equippedChar": "char_kies",
       "equippedAccs": [
-        "acc_snow"
+        "acc_snow",
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1,

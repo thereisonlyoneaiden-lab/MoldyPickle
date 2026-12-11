@@ -222,11 +222,12 @@
         "char_antivoid",
         "char_pink"
       ],
-      "equippedChar": "char_thunder",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_none",
         "acc_snow",
-        "acc_music"
+        "acc_music",
+        "acc_headphones"
       ],
       "claimedAdvent": [
         1,

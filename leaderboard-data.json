@@ -5995,7 +5995,9 @@
         "acc_claws"
       ],
       "equippedChar": "char_kies",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_mod_crown"
+      ],
       "avatarBg": "#831100",
       "claimedAdvent": [
         1,

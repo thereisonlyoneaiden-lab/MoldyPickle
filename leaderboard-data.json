@@ -5962,7 +5962,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 7050,
+      "coins": 17050,
       "owned": [
         "char_default",
         "char_golden",
@@ -5976,6 +5976,7 @@
         "char_chess",
         "char_goblin",
         "char_traffic",
+        "acc_mod_crown",
         "acc_wings",
         "acc_sword",
         "acc_picklet",
@@ -6003,7 +6004,8 @@
         3,
         4,
         5,
-        6
+        6,
+        7
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -6331,7 +6333,9 @@
           "score": 475,
           "coins": 316
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "code": "XVELI",

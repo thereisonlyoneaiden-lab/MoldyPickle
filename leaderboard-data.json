@@ -7704,21 +7704,24 @@
     {
       "code": "MFZTF",
       "username": "unholy rainbows",
-      "coins": 0,
+      "coins": 2000,
       "owned": [
         "char_default"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "avatarBg": "#ffffff",
-      "claimedAdvent": [],
+      "claimedAdvent": [
+        1
+      ],
       "unlockedAchievements": [],
       "completedPuzzles": [],
       "permGoldName": false,
       "permGreenBg": false,
       "permThePrefix": false,
       "permPeakPixels": false,
-      "puzzleRewards": {}
+      "puzzleRewards": {},
+      "legacyPointsConverted": true
     }
   ],
   "scores": [

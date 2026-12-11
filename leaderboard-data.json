@@ -1139,7 +1139,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 14496,
+      "coins": 1496,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1168,9 +1168,10 @@
         "acc_carrot",
         "char_thunder",
         "char_rainbow",
-        "char_traffic"
+        "char_traffic",
+        "char_clown"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_clown",
       "equippedAccs": [
         "acc_jar",
         "acc_cat",

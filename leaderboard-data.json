@@ -5962,7 +5962,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 19442,
+      "coins": 9442,
       "owned": [
         "char_default",
         "char_golden",
@@ -5989,7 +5989,8 @@
         "acc_headphones",
         "acc_glasses",
         "acc_tophat",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_bee"
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
@@ -5998,7 +5999,8 @@
         "acc_headphones",
         "acc_sunglasses",
         "acc_wings",
-        "acc_hats"
+        "acc_hats",
+        "acc_bee"
       ],
       "avatarBg": "#ff4015",
       "claimedAdvent": [

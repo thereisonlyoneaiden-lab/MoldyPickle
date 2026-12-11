@@ -1164,7 +1164,8 @@
         "acc_tophat",
         "char_pink",
         "acc_picklet",
-        "acc_bee"
+        "acc_bee",
+        "acc_carrot"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -1186,7 +1187,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "unlockedAchievements": [
         "first_bite",

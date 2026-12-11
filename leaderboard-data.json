@@ -7150,7 +7150,8 @@
         "char_goblin",
         "acc_psychic",
         "acc_hats",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_carrot"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -7170,7 +7171,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "unlockedAchievements": [
         "first_bite",

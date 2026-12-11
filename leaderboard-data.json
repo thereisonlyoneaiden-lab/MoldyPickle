@@ -3165,7 +3165,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 10267,
+      "coins": 11267,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3237,7 +3237,8 @@
         "mom_look",
         "what_a_bargain",
         "pickle_above_all",
-        "jupiter_never_forget"
+        "jupiter_never_forget",
+        "groovy"
       ],
       "completedPuzzles": [
         45,

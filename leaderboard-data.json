@@ -7153,12 +7153,12 @@
         "acc_tophat",
         "acc_carrot"
       ],
-      "equippedChar": "char_goblin",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_psychic",
         "acc_hats"
       ],
-      "avatarBg": "#b17777",
+      "avatarBg": "#000000",
       "claimedAdvent": [
         1,
         2,

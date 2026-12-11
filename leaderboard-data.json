@@ -6006,7 +6006,7 @@
         "acc_cat",
         "acc_claws"
       ],
-      "equippedChar": "char_kies",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_jar",
         "acc_mod_crown",

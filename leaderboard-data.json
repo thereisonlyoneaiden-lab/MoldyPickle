@@ -7156,11 +7156,10 @@
       "equippedChar": "char_goblin",
       "equippedAccs": [
         "acc_glasses",
-        "acc_sunglasses",
         "acc_psychic",
         "acc_hats"
       ],
-      "avatarBg": "#4f4040",
+      "avatarBg": "#000000",
       "claimedAdvent": [
         1,
         2,

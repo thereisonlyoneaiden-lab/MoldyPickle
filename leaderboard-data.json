@@ -7718,7 +7718,8 @@
         "acc_tophat",
         "acc_carrot",
         "acc_hats",
-        "char_clown"
+        "char_clown",
+        "acc_psychic"
       ],
       "equippedChar": "char_clown",
       "equippedAccs": [
@@ -7742,7 +7743,8 @@
       ],
       "unlockedAchievements": [
         "stylish",
-        "groovy"
+        "groovy",
+        "psychic"
       ],
       "completedPuzzles": [],
       "permGoldName": false,

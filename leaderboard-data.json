@@ -5962,7 +5962,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 18442,
+      "coins": 19442,
       "owned": [
         "char_default",
         "char_golden",
@@ -6022,7 +6022,8 @@
         "stylish",
         "mom_look",
         "helping_hand",
-        "jupiter_never_forget"
+        "jupiter_never_forget",
+        "groovy"
       ],
       "completedPuzzles": [
         51,

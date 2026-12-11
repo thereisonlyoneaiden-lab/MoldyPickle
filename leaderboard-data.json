@@ -1139,7 +1139,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 1496,
+      "coins": 572,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1169,7 +1169,8 @@
         "char_thunder",
         "char_rainbow",
         "char_traffic",
-        "char_clown"
+        "char_clown",
+        "acc_claws"
       ],
       "equippedChar": "char_clown",
       "equippedAccs": [
@@ -1179,7 +1180,8 @@
         "acc_headphones",
         "acc_picklet",
         "acc_snow",
-        "acc_bee"
+        "acc_bee",
+        "acc_claws"
       ],
       "claimedAdvent": [
         1,

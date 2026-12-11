@@ -7142,7 +7142,7 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 40343,
+      "coins": 42843,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -7180,7 +7180,8 @@
         "mom_look",
         "psychic",
         "stylish",
-        "groovy"
+        "groovy",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         1,
@@ -7191,7 +7192,8 @@
         57,
         63,
         5,
-        60
+        60,
+        67
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -7232,6 +7234,10 @@
         "65": {
           "score": 810,
           "coins": 540
+        },
+        "67": {
+          "score": 750,
+          "coins": 500
         }
       },
       "permThePrefix": false,

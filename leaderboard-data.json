@@ -7710,7 +7710,7 @@
     {
       "code": "MFZTF",
       "username": "unholy rainbows",
-      "coins": 3486,
+      "coins": 4032,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -7756,8 +7756,8 @@
       "permPeakPixels": false,
       "puzzleRewards": {
         "67": {
-          "score": 880,
-          "coins": 586
+          "score": 1700,
+          "coins": 1132
         }
       },
       "legacyPointsConverted": true

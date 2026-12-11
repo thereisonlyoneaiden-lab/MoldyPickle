@@ -7748,13 +7748,18 @@
         "first_bite"
       ],
       "completedPuzzles": [
-        67
+        67,
+        65
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {
+        "65": {
+          "score": 0,
+          "coins": 0
+        },
         "67": {
           "score": 1730,
           "coins": 1152

@@ -7142,14 +7142,15 @@
     {
       "code": "XQZTV",
       "username": "juicy toilet paper",
-      "coins": 39207,
+      "coins": 39343,
       "owned": [
         "char_default",
         "acc_sunglasses",
         "acc_glasses",
         "char_goblin",
         "acc_psychic",
-        "acc_hats"
+        "acc_hats",
+        "acc_tophat"
       ],
       "equippedChar": "char_goblin",
       "equippedAccs": [
@@ -7168,7 +7169,8 @@
         6,
         7,
         8,
-        9
+        9,
+        10
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -7218,6 +7220,10 @@
           "score": 1050,
           "coins": 700
         },
+        "60": {
+          "score": 205,
+          "coins": 136
+        },
         "63": {
           "score": 835,
           "coins": 556
@@ -7226,7 +7232,9 @@
           "score": 810,
           "coins": 540
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "code": "JEHUF",

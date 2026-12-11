@@ -6027,7 +6027,8 @@
         "mom_look",
         "helping_hand",
         "jupiter_never_forget",
-        "groovy"
+        "groovy",
+        "zoologist"
       ],
       "completedPuzzles": [
         51,
@@ -6095,7 +6096,7 @@
         67
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "1": {

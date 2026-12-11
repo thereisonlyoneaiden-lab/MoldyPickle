@@ -5996,7 +5996,8 @@
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_sunglasses"
       ],
       "avatarBg": "#831100",
       "claimedAdvent": [

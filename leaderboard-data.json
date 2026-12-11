@@ -6007,7 +6007,9 @@
         "acc_mod_crown",
         "acc_bee",
         "acc_picklet",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_claws",
+        "acc_cat"
       ],
       "avatarBg": "#831100",
       "claimedAdvent": [

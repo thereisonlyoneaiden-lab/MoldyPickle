@@ -6004,7 +6004,8 @@
       "equippedChar": "char_kies",
       "equippedAccs": [
         "acc_wings",
-        "acc_jar"
+        "acc_jar",
+        "acc_mod_crown"
       ],
       "avatarBg": "#831100",
       "claimedAdvent": [

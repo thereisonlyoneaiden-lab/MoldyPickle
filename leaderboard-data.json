@@ -5962,7 +5962,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 1942,
+      "coins": 3008,
       "owned": [
         "char_default",
         "char_golden",
@@ -6004,7 +6004,7 @@
         "acc_bee",
         "acc_cat"
       ],
-      "avatarBg": "#ff4015",
+      "avatarBg": "#ffffff",
       "claimedAdvent": [
         1,
         2,
@@ -6093,7 +6093,9 @@
         60,
         61,
         62,
-        67
+        67,
+        65,
+        63
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -6346,6 +6348,14 @@
         "62": {
           "score": 475,
           "coins": 316
+        },
+        "63": {
+          "score": 1110,
+          "coins": 740
+        },
+        "65": {
+          "score": 490,
+          "coins": 326
         },
         "67": {
           "score": 1190,

@@ -6048,7 +6048,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 2084,
+      "coins": 2804,
       "owned": [
         "char_default",
         "char_golden",
@@ -6181,7 +6181,8 @@
         62,
         67,
         65,
-        63
+        63,
+        68
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -6446,6 +6447,10 @@
         "67": {
           "score": 1190,
           "coins": 792
+        },
+        "68": {
+          "score": 1080,
+          "coins": 720
         }
       },
       "permThePrefix": false,
@@ -8491,6 +8496,14 @@
       "score": 1150,
       "isDaily": true,
       "timestamp": 1797067243449
+    },
+    {
+      "code": "EKGGP",
+      "username": "kapow potato",
+      "puzzle": 68,
+      "score": 1080,
+      "isDaily": true,
+      "timestamp": 1797069432070
     }
   ],
   "submissions": [

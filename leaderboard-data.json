@@ -3219,7 +3219,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 11267,
+      "coins": 11867,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3277,7 +3277,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "unlockedAchievements": [
         "first_bite",

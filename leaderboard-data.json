@@ -608,7 +608,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 12142,
+      "coins": 12556,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -715,8 +715,8 @@
           "coins": 472
         },
         "68": {
-          "score": 830,
-          "coins": 552
+          "score": 1450,
+          "coins": 966
         }
       },
       "avatarBg": "#7d69bf",

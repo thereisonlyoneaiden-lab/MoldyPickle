@@ -4613,7 +4613,7 @@
     {
       "code": "WCAJM",
       "username": "chive knight",
-      "coins": 200157,
+      "coins": 1229,
       "owned": [
         "char_default",
         "acc_lasereyes",
@@ -4648,7 +4648,8 @@
         4,
         5,
         6,
-        7
+        7,
+        8
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -4714,9 +4715,15 @@
         "57": {
           "score": 1650,
           "coins": 550
+        },
+        "63": {
+          "score": 710,
+          "coins": 472
         }
       },
-      "avatarBg": "#000000"
+      "avatarBg": "#000000",
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "code": "TDAWQ",

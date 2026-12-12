@@ -763,7 +763,8 @@
         "acc_headphones",
         "acc_redact",
         "acc_snow",
-        "char_antivoid"
+        "char_antivoid",
+        "acc_carrot"
       ],
       "equippedChar": "char_antivoid",
       "equippedAccs": [
@@ -796,7 +797,8 @@
         7,
         8,
         9,
-        10
+        10,
+        11
       ],
       "unlockedAchievements": [
         "first_bite",

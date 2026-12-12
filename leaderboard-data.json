@@ -608,7 +608,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 12790,
+      "coins": 13790,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -639,7 +639,8 @@
         "pickle_muncher",
         "stylish",
         "psychic",
-        "gherking"
+        "gherking",
+        "groovy"
       ],
       "completedPuzzles": [
         43,
@@ -708,7 +709,9 @@
           "coins": 472
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#ffffff",
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "username": "moldy eggman",

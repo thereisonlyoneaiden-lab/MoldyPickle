@@ -3917,7 +3917,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 5494,
+      "coins": 5508,
       "owned": [
         "char_default",
         "char_snowman",
@@ -4344,8 +4344,8 @@
           "coins": 346
         },
         "68": {
-          "score": 1420,
-          "coins": 946
+          "score": 1440,
+          "coins": 960
         }
       },
       "avatarBg": "#52d6fc",

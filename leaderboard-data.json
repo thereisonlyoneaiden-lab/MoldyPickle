@@ -731,7 +731,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 15662,
+      "coins": 16828,
       "owned": [
         "char_default",
         "acc_bee",
@@ -798,7 +798,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -880,7 +881,8 @@
         65,
         63,
         66,
-        67
+        67,
+        68
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -1145,6 +1147,10 @@
         "67": {
           "score": 1100,
           "coins": 732
+        },
+        "68": {
+          "score": 850,
+          "coins": 566
         }
       },
       "avatarBg": "#38571a",
@@ -8554,6 +8560,14 @@
       "score": 560,
       "isDaily": true,
       "timestamp": 1797073398846
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 68,
+      "score": 850,
+      "isDaily": true,
+      "timestamp": 1797076817393
     }
   ],
   "submissions": [

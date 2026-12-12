@@ -1167,7 +1167,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 1202,
+      "coins": 1802,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1221,7 +1221,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "unlockedAchievements": [
         "first_bite",

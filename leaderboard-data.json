@@ -3879,7 +3879,7 @@
     {
       "code": "UDKNX",
       "username": "Jilbert the hedgehog",
-      "coins": 3948,
+      "coins": 4548,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3945,7 +3945,8 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
       "unlockedAchievements": [
         "first_bite",

@@ -608,7 +608,7 @@
     {
       "username": "juicy knight",
       "code": "NYOIQ",
-      "coins": 13790,
+      "coins": 11790,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -618,13 +618,15 @@
         "acc_picklet",
         "char_golden",
         "acc_hats",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_music"
       ],
       "equippedChar": "char_golden",
       "equippedAccs": [
         "acc_sunglasses",
         "acc_lasereyes",
-        "acc_wings"
+        "acc_wings",
+        "acc_music"
       ],
       "claimedAdvent": [
         1,

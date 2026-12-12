@@ -731,7 +731,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 16828,
+      "coins": 13003,
       "owned": [
         "char_default",
         "acc_bee",
@@ -764,7 +764,8 @@
         "acc_redact",
         "acc_snow",
         "char_antivoid",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_jar"
       ],
       "equippedChar": "char_antivoid",
       "equippedAccs": [
@@ -785,7 +786,8 @@
         "acc_headphones",
         "acc_redact",
         "acc_hats",
-        "acc_snow"
+        "acc_snow",
+        "acc_jar"
       ],
       "claimedAdvent": [
         1,

@@ -5354,7 +5354,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 9111,
+      "coins": 2071,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5396,9 +5396,10 @@
         "char_kies",
         "char_pink",
         "char_antivoid",
-        "char_scottish"
+        "char_scottish",
+        "char_golira"
       ],
-      "equippedChar": "char_scottish",
+      "equippedChar": "char_golira",
       "equippedAccs": [
         "acc_tophat",
         "acc_crown",

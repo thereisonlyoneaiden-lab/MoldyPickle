@@ -9766,6 +9766,19 @@
       "explanation": "H",
       "credit": "J",
       "timestamp": 1796940786824
+    },
+    {
+      "id": "sub_1797179349295_0u4om",
+      "category": "Fake feature of a river",
+      "choices": [
+        "Bay",
+        "Ox bow lake",
+        "Estuary",
+        "Gorge"
+      ],
+      "explanation": "Bays are formed by the sea",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797179349918
     }
   ],
   "banned": [

@@ -121,7 +121,7 @@
     {
       "username": "banana mold",
       "code": "QCHWX",
-      "coins": 10138,
+      "coins": 8688,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -131,9 +131,11 @@
         "acc_tophat",
         "char_golden",
         "char_void",
-        "char_thunder"
+        "char_thunder",
+        "char_rainbow",
+        "char_goblin"
       ],
-      "equippedChar": "char_thunder",
+      "equippedChar": "char_goblin",
       "equippedAccs": [
         "acc_glasses",
         "acc_sunglasses"

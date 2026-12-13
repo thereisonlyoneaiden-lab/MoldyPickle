@@ -5353,7 +5353,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 9109,
+      "coins": 9111,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5432,7 +5432,8 @@
         9,
         10,
         11,
-        12
+        12,
+        13
       ],
       "unlockedAchievements": [
         "first_bite",

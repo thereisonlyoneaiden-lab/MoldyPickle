@@ -121,7 +121,7 @@
     {
       "username": "banana mold",
       "code": "QCHWX",
-      "coins": 13543,
+      "coins": 10138,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -129,9 +129,11 @@
         "acc_mod_crown",
         "acc_psychic",
         "acc_tophat",
-        "char_golden"
+        "char_golden",
+        "char_void",
+        "char_thunder"
       ],
-      "equippedChar": "char_golden",
+      "equippedChar": "char_thunder",
       "equippedAccs": [
         "acc_glasses",
         "acc_sunglasses"
@@ -150,7 +152,8 @@
       ],
       "unlockedAchievements": [
         "first_bite",
-        "psychic"
+        "psychic",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         43,

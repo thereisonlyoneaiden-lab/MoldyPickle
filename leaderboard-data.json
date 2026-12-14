@@ -9855,19 +9855,6 @@
       "explanation": "H",
       "credit": "J",
       "timestamp": 1796940786824
-    },
-    {
-      "id": "sub_1797179349295_0u4om",
-      "category": "Fake feature of a river",
-      "choices": [
-        "Bay",
-        "Ox bow lake",
-        "Estuary",
-        "Gorge"
-      ],
-      "explanation": "Bays are formed by the sea",
-      "credit": "Jilbert the hedgehog",
-      "timestamp": 1797179349918
     }
   ],
   "banned": [
@@ -9897,7 +9884,8 @@
     "1794817928643_type of cylindrical object_spiderman_0",
     "1794933042447_Fake Triforce segment_juicy pickle (yummmm)_0",
     "1794940945751_DCEU movie_Marc_0",
-    "1794949179270_Who is the real moldy pickle?_Jamal Cucumber_0"
+    "1794949179270_Who is the real moldy pickle?_Jamal Cucumber_0",
+    "sub_1797179349295_0u4om"
   ],
   "customQuestions": {
     "65": [

@@ -1793,9 +1793,7 @@
         "acc_sword",
         "acc_claws",
         "acc_redact",
-        "acc_headphones",
-        "acc_cap",
-        "acc_wings"
+        "acc_cap"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

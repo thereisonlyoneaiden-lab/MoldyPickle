@@ -1742,16 +1742,18 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69702531,
+      "coins": 69693531,
       "owned": [
         "char_default",
         "acc_mod_crown",
         "acc_picklet",
         "acc_psychic",
         "char_golden",
-        "char_banana"
+        "char_banana",
+        "char_void",
+        "char_thunder"
       ],
-      "equippedChar": "char_banana",
+      "equippedChar": "char_thunder",
       "equippedAccs": [
         "acc_mod_crown",
         "acc_picklet"

@@ -755,7 +755,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 13003,
+      "coins": 12633,
       "owned": [
         "char_default",
         "acc_bee",
@@ -789,9 +789,10 @@
         "acc_snow",
         "char_antivoid",
         "acc_carrot",
-        "acc_jar"
+        "acc_jar",
+        "char_gradient"
       ],
-      "equippedChar": "char_antivoid",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_bee",
         "acc_cat",
@@ -1182,7 +1183,8 @@
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,
-      "pirateTokenExpiresAt": 0
+      "pirateTokenExpiresAt": 0,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "phil Running",

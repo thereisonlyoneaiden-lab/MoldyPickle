@@ -1742,7 +1742,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69458686,
+      "coins": 69459466,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1817,6 +1817,10 @@
         "66": {
           "score": 900,
           "coins": 600
+        },
+        "70": {
+          "score": 1170,
+          "coins": 780
         }
       },
       "unlockedAchievements": [
@@ -1831,7 +1835,8 @@
       ],
       "completedPuzzles": [
         59,
-        66
+        66,
+        70
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -8844,6 +8849,14 @@
       "score": 1080,
       "isDaily": true,
       "timestamp": 1797275142641
+    },
+    {
+      "code": "NFFND",
+      "username": "guacamole rainbows",
+      "puzzle": 70,
+      "score": 1170,
+      "isDaily": true,
+      "timestamp": 1797283878329
     }
   ],
   "submissions": [

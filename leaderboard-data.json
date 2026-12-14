@@ -8763,18 +8763,6 @@
   ],
   "submissions": [
     {
-      "category": "Find the fake nation that was in WW1",
-      "choices": [
-        "Kingdom of Spain",
-        "Empire of Japan",
-        "Republic of Brazil",
-        "Austro-Hungarian Empire"
-      ],
-      "explanation": "Spain was neutral in WW1",
-      "credit": "David",
-      "timestamp": 1795104195307
-    },
-    {
       "category": "Find the fake B",
       "choices": [
         "Wasp",
@@ -9863,7 +9851,8 @@
     "1794949179270_Who is the real moldy pickle?_Jamal Cucumber_0",
     "sub_1797179349295_0u4om",
     "1794949493834_Fake moldy pickle feature_Chlorine pooping_0",
-    "1794949830422_Which of these games do not have over 90 on metacritic_Chlorine pooping_0"
+    "1794949830422_Which of these games do not have over 90 on metacritic_Chlorine pooping_0",
+    "1795104195307_Find the fake nation that was in WW1_David_0"
   ],
   "customQuestions": {
     "65": [

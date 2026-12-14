@@ -1581,7 +1581,7 @@
     {
       "username": "walala flying",
       "code": "ZRLPV",
-      "coins": 17913,
+      "coins": 28813,
       "owned": [
         "char_default",
         "acc_sunglasses"
@@ -1593,7 +1593,10 @@
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -1721,7 +1724,9 @@
           "coins": 766
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#ffffff",
+      "permThePrefix": false,
+      "permPeakPixels": false
     },
     {
       "username": "mr larry",

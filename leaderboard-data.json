@@ -2184,7 +2184,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 2185,
+      "coins": 3225,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2274,7 +2274,8 @@
         66,
         67,
         68,
-        69
+        69,
+        70
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -2555,6 +2556,10 @@
         "69": {
           "score": 1020,
           "coins": 680
+        },
+        "70": {
+          "score": 1560,
+          "coins": 1040
         }
       },
       "avatarBg": "#b30000",
@@ -8704,6 +8709,14 @@
       "score": 2400,
       "isDaily": true,
       "timestamp": 1797197236951
+    },
+    {
+      "code": "INZML",
+      "username": "king potato",
+      "puzzle": 70,
+      "score": 1560,
+      "isDaily": true,
+      "timestamp": 1797230337145
     }
   ],
   "submissions": [

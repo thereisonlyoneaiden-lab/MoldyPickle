@@ -1742,7 +1742,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69529056,
+      "coins": 69528856,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1773,7 +1773,8 @@
         "acc_jar",
         "acc_sword",
         "acc_claws",
-        "acc_redact"
+        "acc_redact",
+        "acc_headphones"
       ],
       "equippedChar": "char_harp",
       "equippedAccs": [
@@ -1787,7 +1788,8 @@
         "acc_jar",
         "acc_sword",
         "acc_claws",
-        "acc_redact"
+        "acc_redact",
+        "acc_headphones"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

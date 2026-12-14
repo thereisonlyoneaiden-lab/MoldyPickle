@@ -1584,7 +1584,10 @@
       "coins": 28813,
       "owned": [
         "char_default",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_glasses",
+        "acc_tophat",
+        "acc_carrot"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
@@ -1596,7 +1599,10 @@
         5,
         6,
         7,
-        8
+        8,
+        9,
+        10,
+        11
       ],
       "unlockedAchievements": [
         "first_bite",

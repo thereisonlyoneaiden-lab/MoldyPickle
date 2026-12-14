@@ -8763,18 +8763,6 @@
   ],
   "submissions": [
     {
-      "category": "Fake moldy pickle feature",
-      "choices": [
-        "Weekly quizzes",
-        "Find the fake",
-        "Leaderboards",
-        "Question submitting"
-      ],
-      "explanation": "Not a moldy pickle feature",
-      "credit": "Chlorine pooping",
-      "timestamp": 1794949493834
-    },
-    {
       "category": "Which of these games do not have over 90 on metacritic",
       "choices": [
         "Fallout",
@@ -9885,7 +9873,8 @@
     "1794933042447_Fake Triforce segment_juicy pickle (yummmm)_0",
     "1794940945751_DCEU movie_Marc_0",
     "1794949179270_Who is the real moldy pickle?_Jamal Cucumber_0",
-    "sub_1797179349295_0u4om"
+    "sub_1797179349295_0u4om",
+    "1794949493834_Fake moldy pickle feature_Chlorine pooping_0"
   ],
   "customQuestions": {
     "65": [

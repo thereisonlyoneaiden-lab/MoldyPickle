@@ -1742,7 +1742,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69528056,
+      "coins": 69478056,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1776,7 +1776,9 @@
         "acc_redact",
         "acc_headphones",
         "acc_cap",
-        "acc_wings"
+        "acc_wings",
+        "acc_crown",
+        "acc_hats"
       ],
       "equippedChar": "char_harp",
       "equippedAccs": [
@@ -1832,14 +1834,16 @@
         "what_a_bargain",
         "gherking",
         "psychic",
-        "groovy"
+        "groovy",
+        "stylish",
+        "zoologist"
       ],
       "completedPuzzles": [
         59,
         66
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "avatarBg": "#fffa61",
       "completedCrosswords": [],
       "permThePrefix": false,

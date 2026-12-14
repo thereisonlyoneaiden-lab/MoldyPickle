@@ -1742,14 +1742,15 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69704331,
+      "coins": 69702831,
       "owned": [
         "char_default",
         "acc_mod_crown",
         "acc_picklet",
-        "acc_psychic"
+        "acc_psychic",
+        "char_golden"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_golden",
       "equippedAccs": [
         "acc_mod_crown",
         "acc_picklet"
@@ -1803,7 +1804,8 @@
       "completedCrosswords": [],
       "permThePrefix": false,
       "pirateTokenExpiresAt": 0,
-      "permPeakPixels": false
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "mrs mold",

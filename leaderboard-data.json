@@ -2592,7 +2592,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 11694,
+      "coins": 17662,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2634,7 +2634,8 @@
         "puzzle_lord",
         "psychic",
         "what_a_bargain",
-        "groovy"
+        "groovy",
+        "gherking"
       ],
       "completedPuzzles": [
         56,
@@ -2965,8 +2966,8 @@
           "coins": 600
         },
         "70": {
-          "score": 590,
-          "coins": 392
+          "score": 2040,
+          "coins": 1360
         }
       },
       "avatarBg": "#ffffff",

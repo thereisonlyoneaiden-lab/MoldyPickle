@@ -1789,11 +1789,9 @@
         "acc_cat",
         "acc_music",
         "acc_bee",
-        "acc_jar",
         "acc_sword",
         "acc_claws",
-        "acc_redact",
-        "acc_cap"
+        "acc_redact"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

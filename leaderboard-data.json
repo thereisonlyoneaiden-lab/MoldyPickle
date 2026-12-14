@@ -2592,7 +2592,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 10700,
+      "coins": 11302,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2607,7 +2607,8 @@
         "acc_tophat",
         "acc_glasses",
         "char_golira",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_lasereyes"
       ],
       "equippedChar": "char_golira",
       "equippedAccs": [],
@@ -2622,7 +2623,10 @@
         8,
         7,
         6,
-        11
+        11,
+        12,
+        13,
+        14
       ],
       "unlockedAchievements": [
         "first_bite",

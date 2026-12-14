@@ -1783,10 +1783,7 @@
       "equippedChar": "char_harp",
       "equippedAccs": [
         "acc_mod_crown",
-        "acc_picklet",
-        "acc_snow",
-        "acc_pistols",
-        "acc_cat"
+        "acc_snow"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

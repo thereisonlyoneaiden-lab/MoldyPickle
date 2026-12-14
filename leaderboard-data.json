@@ -2229,8 +2229,7 @@
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_crown",
-        "acc_sword",
-        "acc_music"
+        "acc_sword"
       ],
       "claimedAdvent": [
         1,
@@ -2245,7 +2244,8 @@
         10,
         11,
         12,
-        13
+        13,
+        14
       ],
       "unlockedAchievements": [
         "first_bite",

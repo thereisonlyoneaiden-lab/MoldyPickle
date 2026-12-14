@@ -2227,7 +2227,7 @@
         "acc_music",
         "char_gradient"
       ],
-      "equippedChar": "char_gradient",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_crown",
         "acc_sword"

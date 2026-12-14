@@ -1787,9 +1787,7 @@
         "acc_snow",
         "acc_pistols",
         "acc_cat",
-        "acc_music",
-        "acc_bee",
-        "acc_redact"
+        "acc_bee"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

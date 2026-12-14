@@ -3285,7 +3285,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 12447,
+      "coins": 13555,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3345,7 +3345,8 @@
         10,
         11,
         12,
-        14
+        14,
+        13
       ],
       "unlockedAchievements": [
         "first_bite",
@@ -3430,7 +3431,8 @@
         65,
         66,
         67,
-        68
+        68,
+        70
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -3707,6 +3709,10 @@
         "68": {
           "score": 870,
           "coins": 580
+        },
+        "70": {
+          "score": 1660,
+          "coins": 1106
         }
       },
       "avatarBg": "#000000",
@@ -8719,6 +8725,14 @@
       "score": 1560,
       "isDaily": true,
       "timestamp": 1797230337145
+    },
+    {
+      "code": "CJGZE",
+      "username": "mario pooping",
+      "puzzle": 70,
+      "score": 1660,
+      "isDaily": true,
+      "timestamp": 1797231441512
     }
   ],
   "submissions": [

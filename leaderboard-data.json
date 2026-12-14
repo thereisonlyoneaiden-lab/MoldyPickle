@@ -1742,7 +1742,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69588920,
+      "coins": 69569756,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1763,12 +1763,15 @@
         "char_scottish",
         "char_antivoid",
         "char_pink",
-        "char_golira"
+        "char_golira",
+        "char_harp",
+        "acc_snow"
       ],
-      "equippedChar": "char_golira",
+      "equippedChar": "char_harp",
       "equippedAccs": [
         "acc_mod_crown",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_snow"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

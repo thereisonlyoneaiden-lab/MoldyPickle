@@ -2606,7 +2606,8 @@
         "acc_sunglasses",
         "acc_tophat",
         "acc_glasses",
-        "char_golira"
+        "char_golira",
+        "acc_carrot"
       ],
       "equippedChar": "char_golira",
       "equippedAccs": [],
@@ -2620,7 +2621,8 @@
         9,
         8,
         7,
-        6
+        6,
+        11
       ],
       "unlockedAchievements": [
         "first_bite",

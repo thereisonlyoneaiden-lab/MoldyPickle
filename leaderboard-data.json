@@ -2304,7 +2304,8 @@
       "equippedChar": "char_snowman",
       "equippedAccs": [
         "acc_crown",
-        "acc_sword"
+        "acc_sword",
+        "acc_none"
       ],
       "claimedAdvent": [
         1,
@@ -2642,7 +2643,7 @@
           "coins": 1100
         }
       },
-      "avatarBg": "#b30000",
+      "avatarBg": "#ffffff",
       "completedCrosswords": [
         "cw_1796852023269"
       ],

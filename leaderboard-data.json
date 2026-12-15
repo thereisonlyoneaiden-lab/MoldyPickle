@@ -238,7 +238,8 @@
       "equippedAccs": [
         "acc_none",
         "acc_music",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1,
@@ -637,7 +638,8 @@
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,
-      "pirateTokenExpiresAt": 0
+      "pirateTokenExpiresAt": 0,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "juicy knight",

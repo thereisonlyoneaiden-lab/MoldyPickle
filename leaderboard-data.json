@@ -2661,7 +2661,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 12662,
+      "coins": 10862,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2679,13 +2679,15 @@
         "acc_carrot",
         "acc_lasereyes",
         "char_void",
-        "acc_hats"
+        "acc_hats",
+        "acc_sword"
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
         "acc_glasses",
         "acc_carrot",
-        "acc_wings"
+        "acc_redact",
+        "acc_sword"
       ],
       "claimedAdvent": [
         2,

@@ -2301,7 +2301,7 @@
         "acc_music",
         "char_gradient"
       ],
-      "equippedChar": "char_snowman",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_none"
       ],

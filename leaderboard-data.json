@@ -10054,6 +10054,19 @@
       "explanation": "B",
       "credit": "J",
       "timestamp": 1797363758192
+    },
+    {
+      "id": "sub_1797370983397_qz0nj",
+      "category": "Fake quality street",
+      "choices": [
+        "Mint twist",
+        "The green triangle",
+        "The purple one",
+        "Strawberry delight"
+      ],
+      "explanation": "Not in the box (should they add it ;) )",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797370983772
     }
   ],
   "banned": [

@@ -4129,8 +4129,8 @@
       "equippedChar": "char_scottish",
       "equippedAccs": [
         "acc_jar",
-        "acc_redbelt",
-        "acc_none"
+        "acc_none",
+        "acc_pistols"
       ],
       "claimedAdvent": [
         1,

@@ -2661,7 +2661,7 @@
     {
       "username": "the incredible uncharacteristical",
       "code": "OAAGY",
-      "coins": 18062,
+      "coins": 12662,
       "owned": [
         "char_default",
         "acc_psychic",
@@ -2677,9 +2677,10 @@
         "acc_glasses",
         "char_golira",
         "acc_carrot",
-        "acc_lasereyes"
+        "acc_lasereyes",
+        "char_void"
       ],
-      "equippedChar": "char_golira",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_glasses"
       ],

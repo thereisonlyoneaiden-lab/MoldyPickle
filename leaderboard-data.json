@@ -3360,7 +3360,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 13555,
+      "coins": 14255,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3507,7 +3507,8 @@
         66,
         67,
         68,
-        70
+        70,
+        71
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -3788,6 +3789,10 @@
         "70": {
           "score": 1660,
           "coins": 1106
+        },
+        "71": {
+          "score": 1050,
+          "coins": 700
         }
       },
       "avatarBg": "#000000",
@@ -3796,7 +3801,8 @@
       ],
       "permThePrefix": false,
       "permPeakPixels": false,
-      "pirateTokenExpiresAt": 0
+      "pirateTokenExpiresAt": 0,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "lord pickle",
@@ -8860,6 +8866,14 @@
       "score": 1170,
       "isDaily": true,
       "timestamp": 1797283878329
+    },
+    {
+      "code": "CJGZE",
+      "username": "mario pooping",
+      "puzzle": 71,
+      "score": 1050,
+      "isDaily": true,
+      "timestamp": 1797317762411
     }
   ],
   "submissions": [

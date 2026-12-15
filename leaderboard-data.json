@@ -2247,7 +2247,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 2855,
+      "coins": 3955,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2339,7 +2339,8 @@
         67,
         68,
         69,
-        70
+        70,
+        71
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -2624,6 +2625,10 @@
         "70": {
           "score": 1560,
           "coins": 1040
+        },
+        "71": {
+          "score": 1650,
+          "coins": 1100
         }
       },
       "avatarBg": "#b30000",
@@ -2632,7 +2637,8 @@
       ],
       "permThePrefix": false,
       "permPeakPixels": false,
-      "pirateTokenExpiresAt": 0
+      "pirateTokenExpiresAt": 0,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "the incredible uncharacteristical",
@@ -8887,6 +8893,14 @@
       "score": 1580,
       "isDaily": true,
       "timestamp": 1797321751633
+    },
+    {
+      "code": "INZML",
+      "username": "king potato",
+      "puzzle": 71,
+      "score": 1650,
+      "isDaily": true,
+      "timestamp": 1797322420210
     }
   ],
   "submissions": [

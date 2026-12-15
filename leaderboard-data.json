@@ -10066,6 +10066,19 @@
       "explanation": "Not in the box (should they add it ;) )",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1797370983772
+    },
+    {
+      "id": "sub_1797371451557_rd3wm",
+      "category": "Fake Christmas spirit",
+      "choices": [
+        "Púca",
+        "Yule lads",
+        "Krampus",
+        "Belsnickel"
+      ],
+      "explanation": "Púca is associated with Halloween",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797371452126
     }
   ],
   "banned": [

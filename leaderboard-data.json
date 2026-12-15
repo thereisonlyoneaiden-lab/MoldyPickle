@@ -4540,7 +4540,8 @@
       ],
       "permThePrefix": false,
       "permPeakPixels": false,
-      "pirateTokenExpiresAt": 0
+      "pirateTokenExpiresAt": 0,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "AJGBK",

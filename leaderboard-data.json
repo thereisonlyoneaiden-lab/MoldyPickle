@@ -795,7 +795,8 @@
         "char_antivoid",
         "acc_carrot",
         "acc_jar",
-        "char_gradient"
+        "char_gradient",
+        "acc_snail"
       ],
       "equippedChar": "char_gradient",
       "equippedAccs": [
@@ -845,7 +846,8 @@
         "jupiter_never_forget",
         "psychic",
         "mom_look",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         43,

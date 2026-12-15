@@ -3041,7 +3041,8 @@
       },
       "avatarBg": "#ffffff",
       "permThePrefix": false,
-      "permPeakPixels": false
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "demonic vampire",

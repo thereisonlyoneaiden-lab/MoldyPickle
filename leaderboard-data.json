@@ -10080,6 +10080,19 @@
       "explanation": "Púca is associated with Halloween",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1797371452126
+    },
+    {
+      "id": "sub_1797371751855_xccxk",
+      "category": "Fake GTA protagonist",
+      "choices": [
+        "Jack",
+        "CJ",
+        "Nico",
+        "Huang Lee"
+      ],
+      "explanation": "Jack is from Red dead redemption",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797371752211
     }
   ],
   "banned": [

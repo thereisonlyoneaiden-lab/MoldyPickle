@@ -760,7 +760,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 12633,
+      "coins": 13385,
       "owned": [
         "char_default",
         "acc_bee",
@@ -913,7 +913,8 @@
         63,
         66,
         67,
-        68
+        68,
+        71
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -1182,6 +1183,10 @@
         "68": {
           "score": 850,
           "coins": 566
+        },
+        "71": {
+          "score": 1130,
+          "coins": 752
         }
       },
       "avatarBg": "#38571a",
@@ -8913,6 +8918,14 @@
       "score": 1370,
       "isDaily": true,
       "timestamp": 1797323487839
+    },
+    {
+      "code": "LWJJH",
+      "username": "moldy eggman",
+      "puzzle": 71,
+      "score": 1130,
+      "isDaily": true,
+      "timestamp": 1797341364564
     }
   ],
   "submissions": [

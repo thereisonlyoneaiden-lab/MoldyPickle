@@ -762,7 +762,7 @@
     {
       "username": "moldy eggman",
       "code": "LWJJH",
-      "coins": 13385,
+      "coins": 12185,
       "owned": [
         "char_default",
         "acc_bee",
@@ -798,9 +798,10 @@
         "acc_carrot",
         "acc_jar",
         "char_gradient",
-        "acc_snail"
+        "acc_snail",
+        "char_pink"
       ],
-      "equippedChar": "char_gradient",
+      "equippedChar": "char_pink",
       "equippedAccs": [
         "acc_bee",
         "acc_cat",

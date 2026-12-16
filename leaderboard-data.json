@@ -2278,7 +2278,7 @@
     {
       "username": "king potato",
       "code": "INZML",
-      "coins": 3955,
+      "coins": 5087,
       "owned": [
         "char_default",
         "acc_sunglasses",
@@ -2321,9 +2321,10 @@
         "acc_music",
         "char_gradient"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_void",
       "equippedAccs": [
-        "acc_none"
+        "acc_crown",
+        "acc_sword"
       ],
       "claimedAdvent": [
         1,
@@ -2370,7 +2371,8 @@
         68,
         69,
         70,
-        71
+        71,
+        72
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -2659,9 +2661,13 @@
         "71": {
           "score": 1650,
           "coins": 1100
+        },
+        "72": {
+          "score": 1700,
+          "coins": 1132
         }
       },
-      "avatarBg": "#ffffff",
+      "avatarBg": "#b30000",
       "completedCrosswords": [
         "cw_1796852023269"
       ],
@@ -9480,6 +9486,14 @@
       "score": 200,
       "isDaily": true,
       "timestamp": 1797414452150
+    },
+    {
+      "code": "INZML",
+      "username": "king potato",
+      "puzzle": 72,
+      "score": 1700,
+      "isDaily": true,
+      "timestamp": 1797429170425
     }
   ],
   "submissions": [

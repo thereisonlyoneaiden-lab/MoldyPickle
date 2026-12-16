@@ -193,7 +193,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 2938,
+      "coins": 12938,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -233,16 +233,14 @@
         "acc_sword",
         "char_antivoid",
         "char_pink",
-        "acc_tungbat",
-        "acc_pistols"
+        "acc_tungbat"
       ],
       "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_none",
         "acc_music",
         "acc_headphones",
-        "acc_tungbat",
-        "acc_pistols"
+        "acc_tungbat"
       ],
       "claimedAdvent": [
         1,

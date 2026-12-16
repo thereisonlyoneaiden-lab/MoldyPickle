@@ -235,7 +235,8 @@
         "char_pink",
         "acc_tungbat",
         "acc_crispy",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_snail"
       ],
       "equippedChar": "char_gradient",
       "equippedAccs": [
@@ -272,7 +273,8 @@
         "zoologist",
         "jupiter_never_forget",
         "helping_hand",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         56,

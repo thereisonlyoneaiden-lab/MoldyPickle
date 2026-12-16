@@ -1769,7 +1769,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69411573,
+      "coins": 69423573,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1864,7 +1864,8 @@
         "groovy",
         "stylish",
         "zoologist",
-        "tycoon"
+        "tycoon",
+        "helping_hand"
       ],
       "completedPuzzles": [
         59,

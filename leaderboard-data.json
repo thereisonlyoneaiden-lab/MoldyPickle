@@ -6349,7 +6349,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 2804,
+      "coins": 4304,
       "owned": [
         "char_default",
         "char_golden",
@@ -6483,7 +6483,9 @@
         67,
         65,
         63,
-        68
+        68,
+        69,
+        72
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -6752,10 +6754,19 @@
         "68": {
           "score": 1080,
           "coins": 720
+        },
+        "69": {
+          "score": 1410,
+          "coins": 940
+        },
+        "72": {
+          "score": 840,
+          "coins": 560
         }
       },
       "permThePrefix": false,
-      "permPeakPixels": false
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "XVELI",
@@ -9520,6 +9531,14 @@
       "score": 860,
       "isDaily": true,
       "timestamp": 1797435260716
+    },
+    {
+      "code": "EKGGP",
+      "username": "kapow potato",
+      "puzzle": 72,
+      "score": 840,
+      "isDaily": true,
+      "timestamp": 1797436876884
     }
   ],
   "submissions": [

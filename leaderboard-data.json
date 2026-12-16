@@ -1811,7 +1811,8 @@
         "acc_tungbat",
         "acc_crispy",
         "acc_pinky",
-        "char_triple"
+        "char_triple",
+        "acc_snail"
       ],
       "equippedChar": "char_triple",
       "equippedAccs": [
@@ -1870,7 +1871,8 @@
         "zoologist",
         "tycoon",
         "helping_hand",
-        "mom_look"
+        "mom_look",
+        "snail"
       ],
       "completedPuzzles": [
         59,

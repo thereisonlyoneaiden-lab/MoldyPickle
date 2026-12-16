@@ -4157,7 +4157,8 @@
         "acc_cap",
         "acc_headphones",
         "acc_pistols",
-        "acc_claws"
+        "acc_claws",
+        "acc_snail"
       ],
       "equippedChar": "char_scottish",
       "equippedAccs": [
@@ -4197,7 +4198,8 @@
         "mom_look",
         "pickle_above_all",
         "jupiter_never_forget",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         56,

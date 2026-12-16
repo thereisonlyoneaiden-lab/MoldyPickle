@@ -243,7 +243,8 @@
         "acc_none",
         "acc_music",
         "acc_headphones",
-        "acc_snail"
+        "acc_snail",
+        "acc_picklet"
       ],
       "claimedAdvent": [
         1,

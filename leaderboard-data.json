@@ -6349,7 +6349,7 @@
     {
       "code": "EKGGP",
       "username": "kapow potato",
-      "coins": 4304,
+      "coins": 3744,
       "owned": [
         "char_default",
         "char_golden",
@@ -6379,7 +6379,8 @@
         "acc_carrot",
         "acc_bee",
         "acc_cat",
-        "acc_claws"
+        "acc_claws",
+        "acc_crispy"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -6389,7 +6390,8 @@
         "acc_picklet",
         "acc_carrot",
         "acc_claws",
-        "acc_cat"
+        "acc_cat",
+        "acc_crispy"
       ],
       "avatarBg": "#831100",
       "claimedAdvent": [

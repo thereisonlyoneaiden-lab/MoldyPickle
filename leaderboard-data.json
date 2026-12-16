@@ -8070,7 +8070,7 @@
     {
       "code": "BQVBO",
       "username": "bambo strawberry",
-      "coins": 2938,
+      "coins": 3070,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -8226,7 +8226,8 @@
         68,
         69,
         70,
-        71
+        71,
+        72
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -8516,6 +8517,10 @@
         "71": {
           "score": 1730,
           "coins": 1152
+        },
+        "72": {
+          "score": 200,
+          "coins": 132
         }
       },
       "legacyPointsConverted": true,
@@ -9467,6 +9472,14 @@
       "score": 1120,
       "isDaily": true,
       "timestamp": 1797414008298
+    },
+    {
+      "code": "BQVBO",
+      "username": "bambo strawberry",
+      "puzzle": 72,
+      "score": 200,
+      "isDaily": true,
+      "timestamp": 1797414452150
     }
   ],
   "submissions": [

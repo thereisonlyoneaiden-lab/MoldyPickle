@@ -8111,7 +8111,8 @@
         "char_antivoid",
         "char_pink",
         "acc_tungbat",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_snail"
       ],
       "equippedChar": "char_gradient",
       "equippedAccs": [
@@ -8151,7 +8152,8 @@
         "zoologist",
         "jupiter_never_forget",
         "helping_hand",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         56,
@@ -8515,7 +8517,9 @@
           "score": 1730,
           "coins": 1152
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     }
   ],
   "scores": [

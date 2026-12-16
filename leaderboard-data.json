@@ -193,7 +193,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 3124,
+      "coins": 24070,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -232,19 +232,13 @@
         "char_gradient",
         "acc_sword",
         "char_antivoid",
-        "char_pink",
-        "acc_tungbat",
-        "acc_crispy",
-        "acc_pistols",
-        "acc_snail"
+        "char_pink"
       ],
       "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_none",
         "acc_music",
-        "acc_headphones",
-        "acc_snail",
-        "acc_picklet"
+        "acc_headphones"
       ],
       "claimedAdvent": [
         1,
@@ -275,8 +269,7 @@
         "zoologist",
         "jupiter_never_forget",
         "helping_hand",
-        "groovy",
-        "snail"
+        "groovy"
       ],
       "completedPuzzles": [
         56,
@@ -641,8 +634,8 @@
           "coins": 1152
         },
         "72": {
-          "score": 1120,
-          "coins": 746
+          "score": 1700,
+          "coins": 1132
         }
       },
       "avatarBg": "#a62bda",

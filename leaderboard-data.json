@@ -1212,7 +1212,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 4516,
+      "coins": 5441,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1244,7 +1244,8 @@
         "char_traffic",
         "char_clown",
         "acc_claws",
-        "acc_cap"
+        "acc_cap",
+        "acc_wings"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -1253,7 +1254,8 @@
         "acc_sword",
         "acc_picklet",
         "acc_snow",
-        "acc_bee"
+        "acc_bee",
+        "acc_wings"
       ],
       "claimedAdvent": [
         1,
@@ -1354,7 +1356,8 @@
         67,
         68,
         71,
-        73
+        73,
+        69
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -1591,6 +1594,10 @@
         "68": {
           "score": 1470,
           "coins": 980
+        },
+        "69": {
+          "score": 1970,
+          "coins": 1312
         },
         "71": {
           "score": 2000,

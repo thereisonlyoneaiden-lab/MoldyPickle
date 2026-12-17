@@ -13724,6 +13724,19 @@
       "explanation": "Never heard of it, mate",
       "credit": "Aiden’s mum",
       "timestamp": 1797539306326
+    },
+    {
+      "id": "sub_1797540706150_ia3vx",
+      "category": "Fake uk spider",
+      "choices": [
+        "Darwin’s bark",
+        "False widow",
+        "Cellar spider",
+        "Zebra jumping"
+      ],
+      "explanation": "Darwin’s bark live in Southern Africa and Madagascar",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797540706933
     }
   ],
   "banned": [

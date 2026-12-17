@@ -10497,7 +10497,7 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_triple",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",

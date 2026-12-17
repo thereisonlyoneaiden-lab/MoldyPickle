@@ -8830,10 +8830,7 @@
         "acc_snail"
       ],
       "equippedChar": "char_golira",
-      "equippedAccs": [
-        "acc_wings",
-        "acc_crown"
-      ],
+      "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [

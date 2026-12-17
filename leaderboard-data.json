@@ -11326,7 +11326,7 @@
     {
       "code": "XVCCB",
       "username": "moldy pickle",
-      "coins": 69460852,
+      "coins": 69452252,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -11364,11 +11364,13 @@
         "acc_crown",
         "acc_hats",
         "char_cyclops",
-        "char_gradient"
+        "char_gradient",
+        "acc_tungbat"
       ],
       "equippedChar": "char_moldypickle",
       "equippedAccs": [
-        "acc_jar"
+        "acc_jar",
+        "acc_tungbat"
       ],
       "avatarBg": "#57e389",
       "claimedAdvent": [],

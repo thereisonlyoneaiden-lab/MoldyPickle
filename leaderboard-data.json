@@ -10501,9 +10501,10 @@
       "equippedChar": "char_kies",
       "equippedAccs": [
         "acc_pistols",
-        "acc_snail"
+        "acc_snail",
+        "acc_psychic"
       ],
-      "avatarBg": "#ffffff",
+      "avatarBg": "#684141",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

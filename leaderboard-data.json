@@ -13737,6 +13737,19 @@
       "explanation": "Darwin’s bark live in Southern Africa and Madagascar",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1797540706933
+    },
+    {
+      "id": "sub_1797540874506_epc3i",
+      "category": "Fake Minecraft update",
+      "choices": [
+        "1.22 the garden awakens",
+        "1.12 world of colour",
+        "1.19 wild update",
+        "1.9 combat update"
+      ],
+      "explanation": "Garden awakens is 1.21.50",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797540874962
     }
   ],
   "banned": [

@@ -9600,10 +9600,9 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_triple",
       "equippedAccs": [
-        "acc_crown",
-        "acc_mod_crown"
+        "acc_crown"
       ],
       "avatarBg": "#320070",
       "claimedAdvent": [],

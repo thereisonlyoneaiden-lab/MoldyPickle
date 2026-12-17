@@ -1818,7 +1818,6 @@
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",
-        "acc_snail",
         "acc_bee",
         "acc_picklet",
         "acc_wings",
@@ -1833,8 +1832,6 @@
         "acc_cat",
         "acc_pistols",
         "acc_snow",
-        "acc_hats",
-        "acc_tungbat",
         "acc_mod_crown"
       ],
       "claimedAdvent": [],

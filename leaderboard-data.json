@@ -8831,8 +8831,6 @@
       ],
       "equippedChar": "char_golira",
       "equippedAccs": [
-        "acc_bee",
-        "acc_picklet",
         "acc_wings",
         "acc_crown",
         "acc_headphones",
@@ -8841,9 +8839,7 @@
         "acc_redact",
         "acc_sword",
         "acc_jar",
-        "acc_music",
-        "acc_cat",
-        "acc_snow"
+        "acc_music"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

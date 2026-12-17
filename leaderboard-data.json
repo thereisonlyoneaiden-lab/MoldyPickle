@@ -9483,7 +9483,6 @@
         "acc_sword",
         "acc_jar",
         "acc_music",
-        "acc_cat",
         "acc_pistols",
         "acc_snow",
         "acc_tungbat",
@@ -9559,7 +9558,9 @@
           "score": 270,
           "coins": 180
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "ISYYA",

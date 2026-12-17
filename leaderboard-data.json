@@ -10497,7 +10497,7 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_clown",
+      "equippedChar": "char_triple",
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",
@@ -10589,7 +10589,9 @@
           "score": 290,
           "coins": 192
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     }
   ],
   "scores": [

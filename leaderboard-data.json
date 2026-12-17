@@ -8833,7 +8833,6 @@
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",
-        "acc_snail",
         "acc_bee",
         "acc_picklet",
         "acc_wings",
@@ -8847,9 +8846,7 @@
         "acc_music",
         "acc_cat",
         "acc_pistols",
-        "acc_snow",
-        "acc_tungbat",
-        "acc_hats"
+        "acc_snow"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

@@ -1823,7 +1823,10 @@
         "acc_picklet",
         "acc_wings",
         "acc_crown",
-        "acc_headphones"
+        "acc_headphones",
+        "acc_cap",
+        "acc_claws",
+        "acc_redact"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

@@ -10499,7 +10499,9 @@
         "acc_snail"
       ],
       "equippedChar": "char_kies",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_pistols"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [

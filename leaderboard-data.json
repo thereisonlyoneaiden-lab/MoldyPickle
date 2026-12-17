@@ -9469,12 +9469,7 @@
         "acc_snail"
       ],
       "equippedChar": "char_clown",
-      "equippedAccs": [
-        "acc_snail",
-        "acc_tungbat",
-        "acc_hats",
-        "acc_psychic"
-      ],
+      "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [

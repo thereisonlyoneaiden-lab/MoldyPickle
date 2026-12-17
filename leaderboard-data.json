@@ -8706,7 +8706,8 @@
         "acc_snow",
         "acc_tungbat",
         "acc_hats",
-        "acc_psychic"
+        "acc_psychic",
+        "acc_mod_crown"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
@@ -8732,7 +8733,7 @@
         72,
         73
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
       "permThePrefix": true,
       "permPeakPixels": false,
@@ -8777,7 +8778,9 @@
           "score": 270,
           "coins": 180
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     }
   ],
   "scores": [

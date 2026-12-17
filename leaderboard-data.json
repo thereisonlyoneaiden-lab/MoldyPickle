@@ -1903,9 +1903,9 @@
         72,
         73
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
-      "avatarBg": "#ffffff",
+      "avatarBg": "#a13636",
       "completedCrosswords": [],
       "permThePrefix": true,
       "pirateTokenExpiresAt": 0,

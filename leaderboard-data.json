@@ -8993,7 +8993,6 @@
         "acc_snow",
         "acc_tungbat",
         "acc_hats",
-        "acc_psychic",
         "acc_mod_crown"
       ],
       "avatarBg": "#ffffff",
@@ -9065,7 +9064,9 @@
           "score": 270,
           "coins": 180
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     }
   ],
   "scores": [

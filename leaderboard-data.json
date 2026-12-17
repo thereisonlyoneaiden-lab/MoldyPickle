@@ -9602,7 +9602,8 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_crown"
+        "acc_crown",
+        "acc_mod_crown"
       ],
       "avatarBg": "#320070",
       "claimedAdvent": [],
@@ -9673,7 +9674,9 @@
           "score": 1930,
           "coins": 1286
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "QWPXO",

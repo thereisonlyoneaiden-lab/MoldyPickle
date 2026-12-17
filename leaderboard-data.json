@@ -4604,7 +4604,8 @@
         "acc_snow",
         "acc_pistols",
         "acc_hats",
-        "acc_snail"
+        "acc_snail",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -4630,7 +4631,8 @@
         "what_a_bargain",
         "helping_hand",
         "stylish",
-        "snail"
+        "snail",
+        "psychic"
       ],
       "completedPuzzles": [
         1,

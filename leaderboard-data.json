@@ -10500,7 +10500,8 @@
       ],
       "equippedChar": "char_kies",
       "equippedAccs": [
-        "acc_pistols"
+        "acc_pistols",
+        "acc_snail"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

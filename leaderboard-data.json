@@ -1814,7 +1814,7 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_chess",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",

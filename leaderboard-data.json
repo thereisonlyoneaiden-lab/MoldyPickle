@@ -9079,7 +9079,8 @@
       ],
       "equippedChar": "char_harp",
       "equippedAccs": [
-        "acc_claws"
+        "acc_wings",
+        "acc_redact"
       ],
       "avatarBg": "#a67142",
       "claimedAdvent": [],

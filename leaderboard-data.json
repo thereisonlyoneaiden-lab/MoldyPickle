@@ -236,8 +236,7 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_music",
-        "acc_headphones"
+        "acc_music"
       ],
       "claimedAdvent": [
         1,

@@ -4595,7 +4595,7 @@
     {
       "code": "AJGBK",
       "username": "master potato",
-      "coins": 14218,
+      "coins": 14418,
       "owned": [
         "char_default",
         "acc_jar",
@@ -4645,7 +4645,8 @@
         8,
         56,
         9,
-        65
+        65,
+        73
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4670,6 +4671,10 @@
         "65": {
           "score": 0,
           "coins": 0
+        },
+        "73": {
+          "score": 300,
+          "coins": 200
         }
       },
       "avatarBg": "#c01c28",
@@ -12383,6 +12388,14 @@
       "score": 1780,
       "isDaily": true,
       "timestamp": 1797524466849
+    },
+    {
+      "code": "AJGBK",
+      "username": "master potato",
+      "puzzle": 73,
+      "score": 300,
+      "isDaily": true,
+      "timestamp": 1797532054876
     }
   ],
   "submissions": [

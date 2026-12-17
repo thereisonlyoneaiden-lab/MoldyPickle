@@ -9601,9 +9601,7 @@
         "acc_snail"
       ],
       "equippedChar": "char_triple",
-      "equippedAccs": [
-        "acc_crown"
-      ],
+      "equippedAccs": [],
       "avatarBg": "#320070",
       "claimedAdvent": [],
       "unlockedAchievements": [

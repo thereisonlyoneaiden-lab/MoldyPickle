@@ -13672,6 +13672,19 @@
       "explanation": "THERE'S NO BLUE",
       "credit": "Big Dave",
       "timestamp": 1797492277605
+    },
+    {
+      "id": "sub_1797538766427_hnzqc",
+      "category": "Breed of dog",
+      "choices": [
+        "Doppshund",
+        "Xoloitzcuintli",
+        "Lagotto Romagnolo",
+        "Schipperke"
+      ],
+      "explanation": "Not the distant cousin of the Dachshund, sadly",
+      "credit": "Your mum",
+      "timestamp": 1797538766981
     }
   ],
   "banned": [

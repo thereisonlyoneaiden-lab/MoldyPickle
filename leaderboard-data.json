@@ -237,9 +237,7 @@
         "acc_pistols"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [
-        "acc_music"
-      ],
+      "equippedAccs": [],
       "claimedAdvent": [
         1,
         2,

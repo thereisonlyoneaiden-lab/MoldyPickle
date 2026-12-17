@@ -13784,5 +13784,19 @@
         "credit": "Ryan"
       }
     ]
-  }
+  },
+  "hallOfFame": [
+    {
+      "code": "NFFND",
+      "username": "guacamole rainbows",
+      "equippedChar": "char_gradient",
+      "equippedAccs": [
+        "acc_mod_crown",
+        "acc_picklet"
+      ],
+      "avatarBg": "#fffa61",
+      "permThePrefix": true,
+      "addedAt": 1797539350504
+    }
+  ]
 }

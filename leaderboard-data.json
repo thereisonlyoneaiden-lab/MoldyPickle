@@ -11368,10 +11368,9 @@
       ],
       "equippedChar": "char_moldypickle",
       "equippedAccs": [
-        "acc_picklet",
-        "acc_wings"
+        "acc_picklet"
       ],
-      "avatarBg": "#a51d2d",
+      "avatarBg": "#000000",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

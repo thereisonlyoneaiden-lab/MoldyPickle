@@ -11367,7 +11367,9 @@
         "char_gradient"
       ],
       "equippedChar": "char_moldypickle",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_picklet"
+      ],
       "avatarBg": "#57e389",
       "claimedAdvent": [],
       "unlockedAchievements": [

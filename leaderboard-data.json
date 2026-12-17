@@ -236,7 +236,6 @@
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_none",
         "acc_music",
         "acc_headphones"
       ],

@@ -4603,12 +4603,14 @@
         "acc_glasses",
         "acc_snow",
         "acc_pistols",
-        "acc_hats"
+        "acc_hats",
+        "acc_snail"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_snow",
-        "acc_pistols"
+        "acc_pistols",
+        "acc_mod_crown"
       ],
       "claimedAdvent": [
         1,
@@ -4627,7 +4629,8 @@
         "pickle_muncher",
         "what_a_bargain",
         "helping_hand",
-        "stylish"
+        "stylish",
+        "snail"
       ],
       "completedPuzzles": [
         1,
@@ -4661,9 +4664,16 @@
         "8": {
           "score": 1980,
           "coins": 660
+        },
+        "65": {
+          "score": 0,
+          "coins": 0
         }
       },
-      "avatarBg": "#c01c28"
+      "avatarBg": "#c01c28",
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "VNFGU",

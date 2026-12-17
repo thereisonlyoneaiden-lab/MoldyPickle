@@ -9150,7 +9150,9 @@
           "score": 270,
           "coins": 180
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "GAVRC",

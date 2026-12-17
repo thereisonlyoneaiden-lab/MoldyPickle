@@ -9602,9 +9602,10 @@
       ],
       "equippedChar": "char_triple",
       "equippedAccs": [
-        "acc_wings"
+        "acc_wings",
+        "acc_tungbat"
       ],
-      "avatarBg": "#320070",
+      "avatarBg": "#003170",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

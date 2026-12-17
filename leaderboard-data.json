@@ -8829,7 +8829,7 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_clown",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",
@@ -8921,7 +8921,9 @@
           "score": 270,
           "coins": 180
         }
-      }
+      },
+      "legacyPointsConverted": true,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "DMMHL",

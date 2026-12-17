@@ -9470,7 +9470,8 @@
       ],
       "equippedChar": "char_pink",
       "equippedAccs": [
-        "acc_snail"
+        "acc_snail",
+        "acc_hats"
       ],
       "avatarBg": "#e76ee3",
       "claimedAdvent": [],

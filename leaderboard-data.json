@@ -1814,7 +1814,7 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_clown",
+      "equippedChar": "char_chess",
       "equippedAccs": [
         "acc_crispy",
         "acc_pinky",
@@ -1903,9 +1903,9 @@
         72,
         73
       ],
-      "permGoldName": false,
+      "permGoldName": true,
       "permGreenBg": true,
-      "avatarBg": "#c176a9",
+      "avatarBg": "#ff0000",
       "completedCrosswords": [],
       "permThePrefix": true,
       "pirateTokenExpiresAt": 0,

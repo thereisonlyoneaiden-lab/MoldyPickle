@@ -1819,7 +1819,9 @@
         "acc_crispy",
         "acc_pinky",
         "acc_snail",
-        "acc_bee"
+        "acc_bee",
+        "acc_picklet",
+        "acc_crown"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

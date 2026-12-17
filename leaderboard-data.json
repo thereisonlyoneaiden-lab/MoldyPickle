@@ -8706,8 +8706,7 @@
         "acc_snow",
         "acc_tungbat",
         "acc_hats",
-        "acc_psychic",
-        "acc_mod_crown"
+        "acc_psychic"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
@@ -8733,7 +8732,7 @@
         72,
         73
       ],
-      "permGoldName": true,
+      "permGoldName": false,
       "permGreenBg": true,
       "permThePrefix": true,
       "permPeakPixels": false,

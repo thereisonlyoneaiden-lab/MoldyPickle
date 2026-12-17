@@ -9032,7 +9032,7 @@
     {
       "code": "UGMHR",
       "username": "lava kaboom",
-      "coins": 69433507,
+      "coins": 69434387,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -9077,10 +9077,10 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_harp",
+      "equippedChar": "char_triple",
       "equippedAccs": [
         "acc_wings",
-        "acc_redact"
+        "acc_tungbat"
       ],
       "avatarBg": "#a67142",
       "claimedAdvent": [],
@@ -9148,8 +9148,8 @@
           "coins": 1132
         },
         "73": {
-          "score": 270,
-          "coins": 180
+          "score": 1590,
+          "coins": 1060
         }
       },
       "legacyPointsConverted": true,
@@ -11356,6 +11356,14 @@
       "score": 290,
       "isDaily": true,
       "timestamp": 1797519180925
+    },
+    {
+      "code": "UGMHR",
+      "username": "lava kaboom",
+      "puzzle": 73,
+      "score": 1590,
+      "isDaily": true,
+      "timestamp": 1797519536916
     }
   ],
   "submissions": [

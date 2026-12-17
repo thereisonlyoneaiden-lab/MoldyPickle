@@ -8831,8 +8831,6 @@
       ],
       "equippedChar": "char_golira",
       "equippedAccs": [
-        "acc_crispy",
-        "acc_pinky",
         "acc_bee",
         "acc_picklet",
         "acc_wings",
@@ -8845,7 +8843,6 @@
         "acc_jar",
         "acc_music",
         "acc_cat",
-        "acc_pistols",
         "acc_snow"
       ],
       "avatarBg": "#ffffff",

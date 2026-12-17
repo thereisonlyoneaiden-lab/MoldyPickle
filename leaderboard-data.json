@@ -8969,7 +8969,6 @@
       "equippedChar": "char_clown",
       "equippedAccs": [
         "acc_bee",
-        "acc_picklet",
         "acc_wings",
         "acc_crown",
         "acc_headphones",
@@ -8977,11 +8976,7 @@
         "acc_claws",
         "acc_redact",
         "acc_sword",
-        "acc_jar",
-        "acc_music",
-        "acc_cat",
-        "acc_pistols",
-        "acc_snow"
+        "acc_jar"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

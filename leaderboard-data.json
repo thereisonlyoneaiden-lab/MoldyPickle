@@ -8952,11 +8952,11 @@
         "char_triple",
         "acc_snail"
       ],
-      "equippedChar": "char_pink",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
         "acc_crown"
       ],
-      "avatarBg": "#a30000",
+      "avatarBg": "#320070",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",

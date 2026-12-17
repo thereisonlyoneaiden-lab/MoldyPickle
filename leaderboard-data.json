@@ -8959,9 +8959,7 @@
       ],
       "equippedChar": "char_clown",
       "equippedAccs": [
-        "acc_wings",
-        "acc_crown",
-        "acc_headphones"
+        "acc_crown"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

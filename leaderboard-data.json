@@ -5615,7 +5615,8 @@
         "char_golira",
         "char_refract",
         "char_harp",
-        "acc_crispy"
+        "acc_crispy",
+        "acc_snail"
       ],
       "equippedChar": "char_harp",
       "equippedAccs": [
@@ -5670,7 +5671,8 @@
         "helping_hand",
         "mom_look",
         "jupiter_never_forget",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         1,

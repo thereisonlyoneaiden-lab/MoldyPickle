@@ -11326,7 +11326,7 @@
     {
       "code": "XVCCB",
       "username": "moldy pickle",
-      "coins": 69459466,
+      "coins": 69460852,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -11383,7 +11383,8 @@
       "completedPuzzles": [
         59,
         66,
-        70
+        70,
+        73
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -11421,6 +11422,10 @@
         "70": {
           "score": 1170,
           "coins": 780
+        },
+        "73": {
+          "score": 2080,
+          "coins": 1386
         }
       },
       "legacyPointsConverted": true,
@@ -12500,6 +12505,14 @@
       "score": 300,
       "isDaily": true,
       "timestamp": 1797532054876
+    },
+    {
+      "code": "XVCCB",
+      "username": "moldy pickle",
+      "puzzle": 73,
+      "score": 2080,
+      "isDaily": true,
+      "timestamp": 1797532281602
     }
   ],
   "submissions": [

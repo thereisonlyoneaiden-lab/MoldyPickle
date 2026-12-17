@@ -8640,7 +8640,7 @@
     {
       "code": "XMJDW",
       "username": "goober strawberry",
-      "coins": 69433507,
+      "coins": 69433519,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -8708,7 +8708,7 @@
         "acc_hats",
         "acc_psychic"
       ],
-      "avatarBg": "#ee2098",
+      "avatarBg": "#ff0095",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
@@ -8774,8 +8774,8 @@
           "coins": 1132
         },
         "73": {
-          "score": 270,
-          "coins": 180
+          "score": 290,
+          "coins": 192
         }
       },
       "legacyPointsConverted": true,
@@ -9807,6 +9807,14 @@
       "score": 270,
       "isDaily": true,
       "timestamp": 1797518922504
+    },
+    {
+      "code": "XMJDW",
+      "username": "goober strawberry",
+      "puzzle": 73,
+      "score": 290,
+      "isDaily": true,
+      "timestamp": 1797519180925
     }
   ],
   "submissions": [

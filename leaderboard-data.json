@@ -9469,10 +9469,7 @@
         "acc_snail"
       ],
       "equippedChar": "char_pink",
-      "equippedAccs": [
-        "acc_snail",
-        "acc_hats"
-      ],
+      "equippedAccs": [],
       "avatarBg": "#e76ee3",
       "claimedAdvent": [],
       "unlockedAchievements": [

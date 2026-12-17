@@ -11368,8 +11368,7 @@
       ],
       "equippedChar": "char_moldypickle",
       "equippedAccs": [
-        "acc_jar",
-        "acc_picklet"
+        "acc_jar"
       ],
       "avatarBg": "#57e389",
       "claimedAdvent": [],

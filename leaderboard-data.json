@@ -1830,7 +1830,9 @@
         "acc_sword",
         "acc_jar",
         "acc_music",
-        "acc_cat"
+        "acc_cat",
+        "acc_pistols",
+        "acc_snow"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

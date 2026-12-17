@@ -10722,6 +10722,19 @@
       "explanation": "Because no dih",
       "credit": "chive the hedgehog",
       "timestamp": 1797457221007
+    },
+    {
+      "id": "sub_1797492277079_t365j",
+      "category": "Find the fake country with blue on it's flag",
+      "choices": [
+        "Dominica",
+        "India",
+        "Nicaragua",
+        "Fiji"
+      ],
+      "explanation": "THERE'S NO BLUE",
+      "credit": "Big Dave",
+      "timestamp": 1797492277605
     }
   ],
   "banned": [

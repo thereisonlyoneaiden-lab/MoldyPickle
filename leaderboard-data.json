@@ -13750,6 +13750,19 @@
       "explanation": "Garden awakens is 1.21.50",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1797540874962
+    },
+    {
+      "id": "sub_1797541167232_1cdod",
+      "category": "Get lucky find the fake",
+      "choices": [
+        "Don’t even try",
+        "Not this one",
+        "Or this",
+        "Defo not"
+      ],
+      "explanation": "Don’t even try, is the lucky answer",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1797541167541
     }
   ],
   "banned": [

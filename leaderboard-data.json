@@ -9472,7 +9472,10 @@
       "equippedAccs": [
         "acc_pinky",
         "acc_crispy",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_cat",
+        "acc_bee",
+        "acc_sword"
       ],
       "avatarBg": "#e76ee3",
       "claimedAdvent": [],

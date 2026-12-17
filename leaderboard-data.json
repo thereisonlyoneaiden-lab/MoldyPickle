@@ -1827,7 +1827,9 @@
         "acc_cap",
         "acc_claws",
         "acc_redact",
-        "acc_sword"
+        "acc_sword",
+        "acc_jar",
+        "acc_music"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

@@ -1817,7 +1817,6 @@
       "equippedChar": "char_golira",
       "equippedAccs": [
         "acc_bee",
-        "acc_picklet",
         "acc_wings",
         "acc_crown",
         "acc_headphones",
@@ -1827,8 +1826,7 @@
         "acc_sword",
         "acc_jar",
         "acc_music",
-        "acc_cat",
-        "acc_pistols"
+        "acc_cat"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

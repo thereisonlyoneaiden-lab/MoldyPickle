@@ -8834,12 +8834,7 @@
         "acc_wings",
         "acc_crown",
         "acc_headphones",
-        "acc_cap",
-        "acc_claws",
-        "acc_redact",
-        "acc_sword",
-        "acc_jar",
-        "acc_music"
+        "acc_cap"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

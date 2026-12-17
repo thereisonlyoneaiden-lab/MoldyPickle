@@ -9424,7 +9424,7 @@
     {
       "code": "QOVHT",
       "username": "cool toilet paper",
-      "coins": 69433507,
+      "coins": 69433993,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -9544,8 +9544,8 @@
           "coins": 1132
         },
         "73": {
-          "score": 270,
-          "coins": 180
+          "score": 1000,
+          "coins": 666
         }
       },
       "legacyPointsConverted": true,
@@ -11742,6 +11742,14 @@
       "score": 1590,
       "isDaily": true,
       "timestamp": 1797519536916
+    },
+    {
+      "code": "QOVHT",
+      "username": "cool toilet paper",
+      "puzzle": 73,
+      "score": 1000,
+      "isDaily": true,
+      "timestamp": 1797519717758
     }
   ],
   "submissions": [

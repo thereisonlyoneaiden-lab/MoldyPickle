@@ -193,7 +193,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 6570,
+      "coins": 25222,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -232,12 +232,14 @@
         "char_gradient",
         "acc_sword",
         "char_antivoid",
-        "char_pink",
-        "acc_jar",
-        "acc_pistols"
+        "char_pink"
       ],
-      "equippedChar": "char_pink",
-      "equippedAccs": [],
+      "equippedChar": "char_gradient",
+      "equippedAccs": [
+        "acc_none",
+        "acc_music",
+        "acc_headphones"
+      ],
       "claimedAdvent": [
         1,
         2,
@@ -341,7 +343,8 @@
         69,
         70,
         71,
-        72
+        72,
+        73
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -634,9 +637,13 @@
         "72": {
           "score": 1700,
           "coins": 1132
+        },
+        "73": {
+          "score": 1730,
+          "coins": 1152
         }
       },
-      "avatarBg": "#ffffff",
+      "avatarBg": "#a62bda",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,
@@ -12537,6 +12544,14 @@
       "score": 2070,
       "isDaily": true,
       "timestamp": 1797533209543
+    },
+    {
+      "code": "WPSTG",
+      "username": "chive the hedgehog",
+      "puzzle": 73,
+      "score": 1730,
+      "isDaily": true,
+      "timestamp": 1797546798957
     }
   ],
   "submissions": [

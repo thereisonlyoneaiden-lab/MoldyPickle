@@ -8591,6 +8591,28 @@
       },
       "legacyPointsConverted": true,
       "weeklyPrizesClaimed": []
+    },
+    {
+      "code": "UAWIH",
+      "username": "chewamma powerman",
+      "coins": 1100,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [
+        2,
+        1
+      ],
+      "unlockedAchievements": [],
+      "completedPuzzles": [],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "puzzleRewards": {}
     }
   ],
   "scores": [

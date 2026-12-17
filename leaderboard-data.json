@@ -1781,7 +1781,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69429305,
+      "coins": 69459466,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1819,19 +1819,12 @@
         "acc_crown",
         "acc_hats",
         "char_cyclops",
-        "char_gradient",
-        "acc_tungbat",
-        "acc_crispy",
-        "acc_pinky",
-        "char_triple",
-        "acc_snail"
+        "char_gradient"
       ],
-      "equippedChar": "char_triple",
+      "equippedChar": "char_gradient",
       "equippedAccs": [
-        "acc_picklet",
-        "acc_tungbat",
-        "acc_crispy",
-        "acc_pinky"
+        "acc_mod_crown",
+        "acc_picklet"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
@@ -1867,14 +1860,6 @@
         "70": {
           "score": 1170,
           "coins": 780
-        },
-        "72": {
-          "score": 1700,
-          "coins": 1132
-        },
-        "73": {
-          "score": 0,
-          "coins": 0
         }
       },
       "unlockedAchievements": [
@@ -1885,22 +1870,16 @@
         "groovy",
         "stylish",
         "zoologist",
-        "tycoon",
-        "helping_hand",
-        "mom_look",
-        "snail",
-        "pickle_muncher"
+        "tycoon"
       ],
       "completedPuzzles": [
         59,
         66,
-        70,
-        72,
-        73
+        70
       ],
       "permGoldName": false,
       "permGreenBg": true,
-      "avatarBg": "#ffffff",
+      "avatarBg": "#fffa61",
       "completedCrosswords": [],
       "permThePrefix": true,
       "pirateTokenExpiresAt": 0,

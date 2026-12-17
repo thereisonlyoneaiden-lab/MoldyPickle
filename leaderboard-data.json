@@ -1818,11 +1818,7 @@
       "equippedAccs": [
         "acc_wings",
         "acc_crown",
-        "acc_headphones",
-        "acc_cap",
-        "acc_claws",
-        "acc_redact",
-        "acc_jar"
+        "acc_cap"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,

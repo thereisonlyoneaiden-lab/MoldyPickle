@@ -5017,19 +5017,23 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 18952,
+      "coins": 19132,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_picklet"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_picklet"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
         "pickle_muncher",
         "puzzle_lord",
-        "helping_hand"
+        "helping_hand",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         51,
@@ -5103,7 +5107,10 @@
           "score": 1205,
           "coins": 802
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "JHCRN",

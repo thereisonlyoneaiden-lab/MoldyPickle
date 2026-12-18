@@ -5017,16 +5017,19 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 11632,
+      "coins": 1632,
       "owned": [
         "char_default",
         "acc_picklet",
-        "acc_cat"
+        "acc_cat",
+        "acc_bee",
+        "acc_hats"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_picklet",
-        "acc_cat"
+        "acc_cat",
+        "acc_bee"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
@@ -5035,7 +5038,9 @@
         "pickle_muncher",
         "puzzle_lord",
         "helping_hand",
-        "what_a_bargain"
+        "what_a_bargain",
+        "stylish",
+        "zoologist"
       ],
       "completedPuzzles": [
         51,
@@ -5098,7 +5103,7 @@
         61
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "legacyPointsConverted": true,
       "puzzleRewards": {
         "59": {

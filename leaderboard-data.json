@@ -11387,7 +11387,7 @@
     {
       "code": "XVCCB",
       "username": "moldy pickle",
-      "coins": 69452252,
+      "coins": 69455572,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -11440,13 +11440,15 @@
         "groovy",
         "stylish",
         "zoologist",
-        "tycoon"
+        "tycoon",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         59,
         66,
         70,
-        73
+        73,
+        74
       ],
       "permGoldName": false,
       "permGreenBg": true,
@@ -11488,6 +11490,10 @@
         "73": {
           "score": 2080,
           "coins": 1386
+        },
+        "74": {
+          "score": 1980,
+          "coins": 1320
         }
       },
       "legacyPointsConverted": true,

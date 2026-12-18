@@ -5017,14 +5017,16 @@
     {
       "code": "TDAWQ",
       "username": "moldy potato",
-      "coins": 19132,
+      "coins": 11632,
       "owned": [
         "char_default",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_cat"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_picklet"
+        "acc_picklet",
+        "acc_cat"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

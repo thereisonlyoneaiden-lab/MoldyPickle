@@ -4218,7 +4218,8 @@
         "acc_crown",
         "acc_lasereyes",
         "acc_pistols",
-        "acc_glasses"
+        "acc_sunglasses",
+        "acc_music"
       ],
       "claimedAdvent": [
         1,

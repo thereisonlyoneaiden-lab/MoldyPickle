@@ -236,7 +236,7 @@
         "acc_jar",
         "acc_pistols"
       ],
-      "equippedChar": "char_traffic",
+      "equippedChar": "char_kies",
       "equippedAccs": [
         "acc_none",
         "acc_music",
@@ -664,7 +664,7 @@
           "coins": 1152
         }
       },
-      "avatarBg": "#a62bda",
+      "avatarBg": "#000000",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,

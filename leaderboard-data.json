@@ -246,7 +246,10 @@
         "acc_redbelt",
         "acc_lollipop",
         "acc_wings",
-        "acc_cap"
+        "acc_cap",
+        "acc_claws",
+        "acc_redact",
+        "acc_sword"
       ],
       "claimedAdvent": [
         1,

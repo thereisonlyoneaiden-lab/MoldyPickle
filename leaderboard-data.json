@@ -14024,6 +14024,19 @@
       "explanation": "Don’t even try, is the lucky answer",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1797541167541
+    },
+    {
+      "id": "sub_1797695692372_kamtm",
+      "category": "J",
+      "choices": [
+        "I",
+        "J",
+        "U",
+        "U"
+      ],
+      "explanation": "H",
+      "credit": "H",
+      "timestamp": 1797695693127
     }
   ],
   "banned": [

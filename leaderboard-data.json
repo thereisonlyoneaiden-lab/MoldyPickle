@@ -2842,7 +2842,8 @@
         71,
         72,
         73,
-        74
+        74,
+        75
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -3121,6 +3122,10 @@
           "coins": 366
         },
         "74": {
+          "score": 0,
+          "coins": 0
+        },
+        "75": {
           "score": 0,
           "coins": 0
         }
@@ -12710,6 +12715,14 @@
       "score": 1020,
       "isDaily": true,
       "timestamp": 1797670038230
+    },
+    {
+      "code": "OAAGY",
+      "username": "the incredible uncharacteristical",
+      "puzzle": 75,
+      "score": 0,
+      "isDaily": true,
+      "timestamp": 1797695430999
     }
   ],
   "submissions": [

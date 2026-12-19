@@ -11558,7 +11558,7 @@
     {
       "code": "XLOZG",
       "username": "chunky powerman",
-      "coins": 786,
+      "coins": 12786,
       "owned": [
         "char_default"
       ],
@@ -11567,7 +11567,8 @@
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "helping_hand"
       ],
       "completedPuzzles": [
         75

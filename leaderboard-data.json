@@ -239,7 +239,9 @@
         "acc_none",
         "acc_music",
         "acc_headphones",
-        "acc_sunglasses"
+        "acc_sunglasses",
+        "acc_glasses",
+        "acc_carrot"
       ],
       "claimedAdvent": [
         1,

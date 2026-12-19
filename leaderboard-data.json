@@ -11558,7 +11558,7 @@
     {
       "code": "XLOZG",
       "username": "chunky powerman",
-      "coins": 0,
+      "coins": 786,
       "owned": [
         "char_default"
       ],
@@ -11566,14 +11566,24 @@
       "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
-      "unlockedAchievements": [],
-      "completedPuzzles": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        75
+      ],
       "permGoldName": false,
       "permGreenBg": false,
       "permThePrefix": false,
       "permPeakPixels": false,
-      "puzzleRewards": {},
-      "weeklyPrizesClaimed": []
+      "puzzleRewards": {
+        "75": {
+          "score": 580,
+          "coins": 386
+        }
+      },
+      "weeklyPrizesClaimed": [],
+      "legacyPointsConverted": true
     }
   ],
   "scores": [

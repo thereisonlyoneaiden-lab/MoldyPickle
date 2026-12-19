@@ -1817,7 +1817,7 @@
     {
       "username": "guacamole rainbows",
       "code": "NFFND",
-      "coins": 69460266,
+      "coins": 69430037,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -1855,12 +1855,19 @@
         "acc_crown",
         "acc_hats",
         "char_cyclops",
-        "char_gradient"
+        "char_gradient",
+        "acc_tungbat",
+        "acc_crispy",
+        "acc_pinky",
+        "char_triple",
+        "acc_snail"
       ],
-      "equippedChar": "char_gradient",
+      "equippedChar": "char_triple",
       "equippedAccs": [
-        "acc_mod_crown",
-        "acc_picklet"
+        "acc_picklet",
+        "acc_tungbat",
+        "acc_crispy",
+        "acc_pinky"
       ],
       "claimedAdvent": [],
       "legacyPointsConverted": true,
@@ -1897,9 +1904,17 @@
           "score": 1170,
           "coins": 780
         },
+        "72": {
+          "score": 1700,
+          "coins": 1132
+        },
         "73": {
-          "score": 1200,
-          "coins": 800
+          "score": 0,
+          "coins": 0
+        },
+        "75": {
+          "score": 1100,
+          "coins": 732
         }
       },
       "unlockedAchievements": [
@@ -1910,17 +1925,23 @@
         "groovy",
         "stylish",
         "zoologist",
-        "tycoon"
+        "tycoon",
+        "helping_hand",
+        "mom_look",
+        "snail",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         59,
         66,
         70,
-        73
+        72,
+        73,
+        75
       ],
       "permGoldName": false,
       "permGreenBg": true,
-      "avatarBg": "#fffa61",
+      "avatarBg": "#ffffff",
       "completedCrosswords": [],
       "permThePrefix": true,
       "pirateTokenExpiresAt": 0,
@@ -12796,6 +12817,14 @@
       "score": 580,
       "isDaily": true,
       "timestamp": 1797695674678
+    },
+    {
+      "code": "NFFND",
+      "username": "guacamole rainbows",
+      "puzzle": 75,
+      "score": 1100,
+      "isDaily": true,
+      "timestamp": 1797718110132
     }
   ],
   "submissions": [

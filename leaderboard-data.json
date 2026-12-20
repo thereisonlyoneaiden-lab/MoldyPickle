@@ -14151,6 +14151,19 @@
       "explanation": "H",
       "credit": "H",
       "timestamp": 1797695693127
+    },
+    {
+      "id": "sub_1797757480205_4ja38",
+      "category": "Is this J",
+      "choices": [
+        "G",
+        "G",
+        "G",
+        "G"
+      ],
+      "explanation": "G",
+      "credit": "G",
+      "timestamp": 1797757480701
     }
   ],
   "banned": [

@@ -5240,7 +5240,7 @@
     {
       "code": "JHCRN",
       "username": "cheese brother",
-      "coins": 9132,
+      "coins": 10104,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5357,7 +5357,8 @@
         57,
         42,
         43,
-        44
+        44,
+        76
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -5574,6 +5575,10 @@
         "57": {
           "score": 2790,
           "coins": 930
+        },
+        "76": {
+          "score": 1460,
+          "coins": 972
         }
       },
       "permThePrefix": false,
@@ -12914,6 +12919,14 @@
       "score": 0,
       "isDaily": true,
       "timestamp": 1797757428683
+    },
+    {
+      "code": "JHCRN",
+      "username": "cheese brother",
+      "puzzle": 76,
+      "score": 1460,
+      "isDaily": true,
+      "timestamp": 1797757508478
     }
   ],
   "submissions": [

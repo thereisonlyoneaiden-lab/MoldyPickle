@@ -2087,7 +2087,8 @@
         60,
         61,
         62,
-        63
+        63,
+        76
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -2344,8 +2345,15 @@
         "63": {
           "score": 715,
           "coins": 476
+        },
+        "76": {
+          "score": 0,
+          "coins": 0
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "king potato",
@@ -12877,6 +12885,14 @@
       "score": 280,
       "isDaily": true,
       "timestamp": 1797757370899
+    },
+    {
+      "code": "YPZKF",
+      "username": "mrs mold",
+      "puzzle": 76,
+      "score": 0,
+      "isDaily": true,
+      "timestamp": 1797757400831
     }
   ],
   "submissions": [

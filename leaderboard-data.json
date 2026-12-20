@@ -5704,7 +5704,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 6049,
+      "coins": 5449,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5883,8 +5883,7 @@
         72,
         73,
         74,
-        75,
-        76
+        75
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -6185,10 +6184,6 @@
         "75": {
           "score": 1490,
           "coins": 992
-        },
-        "76": {
-          "score": 900,
-          "coins": 600
         }
       },
       "permThePrefix": false,

@@ -238,8 +238,7 @@
       "equippedAccs": [
         "acc_none",
         "acc_lasereyes",
-        "acc_sunglasses",
-        "acc_snow"
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1,
@@ -654,7 +653,7 @@
           "coins": 560
         }
       },
-      "avatarBg": "#a62bda",
+      "avatarBg": "#000000",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,

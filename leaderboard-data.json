@@ -5266,7 +5266,8 @@
         "acc_cap",
         "acc_wings",
         "acc_hats",
-        "acc_snow"
+        "acc_snow",
+        "acc_psychic"
       ],
       "equippedChar": "char_banana",
       "equippedAccs": [
@@ -5300,7 +5301,8 @@
         "pickle_above_all",
         "gherking",
         "zoologist",
-        "stylish"
+        "stylish",
+        "psychic"
       ],
       "completedPuzzles": [
         1,
@@ -5573,7 +5575,10 @@
           "score": 2790,
           "coins": 930
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "code": "JWVRJ",

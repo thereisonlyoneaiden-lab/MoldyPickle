@@ -4129,7 +4129,8 @@
         45,
         44,
         43,
-        57
+        57,
+        76
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4154,8 +4155,15 @@
         "57": {
           "score": 790,
           "coins": 263
+        },
+        "76": {
+          "score": 0,
+          "coins": 0
         }
-      }
+      },
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "demonic pickle",
@@ -12893,6 +12901,14 @@
       "score": 0,
       "isDaily": true,
       "timestamp": 1797757400831
+    },
+    {
+      "code": "GDKJO",
+      "username": "rubble pickle",
+      "puzzle": 76,
+      "score": 0,
+      "isDaily": true,
+      "timestamp": 1797757428683
     }
   ],
   "submissions": [

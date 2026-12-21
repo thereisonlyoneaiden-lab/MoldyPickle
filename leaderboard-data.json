@@ -5592,7 +5592,7 @@
     {
       "code": "JWVRJ",
       "username": "batman toilet paper",
-      "coins": 392,
+      "coins": 3712,
       "owned": [
         "char_default",
         "acc_mod_crown",
@@ -5603,18 +5603,24 @@
         "acc_mod_crown",
         "acc_redact"
       ],
-      "avatarBg": "#5c0701",
+      "avatarBg": "#263e0f",
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "mom_look"
       ],
       "completedPuzzles": [
-        77
+        77,
+        71
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "legacyPointsConverted": true,
       "puzzleRewards": {
+        "71": {
+          "score": 1080,
+          "coins": 720
+        },
         "77": {
           "score": 1040,
           "coins": 692

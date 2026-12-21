@@ -193,7 +193,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 7922,
+      "coins": 9302,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -366,7 +366,8 @@
         71,
         72,
         73,
-        76
+        76,
+        77
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -667,6 +668,10 @@
         "76": {
           "score": 300,
           "coins": 200
+        },
+        "77": {
+          "score": 2070,
+          "coins": 1380
         }
       },
       "avatarBg": "#000000",

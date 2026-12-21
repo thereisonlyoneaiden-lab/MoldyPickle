@@ -193,7 +193,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 9302,
+      "coins": 27840,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -232,34 +232,13 @@
         "char_gradient",
         "acc_sword",
         "char_antivoid",
-        "char_pink",
-        "acc_jar",
-        "acc_pistols"
+        "char_pink"
       ],
-      "equippedChar": "char_kies",
+      "equippedChar": "char_pink",
       "equippedAccs": [
         "acc_none",
-        "acc_music",
-        "acc_headphones",
-        "acc_sunglasses",
-        "acc_glasses",
-        "acc_carrot",
         "acc_lasereyes",
-        "acc_redbelt",
-        "acc_lollipop",
-        "acc_wings",
-        "acc_cap",
-        "acc_claws",
-        "acc_redact",
-        "acc_sword",
-        "acc_jar",
-        "acc_bee",
-        "acc_picklet",
-        "acc_cat",
-        "acc_snow",
-        "acc_pistols",
-        "acc_psychic",
-        "acc_hats"
+        "acc_sunglasses"
       ],
       "claimedAdvent": [
         1,
@@ -366,6 +345,7 @@
         71,
         72,
         73,
+        74,
         76,
         77
       ],
@@ -665,16 +645,20 @@
           "score": 1730,
           "coins": 1152
         },
+        "74": {
+          "score": 1990,
+          "coins": 1326
+        },
         "76": {
-          "score": 300,
-          "coins": 200
+          "score": 840,
+          "coins": 560
         },
         "77": {
-          "score": 2070,
-          "coins": 1380
+          "score": 1100,
+          "coins": 732
         }
       },
-      "avatarBg": "#000000",
+      "avatarBg": "#74004f",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,

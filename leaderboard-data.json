@@ -5592,14 +5592,16 @@
     {
       "code": "JWVRJ",
       "username": "batman toilet paper",
-      "coins": 1092,
+      "coins": 392,
       "owned": [
         "char_default",
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_redact"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_mod_crown"
+        "acc_mod_crown",
+        "acc_redact"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

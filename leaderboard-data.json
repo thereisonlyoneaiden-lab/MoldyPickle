@@ -5798,7 +5798,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 7229,
+      "coins": 57229,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -6293,7 +6293,8 @@
       "permThePrefix": false,
       "permPeakPixels": false,
       "weeklyPrizesClaimed": [
-        "KUIDS:64"
+        "KUIDS:64",
+        "KUIDS:71"
       ]
     },
     {

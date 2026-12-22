@@ -4132,7 +4132,7 @@
     {
       "username": "rubble pickle",
       "code": "GDKJO",
-      "coins": 10658,
+      "coins": 11058,
       "owned": [
         "char_default",
         "acc_redact",
@@ -4180,7 +4180,8 @@
         44,
         43,
         57,
-        76
+        76,
+        78
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -4209,6 +4210,10 @@
         "76": {
           "score": 0,
           "coins": 0
+        },
+        "78": {
+          "score": 600,
+          "coins": 400
         }
       },
       "permThePrefix": false,
@@ -13184,6 +13189,14 @@
       "score": 1180,
       "isDaily": true,
       "timestamp": 1797931491019
+    },
+    {
+      "code": "GDKJO",
+      "username": "rubble pickle",
+      "puzzle": 78,
+      "score": 600,
+      "isDaily": true,
+      "timestamp": 1797931508047
     }
   ],
   "submissions": [

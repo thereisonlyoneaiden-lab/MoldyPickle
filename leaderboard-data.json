@@ -4146,7 +4146,8 @@
         "acc_claws",
         "acc_sword",
         "char_gradient",
-        "char_traffic"
+        "char_traffic",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -4170,7 +4171,8 @@
         "first_bite",
         "stylish",
         "what_a_bargain",
-        "helping_hand"
+        "helping_hand",
+        "psychic"
       ],
       "completedPuzzles": [
         46,

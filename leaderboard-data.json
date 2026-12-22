@@ -4057,7 +4057,8 @@
         "acc_picklet",
         "acc_music",
         "acc_claws",
-        "acc_sword"
+        "acc_sword",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -4079,7 +4080,8 @@
       "unlockedAchievements": [
         "first_bite",
         "stylish",
-        "what_a_bargain"
+        "what_a_bargain",
+        "psychic"
       ],
       "completedPuzzles": [
         46,
@@ -4113,7 +4115,10 @@
           "coins": 263
         }
       },
-      "avatarBg": "#ffffff"
+      "avatarBg": "#ffffff",
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "weeklyPrizesClaimed": []
     },
     {
       "username": "butcher Morales",

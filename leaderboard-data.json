@@ -5798,7 +5798,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 57229,
+      "coins": 38229,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -5845,9 +5845,10 @@
         "char_refract",
         "char_harp",
         "acc_crispy",
-        "acc_snail"
+        "acc_snail",
+        "char_cyclops"
       ],
-      "equippedChar": "char_scottish",
+      "equippedChar": "char_cyclops",
       "equippedAccs": [
         "acc_tophat",
         "acc_crown",
@@ -5901,7 +5902,8 @@
         "mom_look",
         "jupiter_never_forget",
         "groovy",
-        "snail"
+        "snail",
+        "tycoon"
       ],
       "completedPuzzles": [
         1,
@@ -6290,7 +6292,7 @@
           "coins": 1000
         }
       },
-      "permThePrefix": false,
+      "permThePrefix": true,
       "permPeakPixels": false,
       "weeklyPrizesClaimed": [
         "KUIDS:64",

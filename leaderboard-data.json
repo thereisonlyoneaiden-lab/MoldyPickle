@@ -3558,7 +3558,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 9271,
+      "coins": 9251,
       "owned": [
         "char_default",
         "char_snowman",
@@ -4029,8 +4029,8 @@
           "coins": 360
         },
         "78": {
-          "score": 600,
-          "coins": 400
+          "score": 570,
+          "coins": 380
         }
       },
       "avatarBg": "#000000",

@@ -1958,7 +1958,7 @@
     {
       "username": "mrs mold",
       "code": "YPZKF",
-      "coins": 2060,
+      "coins": 2260,
       "owned": [
         "char_default",
         "char_snowman",
@@ -2090,7 +2090,8 @@
         61,
         62,
         63,
-        76
+        76,
+        78
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -2351,6 +2352,10 @@
         "76": {
           "score": 0,
           "coins": 0
+        },
+        "78": {
+          "score": 300,
+          "coins": 200
         }
       },
       "permThePrefix": false,
@@ -13086,6 +13091,14 @@
       "score": 1670,
       "isDaily": true,
       "timestamp": 1797912253131
+    },
+    {
+      "code": "YPZKF",
+      "username": "mrs mold",
+      "puzzle": 78,
+      "score": 300,
+      "isDaily": true,
+      "timestamp": 1797931320416
     }
   ],
   "submissions": [

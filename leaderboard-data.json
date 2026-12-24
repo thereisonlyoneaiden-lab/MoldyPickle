@@ -5872,7 +5872,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 40807,
+      "coins": 42007,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -6057,7 +6057,8 @@
         76,
         77,
         78,
-        79
+        79,
+        80
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -6374,6 +6375,10 @@
         "79": {
           "score": 2090,
           "coins": 1392
+        },
+        "80": {
+          "score": 1800,
+          "coins": 1200
         }
       },
       "permThePrefix": true,
@@ -13306,6 +13311,14 @@
       "score": 1880,
       "isDaily": true,
       "timestamp": 1798115397259
+    },
+    {
+      "code": "KUIDS",
+      "username": "pencil star",
+      "puzzle": 80,
+      "score": 1800,
+      "isDaily": true,
+      "timestamp": 1798131808567
     }
   ],
   "submissions": [

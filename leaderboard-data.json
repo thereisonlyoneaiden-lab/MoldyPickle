@@ -234,7 +234,7 @@
         "char_antivoid",
         "char_pink"
       ],
-      "equippedChar": "char_default",
+      "equippedChar": "char_void",
       "equippedAccs": [
         "acc_none"
       ],

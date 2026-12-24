@@ -237,8 +237,7 @@
       "equippedChar": "char_antivoid",
       "equippedAccs": [
         "acc_none",
-        "acc_redact",
-        "acc_hats"
+        "acc_redact"
       ],
       "claimedAdvent": [
         1,

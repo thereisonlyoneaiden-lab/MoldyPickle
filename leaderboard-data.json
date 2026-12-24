@@ -1263,7 +1263,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 10655,
+      "coins": 11069,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1680,8 +1680,8 @@
           "coins": 1352
         },
         "80": {
-          "score": 830,
-          "coins": 552
+          "score": 1450,
+          "coins": 966
         }
       },
       "avatarBg": "#ee719e",

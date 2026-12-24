@@ -236,7 +236,8 @@
       ],
       "equippedChar": "char_void",
       "equippedAccs": [
-        "acc_none"
+        "acc_none",
+        "acc_redact"
       ],
       "claimedAdvent": [
         1,

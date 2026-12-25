@@ -3574,7 +3574,7 @@
     {
       "username": "mario pooping",
       "code": "CJGZE",
-      "coins": 6899,
+      "coins": 7445,
       "owned": [
         "char_default",
         "char_snowman",
@@ -3737,7 +3737,8 @@
         77,
         78,
         79,
-        80
+        80,
+        81
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -4058,6 +4059,10 @@
         "80": {
           "score": 1880,
           "coins": 1252
+        },
+        "81": {
+          "score": 820,
+          "coins": 546
         }
       },
       "avatarBg": "#000000",
@@ -13332,6 +13337,14 @@
       "score": 1190,
       "isDaily": true,
       "timestamp": 1798131840061
+    },
+    {
+      "code": "CJGZE",
+      "username": "mario pooping",
+      "puzzle": 81,
+      "score": 820,
+      "isDaily": true,
+      "timestamp": 1798193784929
     }
   ],
   "submissions": [

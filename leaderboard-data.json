@@ -238,7 +238,9 @@
       "equippedAccs": [
         "acc_none",
         "acc_snow",
-        "acc_tophat"
+        "acc_tophat",
+        "acc_carrot",
+        "acc_lollipop"
       ],
       "claimedAdvent": [
         1,

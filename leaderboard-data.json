@@ -232,7 +232,8 @@
         "char_gradient",
         "acc_sword",
         "char_antivoid",
-        "char_pink"
+        "char_pink",
+        "acc_snail"
       ],
       "equippedChar": "char_snowman",
       "equippedAccs": [
@@ -270,7 +271,8 @@
         "zoologist",
         "jupiter_never_forget",
         "helping_hand",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         56,

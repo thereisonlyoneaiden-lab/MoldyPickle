@@ -237,9 +237,7 @@
       "equippedChar": "char_antivoid",
       "equippedAccs": [
         "acc_none",
-        "acc_carrot",
-        "acc_snow",
-        "acc_lollipop"
+        "acc_snow"
       ],
       "claimedAdvent": [
         1,

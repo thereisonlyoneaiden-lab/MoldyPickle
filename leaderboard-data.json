@@ -14701,6 +14701,19 @@
       "explanation": "G",
       "credit": "G",
       "timestamp": 1797757480701
+    },
+    {
+      "id": "sub_1798280484817_13egc",
+      "category": "Which of these is not a fizzy pop brand",
+      "choices": [
+        "Vimto",
+        "Coca Cola",
+        "Fanta",
+        "Pepsi"
+      ],
+      "explanation": "It is a juice company",
+      "credit": "Frank",
+      "timestamp": 1798280493729
     }
   ],
   "banned": [

@@ -14728,6 +14728,19 @@
       "explanation": "It is a juice company",
       "credit": "Frank",
       "timestamp": 1798280495828
+    },
+    {
+      "id": "sub_1798280556744_85g6l",
+      "category": "Fake GTA game",
+      "choices": [
+        "San Andreas stories",
+        "Liberty city stories",
+        "Vice city stories",
+        "Chinatown wars"
+      ],
+      "explanation": "Never was an official game",
+      "credit": "Jilbert the hedgehog",
+      "timestamp": 1798280557465
     }
   ],
   "banned": [

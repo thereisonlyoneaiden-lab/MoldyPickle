@@ -11850,25 +11850,32 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 1352,
+      "coins": 1844,
       "owned": [
-        "char_default"
+        "char_default",
+        "acc_snail"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [
-        "first_bite"
+        "first_bite",
+        "snail"
       ],
       "completedPuzzles": [
-        82
+        82,
+        71
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {
+        "71": {
+          "score": 740,
+          "coins": 492
+        },
         "82": {
           "score": 1430,
           "coins": 952

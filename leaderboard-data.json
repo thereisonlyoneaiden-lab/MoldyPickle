@@ -11850,7 +11850,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 1844,
+      "coins": 13844,
       "owned": [
         "char_default",
         "acc_snail"
@@ -11861,7 +11861,8 @@
       "claimedAdvent": [],
       "unlockedAchievements": [
         "first_bite",
-        "snail"
+        "snail",
+        "helping_hand"
       ],
       "completedPuzzles": [
         82,

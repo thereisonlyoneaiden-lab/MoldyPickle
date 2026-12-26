@@ -11846,6 +11846,35 @@
       },
       "weeklyPrizesClaimed": [],
       "legacyPointsConverted": true
+    },
+    {
+      "code": "GZKUW",
+      "username": "chlorine flying",
+      "coins": 1352,
+      "owned": [
+        "char_default"
+      ],
+      "equippedChar": "char_default",
+      "equippedAccs": [],
+      "avatarBg": "#ffffff",
+      "claimedAdvent": [],
+      "unlockedAchievements": [
+        "first_bite"
+      ],
+      "completedPuzzles": [
+        82
+      ],
+      "permGoldName": false,
+      "permGreenBg": false,
+      "permThePrefix": false,
+      "permPeakPixels": false,
+      "puzzleRewards": {
+        "82": {
+          "score": 1430,
+          "coins": 952
+        }
+      },
+      "weeklyPrizesClaimed": []
     }
   ],
   "scores": [

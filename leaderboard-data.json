@@ -11874,7 +11874,8 @@
           "coins": 952
         }
       },
-      "weeklyPrizesClaimed": []
+      "weeklyPrizesClaimed": [],
+      "legacyPointsConverted": true
     }
   ],
   "scores": [
@@ -13430,6 +13431,14 @@
       "score": 860,
       "isDaily": true,
       "timestamp": 1798279793030
+    },
+    {
+      "code": "GZKUW",
+      "username": "chlorine flying",
+      "puzzle": 82,
+      "score": 1430,
+      "isDaily": true,
+      "timestamp": 1798280032569
     }
   ],
   "submissions": [

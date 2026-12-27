@@ -11870,7 +11870,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 18184,
+      "coins": 22816,
       "owned": [
         "char_default",
         "acc_snail"
@@ -11883,23 +11883,49 @@
         "first_bite",
         "snail",
         "helping_hand",
-        "mom_look"
+        "mom_look",
+        "pickle_muncher"
       ],
       "completedPuzzles": [
         82,
         71,
         69,
         60,
-        83
+        83,
+        67,
+        65,
+        63,
+        59,
+        58
       ],
       "permGoldName": false,
       "permGreenBg": false,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {
+        "58": {
+          "score": 1590,
+          "coins": 1060
+        },
+        "59": {
+          "score": 1020,
+          "coins": 680
+        },
         "60": {
           "score": 540,
           "coins": 360
+        },
+        "63": {
+          "score": 270,
+          "coins": 180
+        },
+        "65": {
+          "score": 260,
+          "coins": 172
+        },
+        "67": {
+          "score": 810,
+          "coins": 540
         },
         "69": {
           "score": 660,

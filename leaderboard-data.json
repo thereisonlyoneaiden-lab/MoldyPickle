@@ -240,7 +240,8 @@
         "acc_none",
         "acc_snow",
         "acc_tophat",
-        "acc_carrot"
+        "acc_carrot",
+        "acc_hats"
       ],
       "claimedAdvent": [
         1,
@@ -671,7 +672,7 @@
           "coins": 766
         }
       },
-      "avatarBg": "#00ff13",
+      "avatarBg": "#00ffff",
       "completedCrosswords": [],
       "permThePrefix": false,
       "permPeakPixels": false,

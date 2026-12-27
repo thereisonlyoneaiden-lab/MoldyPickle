@@ -11865,7 +11865,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 17764,
+      "coins": 18184,
       "owned": [
         "char_default",
         "acc_snail"
@@ -11909,8 +11909,8 @@
           "coins": 952
         },
         "83": {
-          "score": 780,
-          "coins": 520
+          "score": 1410,
+          "coins": 940
         }
       },
       "weeklyPrizesClaimed": [],

@@ -193,7 +193,7 @@
     {
       "username": "chive the hedgehog",
       "code": "WPSTG",
-      "coins": 29738,
+      "coins": 30690,
       "owned": [
         "char_default",
         "acc_picklet",
@@ -240,8 +240,7 @@
         "acc_none",
         "acc_snow",
         "acc_tophat",
-        "acc_carrot",
-        "acc_hats"
+        "acc_carrot"
       ],
       "claimedAdvent": [
         1,
@@ -353,7 +352,8 @@
         76,
         77,
         80,
-        81
+        81,
+        83
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -670,6 +670,10 @@
         "81": {
           "score": 1150,
           "coins": 766
+        },
+        "83": {
+          "score": 1430,
+          "coins": 952
         }
       },
       "avatarBg": "#00ffff",
@@ -13558,6 +13562,14 @@
       "score": 1310,
       "isDaily": true,
       "timestamp": 1798378461478
+    },
+    {
+      "code": "WPSTG",
+      "username": "chive the hedgehog",
+      "puzzle": 83,
+      "score": 1430,
+      "isDaily": true,
+      "timestamp": 1798382407121
     }
   ],
   "submissions": [

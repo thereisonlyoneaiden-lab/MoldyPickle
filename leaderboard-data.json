@@ -14812,6 +14812,19 @@
       "explanation": "Never was an official game",
       "credit": "Jilbert the hedgehog",
       "timestamp": 1798280557465
+    },
+    {
+      "id": "sub_1798378458418_l61c4",
+      "category": "Fake phone company",
+      "choices": [
+        "Epson",
+        "Apple",
+        "Samsung",
+        "Oppo"
+      ],
+      "explanation": "Arts company",
+      "credit": "Frank Stanley",
+      "timestamp": 1798378458923
     }
   ],
   "banned": [

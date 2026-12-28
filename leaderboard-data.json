@@ -11880,7 +11880,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 22816,
+      "coins": 23456,
       "owned": [
         "char_default",
         "acc_snail"
@@ -11906,7 +11906,8 @@
         65,
         63,
         59,
-        58
+        58,
+        84
       ],
       "permGoldName": false,
       "permGreenBg": false,
@@ -11952,6 +11953,10 @@
         "83": {
           "score": 1410,
           "coins": 940
+        },
+        "84": {
+          "score": 960,
+          "coins": 640
         }
       },
       "weeklyPrizesClaimed": [],
@@ -13583,6 +13588,14 @@
       "score": 840,
       "isDaily": true,
       "timestamp": 1798448125341
+    },
+    {
+      "code": "GZKUW",
+      "username": "chlorine flying",
+      "puzzle": 84,
+      "score": 960,
+      "isDaily": true,
+      "timestamp": 1798450943822
     }
   ],
   "submissions": [

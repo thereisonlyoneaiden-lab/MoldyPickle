@@ -4426,9 +4426,7 @@
         "acc_picklet",
         "acc_sword",
         "acc_snail",
-        "acc_lasereyes",
-        "acc_pistols",
-        "acc_sunglasses"
+        "acc_pistols"
       ],
       "claimedAdvent": [
         1,

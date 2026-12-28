@@ -4422,7 +4422,6 @@
       "equippedChar": "char_antivoid",
       "equippedAccs": [
         "acc_none",
-        "acc_picklet",
         "acc_sword",
         "acc_snail"
       ],

@@ -11880,13 +11880,16 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 23456,
+      "coins": 15956,
       "owned": [
         "char_default",
-        "acc_snail"
+        "acc_snail",
+        "acc_cat"
       ],
       "equippedChar": "char_default",
-      "equippedAccs": [],
+      "equippedAccs": [
+        "acc_cat"
+      ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
       "unlockedAchievements": [

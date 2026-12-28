@@ -11880,7 +11880,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 3478,
+      "coins": 9164,
       "owned": [
         "char_default",
         "acc_snail",
@@ -11907,7 +11907,8 @@
         "pickle_muncher",
         "stylish",
         "zoologist",
-        "what_a_bargain"
+        "what_a_bargain",
+        "gherking"
       ],
       "completedPuzzles": [
         82,
@@ -11968,8 +11969,8 @@
           "coins": 940
         },
         "84": {
-          "score": 960,
-          "coins": 640
+          "score": 1990,
+          "coins": 1326
         }
       },
       "weeklyPrizesClaimed": [],

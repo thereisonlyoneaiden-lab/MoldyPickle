@@ -11880,20 +11880,22 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 2956,
+      "coins": 3478,
       "owned": [
         "char_default",
         "acc_snail",
         "acc_cat",
         "acc_picklet",
         "acc_bee",
-        "acc_hats"
+        "acc_hats",
+        "acc_sword"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
         "acc_cat",
         "acc_picklet",
-        "acc_bee"
+        "acc_bee",
+        "acc_sword"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
@@ -11904,7 +11906,8 @@
         "mom_look",
         "pickle_muncher",
         "stylish",
-        "zoologist"
+        "zoologist",
+        "what_a_bargain"
       ],
       "completedPuzzles": [
         82,

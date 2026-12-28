@@ -11880,7 +11880,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 10204,
+      "coins": 11590,
       "owned": [
         "char_default",
         "acc_snail",
@@ -11897,7 +11897,8 @@
         "acc_picklet",
         "acc_bee",
         "acc_sword",
-        "acc_hats"
+        "acc_hats",
+        "acc_psychic"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],
@@ -11925,16 +11926,21 @@
         59,
         58,
         84,
-        57
+        57,
+        56
       ],
       "permGoldName": false,
       "permGreenBg": true,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {
+        "56": {
+          "score": 1840,
+          "coins": 1226
+        },
         "57": {
-          "score": 1560,
-          "coins": 1040
+          "score": 1800,
+          "coins": 1200
         },
         "58": {
           "score": 1590,

@@ -11876,7 +11876,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 11590,
+      "coins": 12722,
       "owned": [
         "char_default",
         "acc_snail",
@@ -11923,13 +11923,18 @@
         58,
         84,
         57,
-        56
+        56,
+        55
       ],
       "permGoldName": false,
       "permGreenBg": true,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {
+        "55": {
+          "score": 1700,
+          "coins": 1132
+        },
         "56": {
           "score": 1840,
           "coins": 1226

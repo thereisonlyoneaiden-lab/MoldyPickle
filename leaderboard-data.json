@@ -11880,15 +11880,19 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 15956,
+      "coins": 2956,
       "owned": [
         "char_default",
         "acc_snail",
-        "acc_cat"
+        "acc_cat",
+        "acc_picklet",
+        "acc_bee"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
-        "acc_cat"
+        "acc_cat",
+        "acc_picklet",
+        "acc_bee"
       ],
       "avatarBg": "#ffffff",
       "claimedAdvent": [],

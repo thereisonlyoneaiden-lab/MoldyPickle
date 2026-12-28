@@ -11886,7 +11886,8 @@
         "acc_snail",
         "acc_cat",
         "acc_picklet",
-        "acc_bee"
+        "acc_bee",
+        "acc_hats"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -11901,7 +11902,9 @@
         "snail",
         "helping_hand",
         "mom_look",
-        "pickle_muncher"
+        "pickle_muncher",
+        "stylish",
+        "zoologist"
       ],
       "completedPuzzles": [
         82,
@@ -11917,7 +11920,7 @@
         84
       ],
       "permGoldName": false,
-      "permGreenBg": false,
+      "permGreenBg": true,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {

@@ -11880,7 +11880,7 @@
     {
       "code": "GZKUW",
       "username": "chlorine flying",
-      "coins": 9164,
+      "coins": 10204,
       "owned": [
         "char_default",
         "acc_snail",
@@ -11888,7 +11888,8 @@
         "acc_picklet",
         "acc_bee",
         "acc_hats",
-        "acc_sword"
+        "acc_sword",
+        "acc_psychic"
       ],
       "equippedChar": "char_default",
       "equippedAccs": [
@@ -11908,7 +11909,8 @@
         "stylish",
         "zoologist",
         "what_a_bargain",
-        "gherking"
+        "gherking",
+        "psychic"
       ],
       "completedPuzzles": [
         82,
@@ -11921,13 +11923,18 @@
         63,
         59,
         58,
-        84
+        84,
+        57
       ],
       "permGoldName": false,
       "permGreenBg": true,
       "permThePrefix": false,
       "permPeakPixels": false,
       "puzzleRewards": {
+        "57": {
+          "score": 1560,
+          "coins": 1040
+        },
         "58": {
           "score": 1590,
           "coins": 1060

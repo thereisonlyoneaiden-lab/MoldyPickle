@@ -1298,7 +1298,8 @@
         "char_clown",
         "acc_claws",
         "acc_cap",
-        "acc_wings"
+        "acc_wings",
+        "acc_snail"
       ],
       "equippedChar": "char_santa",
       "equippedAccs": [
@@ -1337,7 +1338,8 @@
         "pickle_above_all",
         "mom_look",
         "zoologist",
-        "groovy"
+        "groovy",
+        "snail"
       ],
       "completedPuzzles": [
         43,

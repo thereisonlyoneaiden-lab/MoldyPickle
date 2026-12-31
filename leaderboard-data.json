@@ -5953,7 +5953,7 @@
     {
       "code": "KUIDS",
       "username": "pencil star",
-      "coins": 45365,
+      "coins": 93379,
       "owned": [
         "char_default",
         "acc_carrot",
@@ -6141,7 +6141,6 @@
         79,
         80,
         81,
-        82,
         84
       ],
       "permGoldName": true,
@@ -6468,20 +6467,17 @@
           "score": 1460,
           "coins": 972
         },
-        "82": {
-          "score": 1500,
-          "coins": 1000
-        },
         "84": {
-          "score": 2080,
-          "coins": 1386
+          "score": 600,
+          "coins": 400
         }
       },
       "permThePrefix": true,
       "permPeakPixels": false,
       "weeklyPrizesClaimed": [
         "KUIDS:64",
-        "KUIDS:71"
+        "KUIDS:71",
+        "KUIDS:78"
       ]
     },
     {

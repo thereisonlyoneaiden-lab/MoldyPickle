@@ -1306,7 +1306,7 @@
         "acc_wings",
         "acc_snail"
       ],
-      "equippedChar": "char_santa",
+      "equippedChar": "char_default",
       "equippedAccs": [
         "acc_jar",
         "acc_cat",

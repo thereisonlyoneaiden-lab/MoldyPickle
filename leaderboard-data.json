@@ -1270,7 +1270,7 @@
     {
       "username": "mrs powerman",
       "code": "KWPMB",
-      "coins": 15133,
+      "coins": 16493,
       "owned": [
         "char_default",
         "char_snowman",
@@ -1425,7 +1425,8 @@
         80,
         85,
         86,
-        87
+        87,
+        88
       ],
       "permGoldName": true,
       "permGreenBg": true,
@@ -1706,6 +1707,10 @@
         "87": {
           "score": 2030,
           "coins": 1352
+        },
+        "88": {
+          "score": 2040,
+          "coins": 1360
         }
       },
       "avatarBg": "#ee719e",
@@ -13785,6 +13790,14 @@
       "score": 1680,
       "isDaily": true,
       "timestamp": 1798755618675
+    },
+    {
+      "code": "KWPMB",
+      "username": "mrs powerman",
+      "puzzle": 88,
+      "score": 2040,
+      "isDaily": true,
+      "timestamp": 1798767059057
     }
   ],
   "submissions": [
